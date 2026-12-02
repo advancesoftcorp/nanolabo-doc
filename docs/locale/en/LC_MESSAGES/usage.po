@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:24+0900\n"
+"POT-Creation-Date: 2026-12-02 16:02+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,13 +24,18 @@ msgstr "Basic Operations"
 
 #: ../../usage.rst:7
 msgid "計算エンジンによらず共通の画面・操作について、原子構造の準備から計算の実行、結果の確認までの流れに沿って説明します。"
-msgstr "This section describes the screens and operations common to all calculation engines, following the workflow from preparing atomic structures to running calculations and checking results."
+msgstr ""
+"This section describes the screens and operations common to all "
+"calculation engines, following the workflow from preparing atomic "
+"structures to running calculations and checking results."
 
 #: ../../usage.rst:9
 msgid ""
 "計算エンジンごとの設定については\\ :doc:`engines`\\ を、Pythonとの連携機能については\\ "
 ":doc:`pyinterface`\\ を参照してください。"
-msgstr "For settings of each calculation engine, see :doc:`engines`. For features integrating with Python, see :doc:`pyinterface`."
+msgstr ""
+"For settings of each calculation engine, see :doc:`engines`. For features"
+" integrating with Python, see :doc:`pyinterface`."
 
 #: ../../usage/atomsviewer.rst:5
 msgid "原子構造ビューワー"
@@ -50,10 +55,10 @@ msgstr ""
 msgid "視点の操作"
 msgstr "Viewpoint manipulation"
 
-#: ../../usage/atomsviewer.rst:18 ../../usage/atomsviewer.rst:93
-#: ../../usage/atomsviewer.rst:136 ../../usage/atomsviewer.rst:162
-#: ../../usage/atomsviewer.rst:186 ../../usage/explorer.rst:140
-#: ../../usage/grandproject.rst:116 ../../usage/initial.rst:141
+#: ../../usage/atomsviewer.rst:18 ../../usage/atomsviewer.rst:105
+#: ../../usage/atomsviewer.rst:148 ../../usage/atomsviewer.rst:174
+#: ../../usage/atomsviewer.rst:198 ../../usage/explorer.rst:140
+#: ../../usage/grandproject.rst:116 ../../usage/initial.rst:143
 #: ../../usage/inputeditorlammps.rst:165 ../../usage/project.rst:129
 #: ../../usage/webbrowser.rst:37
 msgid "操作"
@@ -67,8 +72,8 @@ msgstr "Mouse"
 msgid "キーボード"
 msgstr "Keyboard"
 
-#: ../../usage/atomsviewer.rst:20 ../../usage/atomsviewer.rst:95
-#: ../../usage/atomsviewer.rst:164
+#: ../../usage/atomsviewer.rst:20 ../../usage/atomsviewer.rst:107
+#: ../../usage/atomsviewer.rst:176
 msgid "回転"
 msgstr "Rotation"
 
@@ -76,13 +81,13 @@ msgstr "Rotation"
 msgid "ドラッグ"
 msgstr "Drag"
 
-#: ../../usage/atomsviewer.rst:20 ../../usage/atomsviewer.rst:95
-#: ../../usage/atomsviewer.rst:164
+#: ../../usage/atomsviewer.rst:20 ../../usage/atomsviewer.rst:107
+#: ../../usage/atomsviewer.rst:176
 msgid "矢印キー"
 msgstr "Arrow key"
 
-#: ../../usage/atomsviewer.rst:22 ../../usage/atomsviewer.rst:97
-#: ../../usage/atomsviewer.rst:166
+#: ../../usage/atomsviewer.rst:22 ../../usage/atomsviewer.rst:109
+#: ../../usage/atomsviewer.rst:178
 msgid "（:kbd:`Ctrl` + 矢印キーで微調整）"
 msgstr "(:kbd:`Ctrl` + Arrow key to fine-tune)"
 
@@ -126,22 +131,22 @@ msgstr ":kbd:`Shift` + Arrow key"
 msgid "（:kbd:`Ctrl` + :kbd:`Shift` + 矢印キーで微調整）"
 msgstr "(:kbd:`Ctrl` + :kbd:`Shift` + Arrow key to fine-tune)"
 
-#: ../../usage/atomsviewer.rst:32 ../../usage/atomsviewer.rst:99
-#: ../../usage/atomsviewer.rst:168
+#: ../../usage/atomsviewer.rst:32 ../../usage/atomsviewer.rst:111
+#: ../../usage/atomsviewer.rst:180
 msgid "リセット"
 msgstr "Reset"
 
-#: ../../usage/atomsviewer.rst:32 ../../usage/atomsviewer.rst:99
-#: ../../usage/atomsviewer.rst:168
+#: ../../usage/atomsviewer.rst:32 ../../usage/atomsviewer.rst:111
+#: ../../usage/atomsviewer.rst:180
 msgid ":kbd:`0`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:34 ../../usage/atomsviewer.rst:101
-#: ../../usage/atomsviewer.rst:170
+#: ../../usage/atomsviewer.rst:34 ../../usage/atomsviewer.rst:113
+#: ../../usage/atomsviewer.rst:182
 msgid ":kbd:`1`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:36 ../../usage/atomsviewer.rst:192
+#: ../../usage/atomsviewer.rst:36 ../../usage/atomsviewer.rst:204
 msgid ":kbd:`Backspace`"
 msgstr ""
 
@@ -162,11 +167,43 @@ msgstr ""
 "In the right-click menu, select :guilabel:`Operations for Atoms` to "
 "access the window for fine-tuning the viewpoint."
 
+#: ../../usage/atomsviewer.rst:43
+msgid ":guilabel:`Centering Atoms`"
+msgstr ""
+
+#: ../../usage/atomsviewer.rst:44
+msgid "原子が画面の中心に来るように表示位置を調整します。"
+msgstr "Adjusts the display position so that the atoms are at the center of the screen."
+
+#: ../../usage/atomsviewer.rst:46
+msgid ":guilabel:`Principal Axis`"
+msgstr ""
+
+#: ../../usage/atomsviewer.rst:47
+msgid "x・y・z軸、またはa・b・c軸の方向から見た表示に切り替えます。"
+msgstr "Switches to the view along the x, y or z axis, or the a, b or c axis."
+
+#: ../../usage/atomsviewer.rst:49
+msgid ":guilabel:`Rotation`"
+msgstr ""
+
 #: ../../usage/atomsviewer.rst:50
+msgid "X・Y・Z軸のまわりに、指定した角度だけ表示を回転します。"
+msgstr "Rotates the view by the specified angle around the X, Y or Z axis."
+
+#: ../../usage/atomsviewer.rst:52
+msgid ":guilabel:`Scaling`"
+msgstr ""
+
+#: ../../usage/atomsviewer.rst:53
+msgid "指定した倍率で表示を拡大・縮小します。"
+msgstr "Zooms the view in or out by the specified factor."
+
+#: ../../usage/atomsviewer.rst:62
 msgid "表示デザインの変更"
 msgstr "Changing display design"
 
-#: ../../usage/atomsviewer.rst:52
+#: ../../usage/atomsviewer.rst:64
 msgid ""
 "画面左下のメニュー |projectmenuicon| から :guilabel:`Designer` "
 "をクリックして、デザイン変更画面を開いてください。画面右側のパネルで、3Dモデルの表示方法を詳細に設定できます。設定が終わりましたら、左下の戻るボタン"
@@ -178,113 +215,113 @@ msgstr ""
 "displayed. Once finished, click the back button |back| on the lower left "
 "to return to the previous view."
 
-#: ../../usage/atomsviewer.rst:54 ../../usage/calculation.rst:9
+#: ../../usage/atomsviewer.rst:66 ../../usage/calculation.rst:9
 #: ../../usage/grandproject.rst:27 ../../usage/inputeditor.rst:44
-#: ../../usage/jupyter.rst:90 ../../usage/modeler.rst:15
-#: ../../usage/project.rst:20 ../../usage/result.rst:9
-#: ../../usage/slhmc.rst:107
+#: ../../usage/jupyter.rst:90 ../../usage/metro.rst:24
+#: ../../usage/modeler.rst:26 ../../usage/project.rst:20
+#: ../../usage/result.rst:9 ../../usage/slhmc.rst:107
 msgid "projectmenuicon"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:55 ../../usage/explorer.rst:52
-#: ../../usage/modeler.rst:233 ../../usage/result.rst:13
+#: ../../usage/atomsviewer.rst:67 ../../usage/explorer.rst:52
+#: ../../usage/modeler.rst:259 ../../usage/result.rst:13
 #: ../../usage/resultpdos.rst:37 ../../usage/webbrowser.rst:21
 msgid "back"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:62
+#: ../../usage/atomsviewer.rst:74
 msgid "原子構造の簡単な編集"
 msgstr "Simple edits of atomic structure"
 
-#: ../../usage/atomsviewer.rst:67
+#: ../../usage/atomsviewer.rst:79
 msgid "原子の変更"
 msgstr "Changing atom"
 
-#: ../../usage/atomsviewer.rst:69
+#: ../../usage/atomsviewer.rst:81
 msgid "変更したい原子を右クリックし、メニューから :guilabel:`Rename selected atoms` をクリックします。"
 msgstr ""
 "Right-click the atom you would like to change, and then click "
 ":guilabel:`Rename selected atoms` from the menu."
 
-#: ../../usage/atomsviewer.rst:70
+#: ../../usage/atomsviewer.rst:82
 msgid "周期律表が表示されますので、元素を選択してください。"
 msgstr "Choose element from the periodic table."
 
-#: ../../usage/atomsviewer.rst:71
+#: ../../usage/atomsviewer.rst:83
 msgid "原子が選択した元素に変更されます。"
 msgstr "The atom(s) is changed to the chosen element."
 
-#: ../../usage/atomsviewer.rst:76
+#: ../../usage/atomsviewer.rst:88
 msgid "原子の削除"
 msgstr "Deleting atom"
 
-#: ../../usage/atomsviewer.rst:78
+#: ../../usage/atomsviewer.rst:90
 msgid "削除したい原子を右クリックし、メニューから :guilabel:`Delete selected atoms` をクリックします。"
 msgstr ""
 "Right-click the atom you would like to delete, and then select "
 ":guilabel:`Delete selected atoms` from the menu."
 
-#: ../../usage/atomsviewer.rst:79
+#: ../../usage/atomsviewer.rst:91
 msgid "確認が表示されますので、 :guilabel:`OK` をクリックすると、原子が削除されます。"
 msgstr ""
 "A confirmation window will appear, click :guilabel:`OK` to delete the "
 "atom(s)."
 
-#: ../../usage/atomsviewer.rst:84
+#: ../../usage/atomsviewer.rst:96
 msgid "原子の移動"
 msgstr "Moving atom"
 
-#: ../../usage/atomsviewer.rst:86
+#: ../../usage/atomsviewer.rst:98
 msgid "移動したい原子を右クリックし、メニューから :guilabel:`Move selected atoms` をクリックします。"
 msgstr ""
 "Right-click the atom you'd like to move, and then select :guilabel:`Move "
 "selected atoms` from the menu."
 
-#: ../../usage/atomsviewer.rst:87
+#: ../../usage/atomsviewer.rst:99
 msgid "緑色の平面と、黒色の法線が表示されます。まずはドラッグで平面を回転させます。キーボードによる操作もできます。"
 msgstr ""
 "A green plane and black normal line will be displayed. Use dragging to "
 "rotate the plane or you can also use the keyboard for further "
 "adjustments."
 
-#: ../../usage/atomsviewer.rst:104 ../../usage/atomsviewer.rst:147
-#: ../../usage/atomsviewer.rst:173 ../../usage/grandproject.rst:127
-#: ../../usage/initial.rst:148 ../../usage/inputeditorlammps.rst:174
+#: ../../usage/atomsviewer.rst:116 ../../usage/atomsviewer.rst:159
+#: ../../usage/atomsviewer.rst:185 ../../usage/grandproject.rst:127
+#: ../../usage/initial.rst:150 ../../usage/inputeditorlammps.rst:174
 #: ../../usage/project.rst:138
 msgid "`*`:sup: macOSでは :kbd:`Ctrl` |rarr| :kbd:`command` と読み替えてください。"
 msgstr "`*`:sup: For macOS, replace :kbd:`Ctrl` |rarr| :kbd:`command` ."
 
-#: ../../usage/atomsviewer.rst:106
+#: ../../usage/atomsviewer.rst:118
 msgid "続けて選択した原子をドラッグすると、平面に沿って移動させることができます。原子を複数選択している場合は、右クリックした原子（平面の中央）をドラッグしてください。"
 msgstr ""
 "You can then drag the selected atom(s) along the plane. If multiple atoms"
 " are selected, drag the atom you right-clicked (center of the plane)."
 
-#: ../../usage/atomsviewer.rst:107
+#: ../../usage/atomsviewer.rst:119
 msgid "ドロップ（マウスのボタンを離す）すると、位置が確定します。"
 msgstr "Drop (release mouse button) to fix the position."
 
-#: ../../usage/atomsviewer.rst:112
+#: ../../usage/atomsviewer.rst:124
 msgid "原子の追加"
 msgstr "Putting atom"
 
-#: ../../usage/atomsviewer.rst:114
+#: ../../usage/atomsviewer.rst:126
 msgid "原子を追加したい位置を右クリックし、メニューから :guilabel:`Put an atom` をクリックします。"
 msgstr ""
 "Right-click where you'd like to place an atom, select :guilabel:`Put an "
 "atom` from the menu."
 
-#: ../../usage/atomsviewer.rst:115
+#: ../../usage/atomsviewer.rst:127
 msgid "周期律表が表示されますので、元素を選択すると、原子が追加されます。"
 msgstr ""
 "The periodic table will be displayed, select an element and the atom will"
 " be added."
 
-#: ../../usage/atomsviewer.rst:120
+#: ../../usage/atomsviewer.rst:132
 msgid "原子の切り取り・コピー・貼り付け"
 msgstr "Cut / copy / paste atom"
 
-#: ../../usage/atomsviewer.rst:122
+#: ../../usage/atomsviewer.rst:134
 msgid ""
 "切り取りまたはコピーしたい原子を右クリックし、メニューから :guilabel:`Cut selected atoms` または "
 ":guilabel:`Copy selected atoms` をクリックします。"
@@ -293,7 +330,7 @@ msgstr ""
 ":guilabel:`Cut selected atoms` or :guilabel:`Copy selected atoms` from "
 "the menu."
 
-#: ../../usage/atomsviewer.rst:123
+#: ../../usage/atomsviewer.rst:135
 msgid ""
 "貼り付けたい位置を右クリックし、 :guilabel:`Paste copied atoms` "
 "をクリックします。元とは別のプロジェクトに貼り付けることもできます。"
@@ -302,59 +339,59 @@ msgstr ""
 ":guilabel:`Paste copied atoms` on the menu. You can paste it into a "
 "different project than the original."
 
-#: ../../usage/atomsviewer.rst:128
+#: ../../usage/atomsviewer.rst:140
 msgid "複数原子の選択・選択解除"
 msgstr "Select / deselect multiple atoms"
 
-#: ../../usage/atomsviewer.rst:130
+#: ../../usage/atomsviewer.rst:142
 msgid "複数の原子を選択して、変更・削除・移動操作を行えます。選択中の原子はワイヤーフレーム表示になります。"
 msgstr ""
 "You can select multiple atoms and change / remove / move them all at "
 "once. Selected atoms are displayed in a wireframe."
 
-#: ../../usage/atomsviewer.rst:138
+#: ../../usage/atomsviewer.rst:150
 msgid "矩形選択"
 msgstr "Rectangle select"
 
-#: ../../usage/atomsviewer.rst:138
+#: ../../usage/atomsviewer.rst:150
 msgid ":kbd:`Ctrl` + ドラッグ"
 msgstr ":kbd:`Ctrl` + drag"
 
-#: ../../usage/atomsviewer.rst:140
+#: ../../usage/atomsviewer.rst:152
 msgid "個々の原子を選択・選択解除"
 msgstr "Individual select / deselect"
 
-#: ../../usage/atomsviewer.rst:140
+#: ../../usage/atomsviewer.rst:152
 msgid "ダブルクリック"
 msgstr "double click"
 
-#: ../../usage/atomsviewer.rst:142 ../../usage/atomsviewer.rst:188
+#: ../../usage/atomsviewer.rst:154 ../../usage/atomsviewer.rst:200
 #: ../../usage/explorer.rst:144
 msgid "全選択"
 msgstr "Select all"
 
-#: ../../usage/atomsviewer.rst:142
+#: ../../usage/atomsviewer.rst:154
 msgid ":menuselection:`右クリックメニュー --> Select all atoms`"
 msgstr ":menuselection:`right click menu --> Not select any atoms`"
 
-#: ../../usage/atomsviewer.rst:144 ../../usage/atomsviewer.rst:190
+#: ../../usage/atomsviewer.rst:156 ../../usage/atomsviewer.rst:202
 #: ../../usage/explorer.rst:146
 msgid "全選択解除"
 msgstr "Deselect all"
 
-#: ../../usage/atomsviewer.rst:144
+#: ../../usage/atomsviewer.rst:156
 msgid ":menuselection:`右クリックメニュー --> Not select any atoms`"
 msgstr ":menuselection:`right click menu --> Not select any atoms`"
 
-#: ../../usage/atomsviewer.rst:152
+#: ../../usage/atomsviewer.rst:164
 msgid "原子の回転移動"
 msgstr "Rotating atom"
 
-#: ../../usage/atomsviewer.rst:154
+#: ../../usage/atomsviewer.rst:166
 msgid "回転移動したい原子を選択します。"
 msgstr "Select the atom(s) you'd like to rotate."
 
-#: ../../usage/atomsviewer.rst:155
+#: ../../usage/atomsviewer.rst:167
 msgid ""
 "回転の中心となる原子を右クリックし、メニューから :guilabel:`Rotate selected atoms` "
 "をクリックします。回転の中心は1.で選択した中の原子でも、他の原子でも構いません。"
@@ -364,123 +401,123 @@ msgstr ""
 " center of rotation either from the atoms selected in step 1. or from "
 "other atoms."
 
-#: ../../usage/atomsviewer.rst:156
+#: ../../usage/atomsviewer.rst:168
 msgid "球が表示されますので、ドラッグして回転移動を行います。キーボードによる操作もできます。"
 msgstr ""
 "A sphere appears. Drag it to perform the rotation. You can also use the "
 "keyboard."
 
-#: ../../usage/atomsviewer.rst:175
+#: ../../usage/atomsviewer.rst:187
 msgid ":kbd:`Esc` キーを押すと、位置が確定します。"
 msgstr "Press :kbd:`Esc` key to fix the position."
 
-#: ../../usage/atomsviewer.rst:180 ../../usage/explorer.rst:134
-#: ../../usage/initial.rst:135 ../../usage/project.rst:123
+#: ../../usage/atomsviewer.rst:192 ../../usage/explorer.rst:134
+#: ../../usage/initial.rst:137 ../../usage/project.rst:123
 #: ../../usage/webbrowser.rst:31
 msgid "ショートカットキー一覧"
 msgstr "Shortcut keys list"
 
-#: ../../usage/atomsviewer.rst:188 ../../usage/explorer.rst:144
+#: ../../usage/atomsviewer.rst:200 ../../usage/explorer.rst:144
 msgid ":kbd:`Ctrl` + :kbd:`A`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:190 ../../usage/explorer.rst:146
+#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:146
 msgid ":kbd:`Esc`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:148
+#: ../../usage/atomsviewer.rst:206 ../../usage/explorer.rst:148
 #: ../../usage/gnnp.rst:63 ../../usage/grandproject.rst:122
 msgid "削除"
 msgstr "Delete"
 
-#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:148
+#: ../../usage/atomsviewer.rst:206 ../../usage/explorer.rst:148
 #: ../../usage/grandproject.rst:122
 msgid ":kbd:`Ctrl` + :kbd:`D`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:196
+#: ../../usage/atomsviewer.rst:208
 msgid ":kbd:`Delete`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:198
+#: ../../usage/atomsviewer.rst:210
 msgid "変更"
 msgstr "Change"
 
-#: ../../usage/atomsviewer.rst:198
+#: ../../usage/atomsviewer.rst:210
 msgid ":kbd:`Ctrl` + :kbd:`R`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:200 ../../usage/explorer.rst:150
+#: ../../usage/atomsviewer.rst:212 ../../usage/explorer.rst:150
 #: ../../usage/grandproject.rst:124
 msgid ":kbd:`F2`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:152
+#: ../../usage/atomsviewer.rst:214 ../../usage/explorer.rst:152
 msgid "切り取り"
 msgstr "Cut"
 
-#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:152
+#: ../../usage/atomsviewer.rst:214 ../../usage/explorer.rst:152
 msgid ":kbd:`Ctrl` + :kbd:`X`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:154
+#: ../../usage/atomsviewer.rst:216 ../../usage/explorer.rst:154
 #: ../../usage/grandproject.rst:118
 msgid "コピー"
 msgstr "Copy"
 
-#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:154
+#: ../../usage/atomsviewer.rst:216 ../../usage/explorer.rst:154
 #: ../../usage/grandproject.rst:118
 msgid ":kbd:`Ctrl` + :kbd:`C`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:206
+#: ../../usage/atomsviewer.rst:218
 msgid "貼り付け\\ `*`:sup:"
 msgstr "Paste\\ `*`:sup:"
 
-#: ../../usage/atomsviewer.rst:206 ../../usage/explorer.rst:156
+#: ../../usage/atomsviewer.rst:218 ../../usage/explorer.rst:156
 #: ../../usage/grandproject.rst:120
 msgid ":kbd:`Ctrl` + :kbd:`V`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:169
+#: ../../usage/atomsviewer.rst:220 ../../usage/inputeditorlammps.rst:169
 msgid "アンドゥ（直前の操作の取り消し）"
 msgstr "Undo"
 
-#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:169
+#: ../../usage/atomsviewer.rst:220 ../../usage/inputeditorlammps.rst:169
 msgid ":kbd:`Ctrl` + :kbd:`Z`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:171
+#: ../../usage/atomsviewer.rst:222 ../../usage/inputeditorlammps.rst:171
 msgid "リドゥ（取り消した操作のやり直し）"
 msgstr "Redo"
 
-#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:171
+#: ../../usage/atomsviewer.rst:222 ../../usage/inputeditorlammps.rst:171
 msgid ":kbd:`Ctrl` + :kbd:`Shift` + :kbd:`Z`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:213
+#: ../../usage/atomsviewer.rst:225
 msgid "`*`:sup: マウスカーソルのある位置に貼り付けられます。"
 msgstr "`*`:sup: pasted at where the mouse cursor is."
 
-#: ../../usage/atomsviewer.rst:215
+#: ../../usage/atomsviewer.rst:227
 msgid "`**`:sup: macOSでは :kbd:`Ctrl` |rarr| :kbd:`command` と読み替えてください。"
 msgstr "`**`:sup: For macOS, replace :kbd:`Ctrl` |rarr| :kbd:`command` ."
 
-#: ../../usage/atomsviewer.rst:220
+#: ../../usage/atomsviewer.rst:232
 msgid "空間群の判定"
 msgstr "Detect space group"
 
-#: ../../usage/atomsviewer.rst:222
+#: ../../usage/atomsviewer.rst:234
 msgid "右クリックメニューの :guilabel:`Detect space group` をクリックすると、モデルの原子構造の属する空間群を表示します。"
 msgstr ""
 "On the right-click menu, click :guilabel:`Detect space group` to display "
 "the space group to which the model's atomic structure belongs."
 
-#: ../../usage/atomsviewer.rst:227
+#: ../../usage/atomsviewer.rst:239
 msgid "幾何学的情報の表示"
 msgstr "Display geometric information"
 
-#: ../../usage/atomsviewer.rst:229
+#: ../../usage/atomsviewer.rst:241
 msgid ""
 "選択した原子の結合長・結合角・二面角を測定する機能です。右クリックメニューの :guilabel:`Geometric Information` "
 "をクリックすると、小さいウィンドウが表示されます。"
@@ -489,7 +526,7 @@ msgstr ""
 "selected atoms. In the right-click menu, click :guilabel:`Geometric "
 "Information` and a small window appears."
 
-#: ../../usage/atomsviewer.rst:231
+#: ../../usage/atomsviewer.rst:243
 msgid ""
 "原子をダブルクリックで選択していくと、 :guilabel:`Selected Atoms` "
 "のa、b、c、dに順に設定されます。同時に、対応する結合長（a-b間、b-c間、c-d間）、結合角（∠abc、∠bcd）、二面角（a・b・cを含む平面とb・c・dを含む平面がなす角）が下に表示されます。"
@@ -500,11 +537,11 @@ msgstr ""
 "plane containing a, b, c and the plane containing b, c, d) are displayed "
 "below."
 
-#: ../../usage/atomsviewer.rst:238
+#: ../../usage/atomsviewer.rst:250
 msgid "原子構造のエクスポート"
 msgstr "Export atomic configuration"
 
-#: ../../usage/atomsviewer.rst:240
+#: ../../usage/atomsviewer.rst:252
 msgid ""
 "右クリックメニューの :guilabel:`Export atomic configuration` "
 "をクリックすると、モデルの原子構造をCIFファイル・XYZファイル・POSCARファイル（VASP形式）としてエクスポートできます。"
@@ -555,7 +592,9 @@ msgstr ""
 
 #: ../../usage/calculation.rst:17
 msgid "リモート実行のホスト・キューは、事前に設定画面から追加してください（\\ :doc:`sshserver`\\ ）。"
-msgstr "The host and queue for remote execution should be added from the configuration screen beforehand (:doc:`sshserver`)."
+msgstr ""
+"The host and queue for remote execution should be added from the "
+"configuration screen beforehand (:doc:`sshserver`)."
 
 #: ../../usage/calculation.rst:19
 msgid "Queue Type"
@@ -637,10 +676,11 @@ msgstr ""
 "|mainmenuicon| and toggle the :guilabel:`Input File Editor` setting."
 
 #: ../../usage/calculation.rst:43 ../../usage/gnnp.rst:235
-#: ../../usage/initial.rst:65 ../../usage/inputeditorlammps.rst:184
+#: ../../usage/initial.rst:67 ../../usage/inputeditorlammps.rst:184
 #: ../../usage/inputeditorqe.rst:36 ../../usage/inputeditortb3.rst:52
-#: ../../usage/jupyter.rst:48 ../../usage/modeler.rst:258
-#: ../../usage/result.rst:55 ../../usage/sshserver.rst:9
+#: ../../usage/jupyter.rst:48 ../../usage/modeler.rst:284
+#: ../../usage/result.rst:130 ../../usage/settings.rst:9
+#: ../../usage/sshserver.rst:9
 msgid "mainmenuicon"
 msgstr ""
 
@@ -728,7 +768,7 @@ msgstr ""
 
 #: ../../usage/calculation.rst:77 ../../usage/explorer.rst:43
 #: ../../usage/inputeditorlammps.rst:216 ../../usage/inputeditorqe.rst:6
-#: ../../usage/modeler.rst:328 ../../usage/result.rst:70
+#: ../../usage/modeler.rst:354 ../../usage/result.rst:145
 #: ../../usage/resultpdos.rst:35 ../../usage/sshserver.rst:21
 msgid "add"
 msgstr ""
@@ -1725,15 +1765,10 @@ msgstr "Importing model files"
 msgid ""
 "ファインチューニングしたモデルや第三者の配布モデルを使う場合など、 :guilabel:`Model` "
 "リストボックスにないモデルを使いたい場合は、画面左上のアイコン |mainmenuicon| から :menuselection:`Import "
-"--> Import GNNP model` でモデルファイルをインポートしてください。インポートしたモデルは :guilabel:`Model`"
-" リストボックスに追加され、選択できるようになります。"
-msgstr ""
-"If you want to use a model that is not in the :guilabel:`Model` list box,"
-" such as a fine-tuned model or a model distributed by a third party, "
-"import the model file from the icon |mainmenuicon| at the top left of the"
-" screen via :menuselection:`Import --> Import GNNP model`. The imported "
-"model will be added to the :guilabel:`Model` list box and will be "
-"available for selection."
+"--> Import GNNP model` から、使用する力場パッケージのメニュー（ :guilabel:`Import MACE model`"
+" 等）を選んでモデルファイルをインポートしてください。インポートしたモデルは :guilabel:`Model` "
+"リストボックスに追加され、選択できるようになります。"
+msgstr "If you want to use a model that is not in the :guilabel:`Model` list box, such as a fine-tuned model or a model distributed by a third party, import the model file from the icon |mainmenuicon| at the top left of the screen via :menuselection:`Import --> Import GNNP model`, choosing the menu item for the force field package you use (such as :guilabel:`Import MACE model`). The imported model will be added to the :guilabel:`Model` list box and will be available for selection."
 
 #: ../../usage/gnnp.rst:248 ../../usage/inputeditortb3.rst:57
 msgid "実行時のエラー"
@@ -2615,7 +2650,7 @@ msgid "カラム上部の |remove| でも削除ができます。"
 msgstr "Alternstively, the column can be removed by |remove| at the top."
 
 #: ../../usage/grandproject.rst:135 ../../usage/inputeditorqe.rst:9
-#: ../../usage/modeler.rst:329 ../../usage/result.rst:71
+#: ../../usage/modeler.rst:355 ../../usage/result.rst:146
 #: ../../usage/sshserver.rst:81
 msgid "remove"
 msgstr ""
@@ -3173,11 +3208,17 @@ msgstr ""
 msgid "終了します。"
 msgstr "Quit the software."
 
-#: ../../usage/initial.rst:70
+#: ../../usage/initial.rst:65
+msgid ""
+":guilabel:`Properties` ・ :guilabel:`Job Manager` ・ :guilabel:`Network` ・ "
+":guilabel:`Import` の各項目の詳細は\\ :doc:`settings`\\ を参照してください。"
+msgstr "For details of the items in :guilabel:`Properties`, :guilabel:`Job Manager`, :guilabel:`Network` and :guilabel:`Import`, see :doc:`settings`."
+
+#: ../../usage/initial.rst:72
 msgid "材料データベース検索 (Materials Finder)"
 msgstr "Searching materials databases (Materials Finder)"
 
-#: ../../usage/initial.rst:72
+#: ../../usage/initial.rst:74
 msgid ""
 "右上の入力欄に物質名や化学式を入力することで、外部の材料データベース（\\ `Materials Project "
 "<https://materialsproject.org/>`_\\ 、\\ `PubChem "
@@ -3194,49 +3235,49 @@ msgstr ""
 " the web page in the database by right-click on the search result icons "
 "from the context menu."
 
-#: ../../usage/initial.rst:78
+#: ../../usage/initial.rst:80
 msgid "検索に使用できる表記"
 msgstr "Supported expressions for searching"
 
-#: ../../usage/initial.rst:80
+#: ../../usage/initial.rst:82
 msgid "元素のリスト（スペース区切り）"
 msgstr "List of elements (space separated)"
 
-#: ../../usage/initial.rst:80
+#: ../../usage/initial.rst:82
 msgid "Li Fe O"
 msgstr ""
 
-#: ../../usage/initial.rst:82
+#: ../../usage/initial.rst:84
 msgid "化学式"
 msgstr "Chemical formula"
 
-#: ../../usage/initial.rst:82
+#: ../../usage/initial.rst:84
 msgid "Fe2O3"
 msgstr ""
 
-#: ../../usage/initial.rst:84
+#: ../../usage/initial.rst:86
 msgid "`SMILES`_\\ 記法"
 msgstr "`SMILES`_"
 
-#: ../../usage/initial.rst:84
+#: ../../usage/initial.rst:86
 msgid "CN=C=O"
 msgstr ""
 
-#: ../../usage/initial.rst:86
+#: ../../usage/initial.rst:88
 msgid "物質名（英語）"
 msgstr "Substance name"
 
-#: ../../usage/initial.rst:86
+#: ../../usage/initial.rst:88
 msgid "methyl isocyanate"
 msgstr ""
 
-#: ../../usage/initial.rst:91
+#: ../../usage/initial.rst:93
 msgid ":guilabel:`Materials Finder` と書かれた部分をクリックすることで、説明・設定画面が表示されます。"
 msgstr ""
 "Clicking on the label :guilabel:`Materials Finder` will display the "
 "explanation and setting screen."
 
-#: ../../usage/initial.rst:93
+#: ../../usage/initial.rst:95
 msgid ""
 "Materials Projectの使用にはアカウント登録が必要です。\\ `アカウント作成・ログイン "
 "<https://profile.materialsproject.org>`_\\ 後、\\ `APIページ <https://next-"
@@ -3248,7 +3289,7 @@ msgstr ""
 "gen.materialsproject.org/api>`_ and enter it in the settings screen to "
 "enable its use."
 
-#: ../../usage/initial.rst:97
+#: ../../usage/initial.rst:99
 msgid ""
 ":guilabel:`Cell Type` "
 "で基本単位胞／慣用単位胞のどちらを取得するか選択できます。また、データベースのウェブページを内蔵ウェブブラウザーで開くか、外部ブラウザーで開くかを"
@@ -3259,11 +3300,11 @@ msgstr ""
 "open the database webpage in the built-in web browser or an external "
 "browser with :guilabel:`Browser Type`\\ ."
 
-#: ../../usage/initial.rst:102
+#: ../../usage/initial.rst:104
 msgid "分子作成"
 msgstr "Create molecule"
 
-#: ../../usage/initial.rst:104 ../../usage/modeler.rst:293
+#: ../../usage/initial.rst:106 ../../usage/modeler.rst:319
 msgid ""
 "分子エディタ―\\ `JSME <https://jsme-editor.github.io/>`_\\ "
 "を使用し、作図した構造をそのままモデルとして使用できます。"
@@ -3271,11 +3312,11 @@ msgstr ""
 "You can use the molecular editor `JSME <https://jsme-editor.github.io/>`_"
 " to draw a structure and use the structure as a model."
 
-#: ../../usage/initial.rst:109
+#: ../../usage/initial.rst:111
 msgid "Jupyter Interface for NanoLabo"
 msgstr ""
 
-#: ../../usage/initial.rst:111
+#: ../../usage/initial.rst:113
 msgid ""
 "PythonのAtomic Simulation "
 "Environment(ASE)とNanoLaboの間で原子構造を相互にやり取りし、JupyterLab上で原子構造を扱うことができます。詳細は\\"
@@ -3285,11 +3326,11 @@ msgstr ""
 " in Python and NanoLabo, and manipulate these atomic structures on "
 "JupyterLab. Please refer to the :doc:`jupyter` for detailed instructions."
 
-#: ../../usage/initial.rst:116
+#: ../../usage/initial.rst:118
 msgid "チャットボット"
 msgstr "Chatbot"
 
-#: ../../usage/initial.rst:118
+#: ../../usage/initial.rst:120
 msgid ""
 "ChatGPTを活用した、NanoLaboの使い方に関するチャットボットの画面を開きます。製品ユーザーに限りお使いいただくため、アカウント制としております。利用登録をご希望の場合は"
 " `support.nano@advancesoft.jp <mailto:support.nano@advancesoft.jp>`_ "
@@ -3301,35 +3342,35 @@ msgstr ""
 "`support.nano@advancesoft.jp <mailto:support.nano@advancesoft.jp>`_ "
 "`*`:sup: ."
 
-#: ../../usage/initial.rst:123
+#: ../../usage/initial.rst:125
 msgid ":smallnote:`* このメールアドレスへの特定電子メール（広告・宣伝メール）の送信を拒否いたします。`"
 msgstr ""
 ":smallnote:`* We do not accept commercial or promotional emails unrelated"
 " to our products or services to this address.`"
 
-#: ../../usage/initial.rst:128
+#: ../../usage/initial.rst:130
 msgid "ツールバーボタンの表示／非表示"
 msgstr "Show/Hide Tool bar buttons"
 
-#: ../../usage/initial.rst:130
+#: ../../usage/initial.rst:132
 msgid ":menuselection:`メインメニュー --> Tool bar` 、または各ボタンの右クリックメニューから表示／非表示を設定できます。"
 msgstr ""
 "You can set whether to show or hide the buttons from :menuselection:Main "
 "menu --> Tool bar, or the right-click menu of each button."
 
-#: ../../usage/initial.rst:143
+#: ../../usage/initial.rst:145
 msgid "タブを閉じる"
 msgstr "Close tab"
 
-#: ../../usage/initial.rst:143 ../../usage/webbrowser.rst:57
+#: ../../usage/initial.rst:145 ../../usage/webbrowser.rst:57
 msgid ":kbd:`Ctrl` + :kbd:`W`"
 msgstr ""
 
-#: ../../usage/initial.rst:145
+#: ../../usage/initial.rst:147
 msgid "NanoLabo終了"
 msgstr "Close NanoLabo"
 
-#: ../../usage/initial.rst:145 ../../usage/webbrowser.rst:59
+#: ../../usage/initial.rst:147 ../../usage/webbrowser.rst:59
 msgid ":kbd:`Ctrl` + :kbd:`Q`"
 msgstr ""
 
@@ -3349,7 +3390,8 @@ msgstr ""
 "the calculation engine manual."
 
 #: ../../usage/inputeditor.rst:17 ../../usage/inputeditorlammps.rst:114
-#: ../../usage/inputeditorqe.rst:3 ../../usage/project.rst:24
+#: ../../usage/inputeditorqe.rst:3 ../../usage/metro.rst:55
+#: ../../usage/project.rst:24
 msgid "editormenuicon"
 msgstr ""
 
@@ -3411,7 +3453,10 @@ msgstr ""
 
 #: ../../usage/inputeditor.rst:31
 msgid "計算エンジンごとの設定画面の補足説明や、事前の準備が必要な機能については、\\ :doc:`/engines`\\ をご覧ください。"
-msgstr "For supplementary explanations of the settings screens of each calculation engine, and features that require preparation in advance, see :doc:`/engines`."
+msgstr ""
+"For supplementary explanations of the settings screens of each "
+"calculation engine, and features that require preparation in advance, see"
+" :doc:`/engines`."
 
 #: ../../usage/inputeditor.rst:36
 msgid "内蔵テキストエディタ―"
@@ -3728,13 +3773,9 @@ msgstr ""
 #: ../../usage/inputeditorlammps.rst:105
 msgid ""
 ":guilabel:`Model` にはSevenNetに同梱されている学習済みモデルが表示されます。また、画面左上のアイコン "
-"|mainmenuicon| から :menuselection:`Import --> Import SevenNet model` "
-"でモデルをインポートできます。"
-msgstr ""
-"In :guilabel:`Model`, pretrained models bundled with SevenNet will be "
-"displayed. Also, you can import a model from the top left menu "
-"|mainmenuicon| by selecting :menuselection:`Import --> Import SevenNet "
-"model`."
+"|mainmenuicon| から :menuselection:`Import --> Import GNNP model --> Import"
+" SevenNet model` でモデルをインポートできます。"
+msgstr "In :guilabel:`Model`, pretrained models bundled with SevenNet will be displayed. Also, you can import a model from the top left menu |mainmenuicon| by selecting :menuselection:`Import --> Import GNNP model --> Import SevenNet model`."
 
 #: ../../usage/inputeditorlammps.rst:110
 msgid "Scheme（計算過程）"
@@ -4114,10 +4155,8 @@ msgstr ""
 #: ../../usage/inputeditorqe.rst:32
 msgid ""
 "擬ポテンシャルファイルを追加する場合は、左上メニュー |mainmenuicon| から :menuselection:`Import --> "
-"Import Poseudopotential` でインポートします。"
-msgstr ""
-"To add a pseudopotential file, go to the top-left menu |mainmenuicon| and"
-" select :menuselection:`Import --> Import Pseudopotential`."
+"Import Pseudopotential` でインポートします。"
+msgstr "To add a pseudopotential file, go to the top-left menu |mainmenuicon| and select :menuselection:`Import --> Import Pseudopotential`."
 
 #: ../../usage/inputeditorqe.rst:34
 msgid ""
@@ -4277,7 +4316,7 @@ msgstr ""
 "ordering is automatically adjusted based on atomic bonds. This algorithm "
 "can be adjusted via the |settingicon| button."
 
-#: ../../usage/inputeditorqe.rst:100 ../../usage/modeler.rst:176
+#: ../../usage/inputeditorqe.rst:100 ../../usage/modeler.rst:187
 msgid "settingicon"
 msgstr ""
 
@@ -4364,10 +4403,74 @@ msgstr ""
 "files typically include \"gipaw\" in their file names. "
 
 #: ../../usage/inputeditorqe.rst:120
+msgid "TD-DFTの設定"
+msgstr "TD-DFT settings"
+
+#: ../../usage/inputeditorqe.rst:122
+msgid ""
+"画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-"
+"DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum "
+"ESPRESSOの :file:`turbo_lanczos.x` （EELSの場合は :file:`turbo_eels.x` ）と "
+":file:`turbo_spectrum.x` を使用します。"
+msgstr "Selecting :guilabel:`TD-DFT` from the menu |editormenuicon| at the bottom right of the screen displays the settings for calculating optical absorption spectra and electron energy loss spectra (EELS) by linear-response time-dependent density functional theory (TD-DFT). The calculation uses :file:`turbo_lanczos.x` (:file:`turbo_eels.x` for EELS) and :file:`turbo_spectrum.x` of Quantum ESPRESSO."
+
+#: ../../usage/inputeditorqe.rst:124
+msgid ""
+"計算を実行すると、まずSCF計算を行い、その結果を使ってTD-"
+"DFTの計算を行います。既に同じ条件でのSCF計算結果がある場合、SCF計算は省略されます。"
+msgstr "When the calculation is run, an SCF calculation is performed first, and its result is used for the TD-DFT calculation. If an SCF result under the same conditions already exists, the SCF calculation is skipped."
+
+#: ../../usage/inputeditorqe.rst:126
+msgid "Controlling Calculation"
+msgstr ""
+
+#: ../../usage/inputeditorqe.rst:127
+msgid ""
+":guilabel:`Max Steps` （Lanczos法の繰り返し回数）、 :guilabel:`Max Time` （最大計算時間）、 "
+":guilabel:`Restart Mode` （前回の計算からの再開）を設定します。"
+msgstr "Sets :guilabel:`Max Steps` (number of Lanczos iterations), :guilabel:`Max Time` (maximum calculation time) and :guilabel:`Restart Mode` (restart from the previous calculation)."
+
+#: ../../usage/inputeditorqe.rst:129
+msgid "Linear Response"
+msgstr ""
+
+#: ../../usage/inputeditorqe.rst:130
+msgid ""
+":guilabel:`Algorithm` で近似の方法（TDDFT、RPA_with_CLFE、IPA）を選択します。 "
+":guilabel:`Perform EELS` をyesにすると、光吸収スペクトルの代わりにEELSを計算します。光吸収スペクトルの場合は "
+":guilabel:`Susceptibility` で計算する電気感受率の成分（xx、yy、zz、またはすべて）を、EELSの場合は運動量移行 "
+":guilabel:`qx` ・ :guilabel:`qy` ・ :guilabel:`qz` を指定します。"
+msgstr "Select the approximation (TDDFT, RPA_with_CLFE or IPA) in :guilabel:`Algorithm`. Setting :guilabel:`Perform EELS` to yes calculates EELS instead of the optical absorption spectrum. For the optical absorption spectrum, specify the component of the electric susceptibility to calculate (xx, yy, zz or all) in :guilabel:`Susceptibility`; for EELS, specify the momentum transfer :guilabel:`qx`, :guilabel:`qy` and :guilabel:`qz`."
+
+#: ../../usage/inputeditorqe.rst:132
+msgid "Spectrum"
+msgstr ""
+
+#: ../../usage/inputeditorqe.rst:133
+msgid ""
+"スペクトルを計算するエネルギーの範囲（ :guilabel:`Min Energy` ・ :guilabel:`Max Energy` "
+"）、刻み幅（ :guilabel:`Energy Step` ）、ブロードニングの幅（ :guilabel:`Broadening Width` "
+"）を設定します。"
+msgstr "Sets the energy range of the spectrum (:guilabel:`Min Energy`, :guilabel:`Max Energy`), the step (:guilabel:`Energy Step`) and the broadening width (:guilabel:`Broadening Width`)."
+
+#: ../../usage/inputeditorqe.rst:135
+msgid ""
+"各設定項目の詳細については、メインメニューの :menuselection:`Links of Web --> Quantum ESPRESSO`"
+" から開ける各プログラムのマニュアルを参照してください。"
+msgstr "For details of each setting, see the manual of each program, which can be opened from :menuselection:`Links of Web --> Quantum ESPRESSO` in the main menu."
+
+#: ../../usage/inputeditorqe.rst:137
+msgid ""
+"計算結果は、結果画面の :guilabel:`TD-DFT.abs` （吸収スペクトル。エネルギー・波長それぞれの表示があります）・ "
+":guilabel:`TD-DFT.chi` （電気感受率）、EELSの場合は :guilabel:`EELS.eps` （誘電関数）・ "
+":guilabel:`EELS.chi` （電気感受率）で確認できます。"
+msgstr "The results can be checked on the result screen with :guilabel:`TD-DFT.abs` (absorption spectrum, displayed both against energy and against wavelength) and :guilabel:`TD-DFT.chi` (electric susceptibility), or for EELS with :guilabel:`EELS.eps` (dielectric function) and :guilabel:`EELS.chi` (electric susceptibility)."
+
+#: ../../usage/inputeditorqe.rst:142
 msgid "CPMDの設定"
 msgstr "CPMD"
 
-#: ../../usage/inputeditorqe.rst:122
+#: ../../usage/inputeditorqe.rst:144
 msgid ""
 "画面右下のメニュー |editormenuicon| から :guilabel:`MD` を選び、 :guilabel:`CPMD` タブの "
 ":guilabel:`Car-Parrinello` をyesに設定することで、Car-Parrinello法を使った分子動力学計算を行います。"
@@ -4377,7 +4480,7 @@ msgstr ""
 "Parrinello` to yes. This will enable you to perform Car-Parrinello "
 "molecular dynamics calculation."
 
-#: ../../usage/inputeditorqe.rst:124
+#: ../../usage/inputeditorqe.rst:146
 msgid ""
 "最初に電子状態のSCF計算を行い、そこから電子状態と原子構造を時間発展させます。最初のSCF計算の手法は :guilabel:`Initial "
 "SCF` で設定します。その他、電子状態計算のパラメーターは :guilabel:`SCF` "
@@ -4391,31 +4494,31 @@ msgstr ""
 " the :guilabel:`SCF` screen, with possible modifications to account for "
 "the limitations of CPMD."
 
-#: ../../usage/inputeditorqe.rst:126
+#: ../../usage/inputeditorqe.rst:148
 msgid "また、擬ポテンシャルについて以下の制約があります。"
 msgstr ""
 "Additionally, please note the following limitations regarding "
 "pseudopotential:"
 
-#: ../../usage/inputeditorqe.rst:128
+#: ../../usage/inputeditorqe.rst:150
 msgid "ウルトラソフト擬ポテンシャルを使う場合は、box gridを設定する必要があります。"
 msgstr "When using ultrasoft pseudopotential, the box grid must be configured."
 
-#: ../../usage/inputeditorqe.rst:129
+#: ../../usage/inputeditorqe.rst:151
 msgid "PAW擬ポテンシャルは使えません。"
 msgstr "PAW pseudopotential cannot be used."
 
-#: ../../usage/inputeditorqe.rst:134
+#: ../../usage/inputeditorqe.rst:156
 msgid "NMRスペクトルの設定"
 msgstr "NMR spectrum"
 
-#: ../../usage/inputeditorqe.rst:136
+#: ../../usage/inputeditorqe.rst:158
 msgid "画面右下のメニュー |editormenuicon| から :guilabel:`GIPAW` を選ぶと、NMRスペクトルの設定画面が表示されます。"
 msgstr ""
 "When you select :guilabel:`GIPAW` from the menu |editormenuicon| located "
 "at the lower right, you will find NMR spectrum settings."
 
-#: ../../usage/inputeditorqe.rst:138
+#: ../../usage/inputeditorqe.rst:160
 msgid ""
 ":guilabel:`Macroscopic Shape` をyesにすると、試料のマクロな形状を考慮した補正を行います。 "
 ":guilabel:`Shape Tensor` で形状に応じた各軸方向の補正を指定します。"
@@ -4424,18 +4527,18 @@ msgstr ""
 "to the macroscopic shape of the sample. Specify the correction along each"
 " axis by :guilabel:`Shape Tensor`\\ ."
 
-#: ../../usage/inputeditorqe.rst:140
+#: ../../usage/inputeditorqe.rst:162
 #, python-brace-format
 msgid "参照物質の遮蔽テンソル :math:`\\sigma_\\mathrm{ref}` は、結果プロット画面で設定できます。"
 msgstr ""
 "You can also specify the shielding tensor of the reference compound "
 ":math:`\\sigma_\\mathrm{ref}` in the result plotting screen."
 
-#: ../../usage/inputeditorqe.rst:145
+#: ../../usage/inputeditorqe.rst:167
 msgid "フォノン分散の設定"
 msgstr "Phonon Dispersion"
 
-#: ../../usage/inputeditorqe.rst:147
+#: ../../usage/inputeditorqe.rst:169
 msgid ""
 "画面右下のメニュー |editormenuicon| から :guilabel:`Ph. Dispersion` "
 "を選ぶと、フォノン分散の設定画面が表示されます。"
@@ -4443,7 +4546,7 @@ msgstr ""
 "When you select :guilabel:`Ph. Dispersion` from the menu |editormenuicon|"
 " located at the lower right, you will find phonon dispersion settings."
 
-#: ../../usage/inputeditorqe.rst:149
+#: ../../usage/inputeditorqe.rst:171
 msgid ""
 ":guilabel:`DOS` タブの :guilabel:`Calc. DOS` 、 :guilabel:`BAND` タブの "
 ":guilabel:`Calc. Band` をそれぞれyesに設定することで、フォノン状態密度、フォノンバンドの計算を行います。"
@@ -4452,7 +4555,7 @@ msgstr ""
 "Band` in :guilabel:`BAND` tab) to perform calculation of phonon density "
 "of states (phonon bands)."
 
-#: ../../usage/inputeditorqe.rst:151
+#: ../../usage/inputeditorqe.rst:173
 msgid ""
 ":guilabel:`Non-Analytic Term` をyesに設定すると、LO-"
 "TO分裂を考慮した計算を行います。補正を有効にするために、あらかじめ :guilabel:`Phonon` で\\ |gamma|\\ 点 "
@@ -4622,7 +4725,10 @@ msgstr ""
 msgid ""
 "PythonのスクリプトからNanoLabo自体を操作したい場合は、本機能ではなく\\ :doc:`/python`\\ "
 "を使用します。2つの機能の違いは\\ :doc:`/pyinterface`\\ を参照してください。"
-msgstr "To control NanoLabo itself from Python scripts, use :doc:`/python` instead of this feature. For the difference between the two features, see :doc:`/pyinterface`."
+msgstr ""
+"To control NanoLabo itself from Python scripts, use :doc:`/python` "
+"instead of this feature. For the difference between the two features, see"
+" :doc:`/pyinterface`."
 
 #: ../../usage/jupyter.rst:18
 msgid "設定"
@@ -4837,6 +4943,54 @@ msgid "メトロポリス法"
 msgstr "Metropolis method"
 
 #: ../../usage/metro.rst:7
+msgid "学習を行ったニューラルネットワーク力場を使って、メトロポリス法（モンテカルロ法）による構造生成を行います。計算エンジンとしては、Advance/NeuralMDのメトロポリス法の機能を使用します。"
+msgstr "Generates structures by the Metropolis method (Monte Carlo method) using a trained neural network force field. The Metropolis method function of Advance/NeuralMD is used as the calculation engine."
+
+#: ../../usage/metro.rst:9
+msgid ""
+"メトロポリス法による構造生成には、NeuralMDのライセンスは必要ありません。ただし、事前に学習済みのニューラルネットワークのデータ（ "
+":file:`sannp.data` 等）が必要です。"
+msgstr "Structure generation by the Metropolis method does not require a NeuralMD license. However, data of a trained neural network (such as :file:`sannp.data`) is required in advance."
+
+#: ../../usage/metro.rst:11
+msgid "本機能は、以下の2通りの方法で使用できます。"
+msgstr "This feature can be used in the following two ways."
+
+#: ../../usage/metro.rst:17
+msgid "使い方"
+msgstr "Usage"
+
+#: ../../usage/metro.rst:18
+msgid "開き方"
+msgstr "How to open"
+
+#: ../../usage/metro.rst:19
+msgid "グランドプロジェクトでの教師データの拡充"
+msgstr "Expanding training data in a grand-project"
+
+#: ../../usage/metro.rst:20
+msgid ""
+"グランドプロジェクトの :guilabel:`Generating Geometries` で :guilabel:`Monte-Carlo "
+"(Metropolis)` を選び、 :guilabel:`Calculate MC` のボタンをクリックします（\\ "
+":ref:`grand_neumd`\\ ）。"
+msgstr "In :guilabel:`Generating Geometries` of the grand-project, select :guilabel:`Monte-Carlo (Metropolis)` and click the :guilabel:`Calculate MC` button (:ref:`grand_neumd`)."
+
+#: ../../usage/metro.rst:21
+msgid "単独のプロジェクトでの構造探索"
+msgstr "Structure search in a single project"
+
+#: ../../usage/metro.rst:22
+msgid ""
+"プロジェクトの左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックし、"
+" :guilabel:`Metropolis w/ NNP` を選択します。また、NeuralMDの設定ファイル "
+":file:`sannp.metro` をエクスプローラーで開くこともできます。"
+msgstr "Click :guilabel:`Change calculator` from the menu |projectmenuicon| at the bottom left of the project and select :guilabel:`Metropolis w/ NNP`. You can also open the NeuralMD configuration file :file:`sannp.metro` in the explorer."
+
+#: ../../usage/metro.rst:29
+msgid "グランドプロジェクトでの使用"
+msgstr "Use in a grand-project"
+
+#: ../../usage/metro.rst:31
 msgid "元構造から、学習を行ったニューラルネットワークを使って、メトロポリス法による構造生成を行います。この構造を元に教師データを作り、ニューラルネットワークを再度学習させる（強化学習）ことで、より広いエネルギーの構造をカバーするニューラルネットワーク力場を作ることができます。"
 msgstr ""
 "Generate structures from the original structure using the Metropolis "
@@ -4845,24 +4999,32 @@ msgstr ""
 "(reinforcement learning), you can develop a neural network potential that"
 " covers a broader range of structures and energies."
 
-#: ../../usage/metro.rst:9
+#: ../../usage/metro.rst:33
 msgid "元構造だけの状態ではメトロポリス法は使用できないので、最初はランダム構造を生成して教師データを作成し、初期力場を作成してください。"
 msgstr ""
 "The Metropolis method cannot be used when only the original structure is "
 "available. Initially, generate training data by creating randum "
 "structures and use this to develop the initial force field."
 
-#: ../../usage/metro.rst:14
+#: ../../usage/metro.rst:38
+msgid "単独のプロジェクトでの使用"
+msgstr "Use in a single project"
+
+#: ../../usage/metro.rst:40
+msgid "学習済みのニューラルネットワーク力場を使い、元素の入れ替えや原子の変位を繰り返して、エネルギーの低い原子配置を探索します。例えば、合金や固溶体における元素の配置や、空孔の位置の探索に利用できます。"
+msgstr "Using a trained neural network force field, searches for low-energy atomic configurations by repeatedly swapping elements and displacing atoms. For example, it can be used to search for the arrangement of elements in alloys and solid solutions, or the positions of vacancies."
+
+#: ../../usage/metro.rst:45
 msgid "設定画面"
 msgstr "Setting view"
 
-#: ../../usage/metro.rst:16
+#: ../../usage/metro.rst:47
 msgid "既にニューラルネットワークの学習を行ったグランドプロジェクトからこの画面を開いた場合、ニューラルネットワークのデータが設定された状態になっています。"
 msgstr ""
 "If the screen is opened from a grand-project that already has a trained "
 "neural network, the neural network data will be automatically loaded."
 
-#: ../../usage/metro.rst:18
+#: ../../usage/metro.rst:49
 msgid ""
 ":guilabel:`Import Data of Neural Network Potential` "
 "ボタンが赤くなっている場合、ニューラルネットワークのデータが設定されていませんので、ボタンをクリックしてデータ（ "
@@ -4873,7 +5035,7 @@ msgstr ""
 "the button to select the folder containing the data (such as "
 ":file:`sannp.data` )."
 
-#: ../../usage/metro.rst:20
+#: ../../usage/metro.rst:51
 msgid ""
 "画面右側のパネルで、メトロポリス法の設定を行います。設定項目の詳細については、NeuralMDのドキュメントにある設定ファイルの説明 "
 "`sannp.metro <https://neuralmd-"
@@ -4884,33 +5046,68 @@ msgstr ""
 "doc.readthedocs.io/en/latest/usage/metro.html>`_ configuration file "
 "description in the NeuralMD documentation."
 
-#: ../../usage/metro.rst:22
+#: ../../usage/metro.rst:53
+msgid "右下のメニュー |editormenuicon| から、以下のエディターのモードを選びます。"
+msgstr "Select one of the following editor modes from the menu |editormenuicon| at the bottom right."
+
+#: ../../usage/metro.rst:60
+msgid ":guilabel:`Atoms`"
+msgstr ""
+
+#: ../../usage/metro.rst:61
+msgid "原子の配置の設定です。"
+msgstr "Settings of the atomic configuration."
+
+#: ../../usage/metro.rst:62
+msgid ":guilabel:`Cell & Elements`"
+msgstr ""
+
+#: ../../usage/metro.rst:63
+msgid "格子ベクトルと、入れ替えを行う元素の組み合わせ（ :guilabel:`Swapping Elements` ）の設定です。"
+msgstr "Settings of the lattice vectors and the pairs of elements to be swapped (:guilabel:`Swapping Elements`)."
+
+#: ../../usage/metro.rst:64
+msgid ":guilabel:`Metropolis`"
+msgstr ""
+
+#: ../../usage/metro.rst:65
+msgid "ステップ数・温度・生成する構造の数・原子の変位量など、メトロポリス法の計算条件の設定です。"
+msgstr "Settings of the calculation conditions of the Metropolis method, such as the number of steps, temperature, number of structures to generate and atomic displacement."
+
+#: ../../usage/metro.rst:67
 msgid "原子の入れ替えのための空孔を設定したい場合は、 :guilabel:`Atoms` でElementをXに変更してください。"
 msgstr ""
 "To configure a vacancy for atom swapping, change the Element to X in the "
 ":guilabel:`Atoms`\\ section."
 
-#: ../../usage/metro.rst:24
+#: ../../usage/metro.rst:69
 msgid "設定後、左下メニューの :guilabel:`Run` から計算を実行してください。"
 msgstr ""
 "After completing the configuration, initiate the calculation by selecting"
 " :guilabel:`Run` from the lower left menu."
 
-#: ../../usage/metro.rst:31
+#: ../../usage/metro.rst:76
 msgid "結果画面"
 msgstr "Result view"
 
-#: ../../usage/metro.rst:33
+#: ../../usage/metro.rst:78
 msgid "実行後、タブに戻るとResult画面が表示されます。"
 msgstr ""
 "After initiating the calculation, return to the tab to access the Result "
 "view."
 
-#: ../../usage/metro.rst:35
+#: ../../usage/metro.rst:80
 msgid ":guilabel:`Movie` でメトロポリス法の過程を動画として確認できます。"
 msgstr ""
 "You can observe the procession of the Metropolis method through the "
 ":guilabel:`Movie`\\ feature."
+
+#: ../../usage/metro.rst:82
+msgid ""
+":guilabel:`Energy` ではステップごとの相対エネルギーの推移を、 :guilabel:`Adopted` "
+"ではステップごとの採用された構造の数をグラフで確認できます。また、 :guilabel:`IN` ・ :guilabel:`LOG` ・ "
+":guilabel:`ERR` で入力ファイル・出力ファイル・エラー出力の内容を確認できます。"
+msgstr ":guilabel:`Energy` shows a graph of the relative energy at each step, and :guilabel:`Adopted` shows the number of adopted structures at each step. You can also check the input file, output file and error output with :guilabel:`IN`, :guilabel:`LOG` and :guilabel:`ERR`."
 
 #: ../../usage/modeler.rst:5
 msgid "モデラ―"
@@ -4947,11 +5144,43 @@ msgstr ""
 "After completing the editing, click the back button |back| in the lower "
 "left corner to return to the project view."
 
+#: ../../usage/modeler.rst:15
+msgid "画面右側のパネル上部の :guilabel:`Controls` には、以下の操作ボタンがあります。"
+msgstr ":guilabel:`Controls` at the top of the right panel has the following buttons."
+
+#: ../../usage/modeler.rst:17
+msgid ""
+":guilabel:`Undo` （ :kbd:`Ctrl` + :kbd:`Z` ） / :guilabel:`Redo` （ "
+":kbd:`Ctrl` + :kbd:`Shift` + :kbd:`Z` ）"
+msgstr ""
+
+#: ../../usage/modeler.rst:18
+msgid "直前の編集を取り消す／やり直します。macOSでは :kbd:`Ctrl` を :kbd:`command` と読み替えてください。"
+msgstr "Undoes / redoes the last edit. On macOS, read :kbd:`Ctrl` as :kbd:`command`."
+
 #: ../../usage/modeler.rst:20
+msgid ":guilabel:`Screen-shot`"
+msgstr ""
+
+#: ../../usage/modeler.rst:21
+msgid "ビューワーに表示中の構造を画像ファイルに保存します。"
+msgstr "Saves the structure shown in the viewer as an image file."
+
+#: ../../usage/modeler.rst:23
+msgid ":guilabel:`Operations for Viewer`"
+msgstr ""
+
+#: ../../usage/modeler.rst:24
+msgid ""
+"原子の中心への移動、軸方向からの表示、回転、拡大・縮小など、視点を微調整するためのウィンドウを開きます（\\ :ref:`viewpoint`\\"
+" ）。"
+msgstr "Opens a window for fine-tuning the view, such as centering the atoms, viewing along an axis, rotating and zooming (:ref:`viewpoint`)."
+
+#: ../../usage/modeler.rst:31
 msgid "Autopilot"
 msgstr ""
 
-#: ../../usage/modeler.rst:22
+#: ../../usage/modeler.rst:33
 msgid ""
 "ChatGPTを活用し、自然言語による命令でモデルを作成する機能です。モデラー画面右下の :guilabel:`Autopilot` ボタン "
 "|autopilot| をクリックすると命令文の入力欄が表示されます。"
@@ -4961,11 +5190,11 @@ msgstr ""
 "|autopilot| in the bottom right corner of the modeler screen will display"
 " an input field for entering instructions."
 
-#: ../../usage/modeler.rst:83
+#: ../../usage/modeler.rst:94
 msgid "autopilot"
 msgstr ""
 
-#: ../../usage/modeler.rst:26
+#: ../../usage/modeler.rst:37
 msgid ""
 "作成したいモデルの説明を入力してください。 |autopilot_speech| ボタンで音声入力もできます。 "
 "|autopilot_submit| ボタンで送信します。 |autopilot_close| ボタンで元の画面に戻ります。"
@@ -4975,29 +5204,29 @@ msgstr ""
 "|autopilot_submit| button. Return to the previous screen with the "
 "|autopilot_close| button."
 
-#: ../../usage/modeler.rst:84
+#: ../../usage/modeler.rst:95
 msgid "autopilot_speech"
 msgstr ""
 
-#: ../../usage/modeler.rst:85
+#: ../../usage/modeler.rst:96
 msgid "autopilot_submit"
 msgstr ""
 
-#: ../../usage/modeler.rst:86
+#: ../../usage/modeler.rst:97
 msgid "autopilot_close"
 msgstr ""
 
-#: ../../usage/modeler.rst:28
+#: ../../usage/modeler.rst:39
 msgid "命令文の例"
 msgstr "Examples of instructions"
 
-#: ../../usage/modeler.rst:34
+#: ../../usage/modeler.rst:45
 msgid "「NMC電極の110表面と、1mol/LのLiBF4のEC:DMC(7:3)溶液の固液界面」"
 msgstr ""
 "\"The solid-liquid interface between the 110 surface of NMC electrode and"
 " 1 mol/L LiBF4 in EC:DMC (7:3) solution\""
 
-#: ../../usage/modeler.rst:36
+#: ../../usage/modeler.rst:47
 msgid ""
 "層状LiCoO\\ `2`:sub:\\ のスーパーセルを作り、CoをMnとNiに置換して(110)スラブを作った後、EC、DMC、Li\\ "
 "`+`:sup:\\ 、BF\\ `4`:sub:\\ `-`:sup:\\ を指定された割合でパッキングします。"
@@ -5006,43 +5235,43 @@ msgstr ""
 " Ni and create a (110) slab, then pack EC, DMC, Li\\ `+`:sup:\\ , and "
 "BF\\ `4`:sub:\\ `-`:sup:\\ in the specified ratio."
 
-#: ../../usage/modeler.rst:38
+#: ../../usage/modeler.rst:49
 msgid "|2emdash| AIがNMC電極の意味を理解した上でモデリングします。"
 msgstr ""
 "|2emdash| AI will model with an understanding of what an NMC electrode "
 "means."
 
-#: ../../usage/modeler.rst:45
+#: ../../usage/modeler.rst:56
 msgid "「Fe/Ni/Cr/Mn＝7/1/1/1の合金」"
 msgstr "\"An alloy with Fe/Ni/Cr/Mn ratio = 7/1/1/1\""
 
-#: ../../usage/modeler.rst:47
+#: ../../usage/modeler.rst:58
 msgid "Feのスーパーセルを作成した後、FeをNiに10.0%置換、FeをCrに11.1%置換、FeをMnに12.5%置換します。"
 msgstr ""
 "Create a supercell of Fe, then substitute 10.0% of Fe with Ni, 11.1% of "
 "Fe with Cr, and 12.5% of Fe with Mn."
 
-#: ../../usage/modeler.rst:49
+#: ../../usage/modeler.rst:60
 msgid "|2emdash| AIが元素置換率を自動計算してくれます。"
 msgstr "|2emdash| AI will automatically calculate the element substitution rates."
 
-#: ../../usage/modeler.rst:56
+#: ../../usage/modeler.rst:67
 msgid "「ZrO2(001)/Rh(111) + 2 x NO\\@hollow」"
 msgstr "\"ZrO2(001)/Rh(111) + 2 x NO\\@hollow\""
 
-#: ../../usage/modeler.rst:58
+#: ../../usage/modeler.rst:69
 msgid "ZrO\\ `2`:sub:\\ (001)とRh(111)の界面モデルを作成して、その上に一酸化窒素分子をホローサイトに2つ吸着させます。"
 msgstr ""
 "Create an interface model of ZrO\\ 2:sub:\\ (001) and Rh(111), then "
 "adsorb two nitric oxide molecules on hollow sites on top of it."
 
-#: ../../usage/modeler.rst:60
+#: ../../usage/modeler.rst:71
 msgid "|2emdash| AIは化学式を使った曖昧な表現も理解します。"
 msgstr ""
 "|2emdash| AI understands ambiguous expressions using chemical formulas as"
 " well."
 
-#: ../../usage/modeler.rst:63
+#: ../../usage/modeler.rst:74
 msgid ""
 "命令文が解釈されると、それに対応するモデラーの操作手順が表示されます。\\ :guilabel:`Run`\\ "
 "をクリックすると実際に手順が実行されます。"
@@ -5050,51 +5279,51 @@ msgstr ""
 "When the instruction is interpreted, the corresponding modeler operation "
 "steps are displayed. Clicking :guilabel:`Run` will execute these steps."
 
-#: ../../usage/modeler.rst:67
+#: ../../usage/modeler.rst:78
 msgid "Full-Auto"
 msgstr ""
 
-#: ../../usage/modeler.rst:69
+#: ../../usage/modeler.rst:80
 msgid "ユーザーが操作することなく、すべてのステップが自動的に実行され、モデルが作成されます。"
 msgstr ""
 "All steps are automatically executed and the model is created without any"
 " user intervention."
 
-#: ../../usage/modeler.rst:71
+#: ../../usage/modeler.rst:82
 msgid "Semi-Auto"
 msgstr ""
 
-#: ../../usage/modeler.rst:73
+#: ../../usage/modeler.rst:84
 msgid "各ステップで説明が表示され、それに従いユーザーが操作を行います。パラメーター等の詳細を手動で設定したい場合に便利です。"
 msgstr ""
 "An explanation is shown at each step, guiding the user through the "
 "operations. This is useful when you want to manually set details such as "
 "parameters."
 
-#: ../../usage/modeler.rst:75
+#: ../../usage/modeler.rst:86
 msgid "左下の矢印が赤く |back_red| なっている場合、クリックすることで次のステップに進みます。"
 msgstr ""
 "When the arrow in the bottom left turns red |back_red|, click it to "
 "proceed to the next step."
 
-#: ../../usage/modeler.rst:87
+#: ../../usage/modeler.rst:98
 msgid "back_red"
 msgstr ""
 
-#: ../../usage/modeler.rst:77
+#: ../../usage/modeler.rst:88
 msgid "本機能は外部のサーバーに接続して実行されるため、インターネット接続が必要です。"
 msgstr ""
 "This feature requires an internet connection as it is executed by "
 "connecting to an external server."
 
-#: ../../usage/modeler.rst:79
+#: ../../usage/modeler.rst:90
 msgid "命令文の送信、音声入力にはそれぞれ1日当たりの上限を設定しています。上限に達した場合、当日中は当該の機能を使用できなくなります。"
 msgstr ""
 "A daily limit is set for sending instructions and voice input, "
 "respectively. When the limit is reached, the function will be unavailable"
 " for the rest of the day."
 
-#: ../../usage/modeler.rst:81
+#: ../../usage/modeler.rst:92
 msgid ""
 "左上メニュー |mainmenuicon| から :menuselection:`Properties --> Autopilot` "
 "で設定画面を開きます。利用規約の確認や、命令文の製品開発への利用を許可するかの設定変更もこちらで行えます。"
@@ -5105,11 +5334,11 @@ msgstr ""
 "setting to allow the use of instructional text for product development "
 "here."
 
-#: ../../usage/modeler.rst:100
+#: ../../usage/modeler.rst:111
 msgid "並進移動"
 msgstr "Translation"
 
-#: ../../usage/modeler.rst:102
+#: ../../usage/modeler.rst:113
 msgid ""
 ":guilabel:`Cell` タブの :guilabel:`Translation of Cell` "
 "で、すべての原子を同じ方向・距離に移動させます。各単位格子ベクトルのスライダーを動かすと、リアルタイムでビューワーに反映されます。"
@@ -5119,11 +5348,11 @@ msgstr ""
 "distance. The changes made to the vector sliders will be immediately "
 "reflected in the viewer in real-time."
 
-#: ../../usage/modeler.rst:107
+#: ../../usage/modeler.rst:118
 msgid "スーパーセル"
 msgstr "Super cell"
 
-#: ../../usage/modeler.rst:109
+#: ../../usage/modeler.rst:120
 msgid ""
 ":guilabel:`Cell` タブの :guilabel:`Super Cell` で、単位格子を繰り返した構造のスーパーセルを作成します。 "
 ":guilabel:`Scaling` 欄の3つのテキストボックスに、a、b、c軸方向の繰り返し回数をそれぞれ入力し、 "
@@ -5135,11 +5364,11 @@ msgstr ""
 "boxes in the :guilabel:`Scaling` field, and then click "
 ":guilabel:`Build`\\ ."
 
-#: ../../usage/modeler.rst:116
+#: ../../usage/modeler.rst:127
 msgid "より一般的なスーパーセル"
 msgstr "Non-diagonal super cell expansion"
 
-#: ../../usage/modeler.rst:118
+#: ../../usage/modeler.rst:129
 msgid ""
 ":guilabel:`Lattice` タブの :guilabel:`Super Lattice` "
 "では、各軸方向の繰り返しにとどまらず、格子ベクトルの方向の取り直しを伴うようなより一般的なスーパーセルが生成できます。"
@@ -5148,7 +5377,7 @@ msgstr ""
 "axes but including the redefinition of the lattice vectors, utilize the "
 ":guilabel:`Super Lattice` function in :guilabel:`Lattice` tab. "
 
-#: ../../usage/modeler.rst:120
+#: ../../usage/modeler.rst:131
 msgid ""
 ":guilabel:`As Miller Index` : "
 "各格子ベクトルの変換先をミラー指数で指定（つまり、格子ベクトルに対する変換行列を入力）します。"
@@ -5157,50 +5386,50 @@ msgstr ""
 "vector using Miller indices (i.e. enter the transformation matrix for "
 "lattice vectors)."
 
-#: ../../usage/modeler.rst:122
+#: ../../usage/modeler.rst:133
 msgid ":guilabel:`As Dual Vector` : 入力値の逆数の比に対し、それと等しくなるような最小の整数比を計算して、ミラー指数とします。"
 msgstr ""
 ":guilabel:`As Dual Vector` : calculate the smallest integer ratio that is"
 " equal to the reciprocal ratio of the entered values and use it as the "
 "Miller indices."
 
-#: ../../usage/modeler.rst:124
+#: ../../usage/modeler.rst:135
 msgid "変換行列の各成分が整数であることにより、変換後の格子もまた単位格子となります。"
 msgstr ""
 "Since each element of the transformation matrix is an integer, the "
 "transformed lattice once again becomes a unit lattice."
 
-#: ../../usage/modeler.rst:131
+#: ../../usage/modeler.rst:142
 msgid "格子ベクトルの編集"
 msgstr "Edit lattice vectors"
 
-#: ../../usage/modeler.rst:133
+#: ../../usage/modeler.rst:144
 msgid ":guilabel:`Lattice` タブの :guilabel:`Lattice Vectors` で、格子ベクトルの編集をします。"
 msgstr ""
 "To edit the lattice vector, use the :guilabel:`Lattice Vectors` function "
 "in the :guilabel:`Lattice` tab."
 
-#: ../../usage/modeler.rst:135
+#: ../../usage/modeler.rst:146
 msgid ":guilabel:`Affine Positions` : 格子と同時に原子座標も変換します。"
 msgstr ""
 ":guilabel:`Affine Positions` : atom coordinates are converted along with "
 "the lattice transformation."
 
-#: ../../usage/modeler.rst:137
+#: ../../usage/modeler.rst:148
 msgid ":guilabel:`Leave Positions` : 原子座標は変換しません。"
 msgstr ":guilabel:`Leave Positions` : atom coordinates remain unchanged."
 
-#: ../../usage/modeler.rst:139
+#: ../../usage/modeler.rst:150
 msgid ":guilabel:`Refine` をクリックすると、Quantum ESPRESSOのブラベー格子表現に適した格子ベクトルへの変換を行います。"
 msgstr ""
 "Select :guilabel:`Refine` to adjust the lattice vectors, ensuring they "
 "are compatible for Bravais lattice representation in Quantum ESPRESSO."
 
-#: ../../usage/modeler.rst:144
+#: ../../usage/modeler.rst:155
 msgid "原子位置の調整"
 msgstr "Positions of Atoms"
 
-#: ../../usage/modeler.rst:146
+#: ../../usage/modeler.rst:157
 msgid ""
 "位置を調整したい原子を選択してから、 :guilabel:`Atom` タブの :guilabel:`Start Modeling` "
 "をクリックします。"
@@ -5208,7 +5437,7 @@ msgstr ""
 "Select the atom(s) whose positions you wish to adjust, and then click "
 ":guilabel:`Start Modeling` in the :guilabel:`Atom` tab."
 
-#: ../../usage/modeler.rst:148
+#: ../../usage/modeler.rst:159
 msgid ""
 "|Delta|\\ X(\\ |Delta|\\ Y, |Delta|\\ Z) / Angs. "
 "のスライダーで、各座標軸方向に移動します。スライダーの右クリックメニューの :guilabel:`Input directly` "
@@ -5219,7 +5448,7 @@ msgstr ""
 "the value directly through the :guilabel:`Input directly` option in the "
 "right-click menu."
 
-#: ../../usage/modeler.rst:150
+#: ../../usage/modeler.rst:161
 msgid ""
 ":guilabel:`X(Y, Z)-Mobility` "
 "で、各座標軸方向の固定・可動を設定します。この設定は構造最適化や分子動力学計算を行う際に適用されます。"
@@ -5228,7 +5457,7 @@ msgstr ""
 " the coordinate axes. This setting is applied for structural optimization"
 " or molecular dynamics calculations."
 
-#: ../../usage/modeler.rst:152
+#: ../../usage/modeler.rst:163
 msgid ""
 ":guilabel:`Rotation` で、選択原子の幾何中心に対して回転移動します。 :guilabel:`Rotate Atoms` "
 "をクリックすると球が表示されますので、ドラッグして回転移動を行います。 :kbd:`Esc` キーを押すと、位置が確定します。"
@@ -5238,15 +5467,15 @@ msgstr ""
 "Atoms`\\ , a sphere appears, then drag this sphere to rotate the atoms. "
 "Press :kbd:`Esc` to set their position."
 
-#: ../../usage/modeler.rst:161
+#: ../../usage/modeler.rst:172
 msgid "結晶格子の変換"
 msgstr "Conversion of crystal lattice"
 
-#: ../../usage/modeler.rst:163
+#: ../../usage/modeler.rst:174
 msgid "モデルの格子ベクトルを再定義し、結晶格子を変換します。"
 msgstr "Redefine the model's lattice vector to transform the crystal lattice."
 
-#: ../../usage/modeler.rst:165
+#: ../../usage/modeler.rst:176
 msgid ""
 ":guilabel:`Crystal` タブの :guilabel:`Conversion of Cell Type` の各 "
 ":guilabel:`Build` ボタンをクリックすると、変換が行われます。"
@@ -5254,58 +5483,76 @@ msgstr ""
 "In the :guilabel:`Crystal` tab, click the corresponding :guilabel:`Build`"
 " button to perform the conversion."
 
-#: ../../usage/modeler.rst:167
+#: ../../usage/modeler.rst:178
 msgid "Finding a Primitive Cell"
 msgstr ""
 
-#: ../../usage/modeler.rst:168
+#: ../../usage/modeler.rst:179
 msgid "Finding a Standard Cell"
 msgstr ""
 
-#: ../../usage/modeler.rst:169
+#: ../../usage/modeler.rst:180
 msgid "基本単位胞・慣用単位胞を自動的に決定し、相互に変換します。"
 msgstr "automatically find and convert to primitive / standard cell."
 
-#: ../../usage/modeler.rst:173
+#: ../../usage/modeler.rst:184
 msgid "More Symmetric Cell"
 msgstr ""
 
-#: ../../usage/modeler.rst:174
+#: ../../usage/modeler.rst:185
 msgid "ある程度の原子位置のずれを許容し、より対称性の高い結晶構造を探索します。 |settingicon| ボタンから対称性判定の閾値を設定できます。"
 msgstr ""
 "Discover a more symmetric crystal structure, permitting some variation in"
 " atom locations. You can specify the tolerance threshold using the "
 "|settingicon| button."
 
-#: ../../usage/modeler.rst:178
+#: ../../usage/modeler.rst:189
 msgid "Hexagonal -> Orthorhombic"
 msgstr ""
 
-#: ../../usage/modeler.rst:179
+#: ../../usage/modeler.rst:190
 msgid "Orthorhombic -> Hexagonal"
 msgstr ""
 
-#: ../../usage/modeler.rst:180
+#: ../../usage/modeler.rst:191
 msgid "六方晶・直方晶（斜方晶）を相互に変換します。"
 msgstr "Transform into hexagonal crystal / orthorhombic crystal."
 
-#: ../../usage/modeler.rst:184
+#: ../../usage/modeler.rst:195
 msgid ""
-"また、 :guilabel:`Cell` タブの :guilabel:`Operation for Axis` "
+"また、 :guilabel:`Cell` タブの :guilabel:`Operations for Axis` "
 "の各ボタンで、格子ベクトルの反転操作、および格子ベクトルの入れ替えができます。"
-msgstr ""
-"Additionally, by using the :guilabel:`Operation for Axis` buttons in the "
-":guilabel:`Cell` tab, you can flip / swap the lattice vectors."
+msgstr "Additionally, by using the :guilabel:`Operations for Axis` buttons in the :guilabel:`Cell` tab, you can flip / swap the lattice vectors."
 
-#: ../../usage/modeler.rst:189
+#: ../../usage/modeler.rst:197
+msgid ":guilabel:`Inversion`"
+msgstr ""
+
+#: ../../usage/modeler.rst:198
+msgid ""
+":guilabel:`a-axis` ・ :guilabel:`b-axis` ・ :guilabel:`c-axis` "
+"で、それぞれの格子ベクトルの向きを反転します。"
+msgstr ":guilabel:`a-axis`, :guilabel:`b-axis` and :guilabel:`c-axis` reverse the direction of the respective lattice vector."
+
+#: ../../usage/modeler.rst:200
+msgid ":guilabel:`Swapping`"
+msgstr ""
+
+#: ../../usage/modeler.rst:201
+msgid ""
+":guilabel:`a <--> b` ・ :guilabel:`a <--> c` ・ :guilabel:`b <--> c` "
+"で、2つの格子ベクトルを入れ替えます。"
+msgstr ":guilabel:`a <--> b`, :guilabel:`a <--> c` and :guilabel:`b <--> c` swap two lattice vectors."
+
+#: ../../usage/modeler.rst:206
 msgid "元素置換"
 msgstr "Element substitution"
 
-#: ../../usage/modeler.rst:191
+#: ../../usage/modeler.rst:208
 msgid "モデル中の原子の一部を異なる種類に変更します。"
 msgstr "Replace certain atoms in the model for different types of atoms."
 
-#: ../../usage/modeler.rst:193
+#: ../../usage/modeler.rst:210
 msgid ""
 ":guilabel:`Crystal` タブの :guilabel:`Element Substitution` にある "
 ":guilabel:`Start Modeling` をクリックすると、元素置換を行う画面が表示されます。"
@@ -5314,7 +5561,7 @@ msgstr ""
 ":guilabel:`Element Substitution` to display the element substitution "
 "view."
 
-#: ../../usage/modeler.rst:195
+#: ../../usage/modeler.rst:212
 msgid ""
 ":guilabel:`Element to be Substituted` （置換元の元素）、 :guilabel:`For What "
 "Element ?` （置換先の元素）、 :guilabel:`Super Cell` （スーパーセルを作成する場合その繰り返し回数）、 "
@@ -5332,23 +5579,23 @@ msgstr ""
 "symmetry. Clicking :guilabel:`Build` again will show a different "
 "structure with the same substitution settings."
 
-#: ../../usage/modeler.rst:197 ../../usage/modeler.rst:210
-#: ../../usage/modeler.rst:229 ../../usage/modeler.rst:256
-#: ../../usage/modeler.rst:326 ../../usage/modeler.rst:356
+#: ../../usage/modeler.rst:214 ../../usage/modeler.rst:227
+#: ../../usage/modeler.rst:246 ../../usage/modeler.rst:282
+#: ../../usage/modeler.rst:352 ../../usage/modeler.rst:382
 msgid "左下の戻るボタン |back| をクリックすると、ビューワーに表示されている構造が確定され、モデラ―画面に戻ります。"
 msgstr ""
 "Click the back button |back| locatded at the lower left to return to "
 "modeler view."
 
-#: ../../usage/modeler.rst:202
+#: ../../usage/modeler.rst:219
 msgid "点欠陥（空孔）"
 msgstr "Point defect (vacancy)"
 
-#: ../../usage/modeler.rst:204
+#: ../../usage/modeler.rst:221
 msgid "モデル中の原子の一部を取り除き、点欠陥（空孔）を作成します。"
 msgstr "Remove atoms from the model to create point defects (vacancies)."
 
-#: ../../usage/modeler.rst:206
+#: ../../usage/modeler.rst:223
 msgid ""
 ":guilabel:`Crystal` タブの :guilabel:`Lattice Defect` にある :guilabel:`Start "
 "Modeling` をクリックすると、点欠陥を作成する画面が表示されます。"
@@ -5356,7 +5603,7 @@ msgstr ""
 "In the :guilabel:`Crystal` tab, click on :guilabel:`Start Modeling` under"
 " :guilabel:`Lattice Defect` to access the lattice defect view."
 
-#: ../../usage/modeler.rst:208
+#: ../../usage/modeler.rst:225
 msgid ""
 ":guilabel:`Element to be Removed` （取り除く元素）、 :guilabel:`Super Cell` "
 "（スーパーセルを作成する場合その繰り返し回数）、 :guilabel:`Rate of Lattice Defect` "
@@ -5374,17 +5621,17 @@ msgstr ""
 "viewer, including symmetry. Clicking :guilabel:`Build` again will show a "
 "different structure, but with the same defect setting."
 
-#: ../../usage/modeler.rst:215
+#: ../../usage/modeler.rst:232
 msgid "スラブモデル"
 msgstr "Slab model"
 
-#: ../../usage/modeler.rst:217
+#: ../../usage/modeler.rst:234
 msgid "表面などの非周期系を近似的に周期的境界条件で扱う、スラブ近似のためのモデルを作成します。"
 msgstr ""
 "Build a model for slab approximation, where non-periodic systems like "
 "surfaces are approximated using periodic boundary conditions."
 
-#: ../../usage/modeler.rst:219
+#: ../../usage/modeler.rst:236
 msgid ""
 ":guilabel:`Slab` タブの :guilabel:`Slab Model` で、表面となる結晶面をミラー指数で指定し、 "
 ":guilabel:`Build` をクリックすると、スラブモデルの詳細設定を行う画面が表示されます。"
@@ -5393,7 +5640,7 @@ msgstr ""
 " Miller indices, then click :guilabel:`Build`\\ . This action will "
 "display a detailed view of the slab model settings."
 
-#: ../../usage/modeler.rst:221
+#: ../../usage/modeler.rst:238
 msgid ""
 "スラブの厚さを :guilabel:`Slab System` の :guilabel:`Width / Cell` スライダーで、真空層の厚さを"
 " :guilabel:`Vacuum of a Side` の :guilabel:`Width / Angs.` スライダーで変更します。 "
@@ -5407,7 +5654,7 @@ msgstr ""
 "the slab, enter the repeat count in the text boxes under :guilabel:`Area "
 "Scaling` and then click :guilabel:`Build`."
 
-#: ../../usage/modeler.rst:223
+#: ../../usage/modeler.rst:240
 msgid ""
 "複数の異なる表面原子構造が存在する場合、 :guilabel:`Kind of Surface` "
 "に複数の候補が表示されますので、クリックして選択してください。"
@@ -5416,32 +5663,56 @@ msgstr ""
 "preferred option from the list of candidates displayed under "
 ":guilabel:`Kind of Surface`\\ ."
 
-#: ../../usage/modeler.rst:225
+#: ../../usage/modeler.rst:242
 msgid "変更はリアルタイムでビューワーに反映されます。"
 msgstr "Modifications are updated and displayed in the viewer in real-time."
 
-#: ../../usage/modeler.rst:227
+#: ../../usage/modeler.rst:244
 msgid ":guilabel:`Initialize Model` をクリックすると、詳細設定を行う前（スラブモデル画面を開いた時点）の状態に戻ります。"
 msgstr ""
 "Click :guilabel:`Initialize Model` to revert to the state prior to "
 "detailed settings being applied (as it was when the slab model view was "
 "first opened)."
 
-#: ../../usage/modeler.rst:231
+#: ../../usage/modeler.rst:248
 msgid "また、スラブモデル作成後、 :guilabel:`Editing Slab Model` の各ボタンから、スラブモデルに対する追加の編集が可能です。"
 msgstr ""
 "Once the slab model is built, additional modifications can be made using "
 "the :guilabel:`Editing Slab Model` buttons."
 
-#: ../../usage/modeler.rst:240
+#: ../../usage/modeler.rst:250
+msgid ":guilabel:`Finding a Primitive Slab`"
+msgstr ""
+
+#: ../../usage/modeler.rst:251
+msgid "スラブの面内方向の単位胞を、より小さな基本単位胞に変換します。"
+msgstr "Converts the in-plane unit cell of the slab into a smaller primitive cell."
+
+#: ../../usage/modeler.rst:253
+msgid ":guilabel:`Upside-Down along c-axis`"
+msgstr ""
+
+#: ../../usage/modeler.rst:254
+msgid "スラブをc軸方向に上下反転します。"
+msgstr "Turns the slab upside down along the c-axis."
+
+#: ../../usage/modeler.rst:256
+msgid ":guilabel:`Changing Vacuum's Width`"
+msgstr ""
+
+#: ../../usage/modeler.rst:257
+msgid "真空層の厚さを変更します。"
+msgstr "Changes the thickness of the vacuum layer."
+
+#: ../../usage/modeler.rst:266
 msgid "分子吸着"
 msgstr "Molecules adsorption"
 
-#: ../../usage/modeler.rst:242
+#: ../../usage/modeler.rst:268
 msgid "スラブモデルの表面に分子を吸着します。"
 msgstr "Adsorb molecules onto the slab model."
 
-#: ../../usage/modeler.rst:244
+#: ../../usage/modeler.rst:270
 msgid ""
 "スラブモデルを用意し、:guilabel:`Slab` タブの :guilabel:`Molecular Adsorption onto "
 "Slab` にある :guilabel:`Start Modeling` をクリックしてください。分子吸着を行う画面が表示されます。"
@@ -5450,7 +5721,7 @@ msgstr ""
 ":guilabel:`Start Modeling` under :guilabel:`Molecular Adsorption onto "
 "Slab` to display the view of molecules adsorbing onto the slab."
 
-#: ../../usage/modeler.rst:246
+#: ../../usage/modeler.rst:272
 msgid ""
 ":guilabel:`Adsorbate Molecule / Atom` （吸着する分子）、 :guilabel:`Adsorption "
 "Site` （吸着サイトの種類）を順に設定してください。 :guilabel:`Next` で次の項目、 :guilabel:`Previous`"
@@ -5460,7 +5731,7 @@ msgstr ""
 ":guilabel:`Adsorption Site`\\ . To navigate through the items, click "
 ":guilabel:`Next` ( :guilabel:`Previous` ) to move forward (go back) ."
 
-#: ../../usage/modeler.rst:248
+#: ../../usage/modeler.rst:274
 msgid ""
 ":guilabel:`Adsorbate Molecule` はあらかじめ用意されたものに加え、左上メニュー |mainmenuicon| から "
 ":menuselection:`Import --> Import Adsorbate molecule` でインポートしたものも使えます。"
@@ -5470,7 +5741,7 @@ msgstr ""
 ":menuselection:`Import --> Import Adsorbate molecule` from the main menu "
 "|mainmenuicon| located at the top-left."
 
-#: ../../usage/modeler.rst:250
+#: ../../usage/modeler.rst:276
 msgid ""
 "吸着の方法には、:guilabel:`Adsorption to Single Site` （選択した単一サイトへの吸着）と、 "
 ":guilabel:`Rate of Occupied Sites` （サイトの占有率を指定した吸着）があります。使用したい方を選択してください。"
@@ -5479,7 +5750,7 @@ msgstr ""
 ":guilabel:`Adsorption to Single Site` and :guilabel:`Rate of Occupied "
 "Sites`\\ . Please choose the one you would like to use."
 
-#: ../../usage/modeler.rst:252
+#: ../../usage/modeler.rst:278
 msgid ""
 ":guilabel:`Adsorption to Single Site` "
 "では、a軸・b軸方向の位置をスライダーで変更するか、サイトに振られた通し番号を使って、サイトを指定してください。"
@@ -5488,7 +5759,7 @@ msgstr ""
 " axis by using the sliders, or specify the site by using the serial "
 "number assigned to each site."
 
-#: ../../usage/modeler.rst:254
+#: ../../usage/modeler.rst:280
 msgid ""
 ":guilabel:`Rate of Occupied Sites` では、占有率を入力して :guilabel:`Build` "
 "をクリックすると、分子を吸着した構造がビューワー内に表示されます。そのまま再度 :guilabel:`Build` "
@@ -5499,17 +5770,17 @@ msgstr ""
 " viewer. Clicking :guilabel:`Build` again will show a different structure"
 " while maintaining the same settings."
 
-#: ../../usage/modeler.rst:267
+#: ../../usage/modeler.rst:293
 msgid "界面モデル（Pro版のみ）"
 msgstr "Interface model (Pro version only)"
 
-#: ../../usage/modeler.rst:269
+#: ../../usage/modeler.rst:295
 msgid "格子定数の異なる2つの結晶モデルから、界面モデルを作成します。"
 msgstr ""
 "Construct an interface model by combining two crystal models that have "
 "different lattice constants."
 
-#: ../../usage/modeler.rst:271
+#: ../../usage/modeler.rst:297
 msgid ""
 ":guilabel:`Slab` タブの :guilabel:`Interface Model` にある :guilabel:`Start "
 "Modeling` をクリックしてください。界面モデル作成を行う画面が表示されます。"
@@ -5517,7 +5788,7 @@ msgstr ""
 "In the :guilabel:`Slab` tab, click on :guilabel:`Start Modeling` under "
 ":guilabel:`Interface Model` to display the interface model view."
 
-#: ../../usage/modeler.rst:273
+#: ../../usage/modeler.rst:299
 msgid ""
 "まず、2つのスラブモデルを作成します。画面左のモデルに対し、表面となる結晶面を :guilabel:`Miller Index` で指定し、 "
 ":guilabel:`Build` をクリックしてスラブモデルを作成します。続けて、右上に赤く表示されているimportボタン "
@@ -5532,17 +5803,17 @@ msgstr ""
 "Once this model appears on the right-hand side, input the Miller indices "
 "and create another slab model following the the same way."
 
-#: ../../usage/modeler.rst:283
+#: ../../usage/modeler.rst:309
 msgid "import_red"
 msgstr ""
 
-#: ../../usage/modeler.rst:275
+#: ../../usage/modeler.rst:301
 msgid "中央の :guilabel:`Build Interface` ボタンをクリックすると、界面を作成する画面に移ります。"
 msgstr ""
 "Click the :guilabel:`Build Interface` button in the middle to proceed to "
 "build interface view."
 
-#: ../../usage/modeler.rst:279
+#: ../../usage/modeler.rst:305
 msgid ""
 ":guilabel:`Acceptable Strain` （許容する格子定数の歪み）を入力し、  :guilabel:`Next` "
 "をクリックすると、界面を探索し、結果が表示されます。問題が無ければ、さらに  :guilabel:`Next` "
@@ -5555,7 +5826,7 @@ msgstr ""
 " along the a/b-axis using the sliders. To  optimize the inter-slab "
 "distance with classical force field, click :guilabel:`Optimize`."
 
-#: ../../usage/modeler.rst:281
+#: ../../usage/modeler.rst:307
 msgid ""
 "ビューワー右上の :guilabel:`finish modeling` ボタン |finish| "
 "をクリックすると、表示されている構造が確定され、モデラー画面に戻ります。"
@@ -5564,15 +5835,15 @@ msgstr ""
 "upper right corner of the viewer. This will fix the structure and return "
 "to modeler view."
 
-#: ../../usage/modeler.rst:284
+#: ../../usage/modeler.rst:310
 msgid "finish"
 msgstr ""
 
-#: ../../usage/modeler.rst:291
+#: ../../usage/modeler.rst:317
 msgid "分子エディタ―"
 msgstr "Drawing a molecule"
 
-#: ../../usage/modeler.rst:295
+#: ../../usage/modeler.rst:321
 msgid ""
 ":guilabel:`Molecule` タブの :guilabel:`Drawing a Molecule` にある "
 ":guilabel:`Start Modeling` "
@@ -5584,7 +5855,7 @@ msgstr ""
 "model appears on the right side. The structure that you created on the "
 "editor will be displayed as 3D model in real time."
 
-#: ../../usage/modeler.rst:297
+#: ../../usage/modeler.rst:323
 msgid ""
 "エディターの使用方法については、JSMEの\\ `ヘルプ <https://jsme-"
 "editor.github.io/help.html>`_\\ を参照してください。"
@@ -5592,22 +5863,22 @@ msgstr ""
 "For guidance on using the editer, please refer to JSME `Help <https"
 "://jsme-editor.github.io/help.html>`_ documentation."
 
-#: ../../usage/modeler.rst:301
+#: ../../usage/modeler.rst:327
 msgid "左下の戻るボタン |back| をクリックすると、作図した構造が確定され、モデラ―画面に戻ります。このとき前のモデルは上書きされます。"
 msgstr ""
 "Click the back button |back| located at the lower left corner to return "
 "to the modeler view. Be aware that the previous model will be "
 "overwritten."
 
-#: ../../usage/modeler.rst:306
+#: ../../usage/modeler.rst:332
 msgid "分子充填"
 msgstr "Packing molecules"
 
-#: ../../usage/modeler.rst:308
+#: ../../usage/modeler.rst:334
 msgid "モデルの空いている領域に、小分子を充填します。"
 msgstr "Pack small molecules into the empty space in the model."
 
-#: ../../usage/modeler.rst:310
+#: ../../usage/modeler.rst:336
 msgid ""
 "分子を充填できる空間を持ったモデルを用意し、:guilabel:`Molecule` タブの :guilabel:`Packing "
 "Molecules` にある :guilabel:`Start Modeling` をクリックしてください。分子充填を行う画面が表示されます。"
@@ -5616,7 +5887,7 @@ msgstr ""
 " the :guilabel:`Crystal` tab, click on :guilabel:`Start Modeling` under "
 ":guilabel:`Packing Molecules` to access the view for packing molecules."
 
-#: ../../usage/modeler.rst:312
+#: ../../usage/modeler.rst:338
 msgid ""
 "右側のパネルの :guilabel:`Molecules to be Packed` "
 "で、充填する分子とその数を設定します。最初は分子のリストに水が設定されています。"
@@ -5625,7 +5896,7 @@ msgstr ""
 "the :guilabel:`Molecules to be Packed`\\ . Initially, water is present in"
 " the molecules list."
 
-#: ../../usage/modeler.rst:314
+#: ../../usage/modeler.rst:340
 msgid ""
 "リストに分子を追加するには、 |add| "
 "ボタンをクリックします。エクスプローラーが表示されますので、分子をダブルクリックして選択してください。この場で "
@@ -5638,13 +5909,13 @@ msgstr ""
 "molecule is added to the list, specify the quantity of this molecule to "
 "be packed."
 
-#: ../../usage/modeler.rst:316
+#: ../../usage/modeler.rst:342
 msgid "リストから分子を削除するには、右側の |remove| ボタンをクリックします。"
 msgstr ""
 "Click the |remove| button on the right to delete the molecule from the "
 "list."
 
-#: ../../usage/modeler.rst:318
+#: ../../usage/modeler.rst:344
 msgid ""
 "充填する分子を設定し終わったら、 :guilabel:`Build` "
 "をクリックしてください。充填後の構造がビューワー内に表示されます。そのまま再度 :guilabel:`Build` "
@@ -5654,7 +5925,7 @@ msgstr ""
 "packed molecules in the viewer. If you click :guilabel:`Build` again , a "
 "different structure will bw shown, but with the same settings retained."
 
-#: ../../usage/modeler.rst:320
+#: ../../usage/modeler.rst:346
 msgid ""
 "また、 :guilabel:`Resize Cell by Density` "
 "を使って密度を指定した充填もできます。リストに複数種の分子がある場合は合計の密度となります。"
@@ -5663,7 +5934,7 @@ msgstr ""
 ":guilabel:`Resize Cell by Density`\\ . If there are multiple types of "
 "molecules in the list, it will be the total density."
 
-#: ../../usage/modeler.rst:322
+#: ../../usage/modeler.rst:348
 msgid ""
 "分子モデルの場合：立方体のセルを作成します。 :guilabel:`Resize` 後に :guilabel:`Build` "
 "をクリックすると指定した密度のモデルが作成できます。"
@@ -5672,7 +5943,7 @@ msgstr ""
 "clicking :guilabel:`Build` will create a model with the specified "
 "density."
 
-#: ../../usage/modeler.rst:324
+#: ../../usage/modeler.rst:350
 msgid ""
 "スラブモデルの場合：真空層の厚さを調整します。 :guilabel:`Resize` 後に :guilabel:`Build` "
 "をクリックすると真空層に指定の密度で分子が充填されます。"
@@ -5681,17 +5952,17 @@ msgstr ""
 ":guilabel:`Resize`\\ , clicking :guilabel:`Build` will fill the vacuum "
 "layer with molecules at the specified density."
 
-#: ../../usage/modeler.rst:336
+#: ../../usage/modeler.rst:362
 msgid "高分子モデラー（Pro版のみ）"
 msgstr "Polymer modeler (Pro version only)"
 
-#: ../../usage/modeler.rst:338
+#: ../../usage/modeler.rst:364
 msgid "単量体（モノマー）のモデルから、高分子（ポリマー）のモデルを作成し、空間に充填します。"
 msgstr ""
 "Generate a polymer model from the monomer model and then pack it into the"
 " designated space."
 
-#: ../../usage/modeler.rst:340
+#: ../../usage/modeler.rst:366
 msgid ""
 "モノマーのモデルを用意し、 :guilabel:`Molecule` タブの :guilabel:`Polymer Model` にある "
 ":guilabel:`Start Modeling` をクリックしてください。高分子モデル作成を行う画面が表示されます。"
@@ -5700,7 +5971,7 @@ msgstr ""
 ":guilabel:`Start Modeling` under :guilabel:`Polymer Model` to access the "
 "polymer modeler view."
 
-#: ../../usage/modeler.rst:342
+#: ../../usage/modeler.rst:368
 msgid ""
 "まず、 :guilabel:`Define box` "
 "ダイアログで高分子を充填する空間の大きさを指定します。次に、モノマーのモデルが表示されますので、始端となる原子をダブルクリックして選択し、 "
@@ -5711,7 +5982,7 @@ msgstr ""
 "side atom for polymerization and click :guilabel:`OK`\\ . Similarly, "
 "select the tail side atom for polymerization in the same way."
 
-#: ../../usage/modeler.rst:346
+#: ../../usage/modeler.rst:372
 msgid ""
 "選択後、画面下側の :guilabel:`Sequence of Polymer` に行が追加されます。 :guilabel:`oneself` "
 "の右下にある欄に重合度、 :guilabel:`#Chains` に充填する高分子の数を入力します。"
@@ -5722,7 +5993,7 @@ msgstr ""
 "of :guilabel:`oneself`\\ , and input the number of polymer chains in the "
 ":guilabel:`#Chains` field."
 
-#: ../../usage/modeler.rst:348
+#: ../../usage/modeler.rst:374
 msgid ""
 "複数の高分子を同時に充填することもできます。別の高分子を追加するには :guilabel:`Add Polymer` "
 "をクリックし、モノマーを選択してから設定を行います。高分子を削除するには、 :guilabel:`#Chains` の右にある |remove| "
@@ -5734,7 +6005,7 @@ msgstr ""
 "polymer, click the |remove| button located at the right of the "
 ":guilabel:`#Chains` field."
 
-#: ../../usage/modeler.rst:350
+#: ../../usage/modeler.rst:376
 msgid ""
 "また、モノマー枠の左側（右側）にある |add| ボタンをクリックすることで、始端（終端）に別の高分子を繋ぐことができます。 |remove| "
 "ボタンをクリックすると、その枠の高分子を削除します。また、矢印ボタンを使って高分子を繋げる順番を入れ替えられます。"
@@ -5744,7 +6015,7 @@ msgstr ""
 " remove the polymer from the box, click |remove| button. You can also "
 "change the order of the polymers using the arrow buttons."
 
-#: ../../usage/modeler.rst:352
+#: ../../usage/modeler.rst:378
 msgid ""
 "充填する空間の大きさを編集するには、 |box| ボタンをクリックします。XYZ方向の大きさを |angs| 単位で入力し、 |box| "
 "アイコンをクリックすると設定されます。"
@@ -5753,11 +6024,11 @@ msgstr ""
 "size along the XYZ directions in |angs| units. Then, click the |box| icon"
 " to apply these changes."
 
-#: ../../usage/modeler.rst:362
+#: ../../usage/modeler.rst:388
 msgid "box"
 msgstr ""
 
-#: ../../usage/modeler.rst:354
+#: ../../usage/modeler.rst:380
 msgid ""
 "高分子の設定が終わったら、 :guilabel:`Build` "
 "をクリックしてください。充填後の構造が画面上側のビューワー内に表示されます。そのまま再度 :guilabel:`Build` "
@@ -5768,7 +6039,7 @@ msgstr ""
 ":guilabel:`Build` again will present a different structure while "
 "maintaining the same settings."
 
-#: ../../usage/modeler.rst:360
+#: ../../usage/modeler.rst:386
 msgid ""
 "また、スラブモデルの真空層等に高分子を充填することも可能です。分子を充填できる空間を持ったモデルを用意し、そのプロジェクトで高分子モデラーを開きます。"
 " :guilabel:`Add Polymer` で高分子を追加すると、生成した分子をモデルの空いている部分に充填します。"
@@ -5894,7 +6165,7 @@ msgstr ""
 msgid "時間依存密度汎関数法"
 msgstr "time dependent density functional theory"
 
-#: ../../usage/project.rst:49
+#: ../../usage/project.rst:49 ../../usage/result.rst:66
 msgid ":guilabel:`XAFS`"
 msgstr ""
 
@@ -6183,10 +6454,217 @@ msgstr ""
 "open even if executed remotely)."
 
 #: ../../usage/result.rst:37
+msgid "結果の種類"
+msgstr "Types of results"
+
+#: ../../usage/result.rst:39
+msgid "表示される結果のボタンは、計算エンジンと計算の種類によって異なります。主なものを以下に示します。"
+msgstr "The result buttons displayed depend on the calculation engine and the type of calculation. The main ones are listed below."
+
+#: ../../usage/result.rst:44
+msgid "Quantum ESPRESSO"
+msgstr "Quantum ESPRESSO"
+
+#: ../../usage/result.rst:50 ../../usage/result.rst:86
+msgid "ボタン"
+msgstr "Button"
+
+#: ../../usage/result.rst:51 ../../usage/result.rst:87
+#: ../../usage/settings.rst:23 ../../usage/settings.rst:62
+#: ../../usage/settings.rst:84
+msgid "内容"
+msgstr "Description"
+
+#: ../../usage/result.rst:52
+msgid ":guilabel:`SCF.ene` / :guilabel:`SCF.accuracy` / :guilabel:`SCF.mag`"
+msgstr ""
+
+#: ../../usage/result.rst:53
+msgid "SCF計算の繰り返しごとの全エネルギー・収束精度・磁化"
+msgstr "Total energy, convergence accuracy and magnetization for each SCF iteration"
+
+#: ../../usage/result.rst:54
+msgid ""
+":guilabel:`OPT.ene` / :guilabel:`OPT.force` / :guilabel:`OPT.stress` / "
+":guilabel:`OPT.latt`"
+msgstr ""
+
+#: ../../usage/result.rst:55
+msgid "構造最適化の過程での全エネルギー・原子に働く力・応力・格子定数"
+msgstr "Total energy, forces on atoms, stress and lattice constants during structure optimization"
+
+#: ../../usage/result.rst:56
+msgid ":guilabel:`MD` / :guilabel:`MD.latt`"
+msgstr ""
+
+#: ../../usage/result.rst:57
+msgid "分子動力学計算の時間変化（エネルギー・温度等）・格子定数"
+msgstr "Time evolution of molecular dynamics (energy, temperature, etc.) and lattice constants"
+
+#: ../../usage/result.rst:58
+msgid ":guilabel:`DOS` / :guilabel:`BAND`"
+msgstr ""
+
+#: ../../usage/result.rst:59
+msgid "電子の状態密度・バンド構造"
+msgstr "Electronic density of states and band structure"
+
+#: ../../usage/result.rst:60
+msgid ""
+":guilabel:`Phonon.DOS` / :guilabel:`Phonon.band` / :guilabel:`Phonon.IR` "
+"/ :guilabel:`Phonon.mode`"
+msgstr ""
+
+#: ../../usage/result.rst:61
+msgid "フォノンの状態密度・分散関係・赤外スペクトル・振動モード"
+msgstr "Phonon density of states, dispersion, infrared spectrum and vibration modes"
+
+#: ../../usage/result.rst:62
+msgid ""
+":guilabel:`NEB.ene` / :guilabel:`NEB.ene+` / :guilabel:`NEB.force+` / "
+":guilabel:`NEB.image`"
+msgstr ""
+
+#: ../../usage/result.rst:63
+msgid "NEB法の反応経路に沿ったエネルギー・力、および各イメージの構造"
+msgstr "Energy and forces along the reaction path of the NEB method, and the structure of each image"
+
+#: ../../usage/result.rst:64
+msgid ""
+":guilabel:`TD-DFT.abs` / :guilabel:`TD-DFT.chi` / :guilabel:`EELS.eps` / "
+":guilabel:`EELS.chi`"
+msgstr ""
+
+#: ../../usage/result.rst:65
+msgid "吸収スペクトル・電気感受率・EELSの誘電関数（\\ :ref:`tddft`\\ ）"
+msgstr "Absorption spectrum, electric susceptibility and dielectric function of EELS (:ref:`tddft`)"
+
+#: ../../usage/result.rst:67
+msgid "X線吸収微細構造スペクトル"
+msgstr "X-ray absorption fine structure spectrum"
+
+#: ../../usage/result.rst:68
+msgid ":guilabel:`NMR`"
+msgstr ""
+
+#: ../../usage/result.rst:69
+msgid "NMRスペクトル"
+msgstr "NMR spectrum"
+
+#: ../../usage/result.rst:70
+msgid ":guilabel:`ESM.chg` / :guilabel:`ESM.pot`"
+msgstr ""
+
+#: ../../usage/result.rst:71
+msgid "ESM法での面方向に平均した電荷密度・静電ポテンシャル"
+msgstr "Planar-averaged charge density and electrostatic potential in the ESM method"
+
+#: ../../usage/result.rst:72
+msgid ""
+":guilabel:`3D` （ :guilabel:`.chg` / :guilabel:`.pot` / :guilabel:`.spin` "
+"/ :guilabel:`.wfc` ）"
+msgstr ""
+
+#: ../../usage/result.rst:73
+msgid "電荷密度・ポテンシャル・スピン密度・波動関数の3D表示"
+msgstr "3D display of charge density, potential, spin density and wave functions"
+
+#: ../../usage/result.rst:74
+msgid ":guilabel:`OPT.movie` / :guilabel:`MD.movie` / :guilabel:`NEB.movie`"
+msgstr ""
+
+#: ../../usage/result.rst:75 ../../usage/result.rst:103
+msgid "原子構造の変化の動画"
+msgstr "Movie of the change of the atomic structure"
+
+#: ../../usage/result.rst:80
+msgid "LAMMPS"
+msgstr ""
+
+#: ../../usage/result.rst:88
+msgid ""
+":guilabel:`Temp` / :guilabel:`Press` / :guilabel:`Volume` / "
+":guilabel:`Density` / :guilabel:`Enthalpy`"
+msgstr ""
+
+#: ../../usage/result.rst:89
+msgid "温度・圧力・体積・密度・エンタルピーの時間変化"
+msgstr "Time evolution of temperature, pressure, volume, density and enthalpy"
+
+#: ../../usage/result.rst:90
+msgid ":guilabel:`Pot.Eng` / :guilabel:`Kin.Eng` / :guilabel:`Tot.Eng`"
+msgstr ""
+
+#: ../../usage/result.rst:91
+msgid "ポテンシャルエネルギー・運動エネルギー・全エネルギーの時間変化"
+msgstr "Time evolution of potential, kinetic and total energy"
+
+#: ../../usage/result.rst:92
+msgid ":guilabel:`Cell` （長さ・角度）"
+msgstr ":guilabel:`Cell` (lengths and angles)"
+
+#: ../../usage/result.rst:93
+msgid "セルの格子定数の時間変化"
+msgstr "Time evolution of the lattice constants of the cell"
+
+#: ../../usage/result.rst:94
+msgid ""
+":guilabel:`Thermal Conduct` / :guilabel:`Viscosity Coeff` / "
+":guilabel:`Diffusion Coeff` / :guilabel:`MeanSqr Displace` / "
+":guilabel:`RDF`"
+msgstr ""
+
+#: ../../usage/result.rst:95
+msgid ""
+"熱伝導率・粘性係数・拡散係数・平均二乗変位・動径分布関数（\\ :ref:`scheme`\\ の :guilabel:`Statistical "
+"Properties` で設定した場合）"
+msgstr "Thermal conductivity, viscosity coefficient, diffusion coefficient, mean square displacement and radial distribution function (when set in :guilabel:`Statistical Properties` of :ref:`scheme`)"
+
+#: ../../usage/result.rst:96
+msgid ":guilabel:`<J*J>` / :guilabel:`<P*P>`"
+msgstr ""
+
+#: ../../usage/result.rst:97
+msgid "熱伝導率・粘性係数の計算に使う自己相関関数"
+msgstr "Autocorrelation functions used to calculate thermal conductivity and viscosity"
+
+#: ../../usage/result.rst:98
+msgid "ユーザー定義の変数"
+msgstr "User-defined variables"
+
+#: ../../usage/result.rst:99
+msgid ":ref:`users`\\ で追加した変数の時間変化"
+msgstr "Time evolution of the variables added in :ref:`users`"
+
+#: ../../usage/result.rst:100
+msgid ":guilabel:`CSV file`"
+msgstr ""
+
+#: ../../usage/result.rst:101
+msgid "時系列データをまとめたCSVファイル"
+msgstr "CSV file of the time series data"
+
+#: ../../usage/result.rst:102
+msgid ":guilabel:`Movie`"
+msgstr ""
+
+#: ../../usage/result.rst:105
+msgid ""
+"すべての計算エンジンで、 :guilabel:`IN` ・ :guilabel:`LOG` ・ :guilabel:`ERR` "
+"から入力ファイル・ログファイル・エラーログファイルの内容を確認できます（\\ :ref:`text`\\ ）。"
+msgstr "For all calculation engines, the contents of the input file, log file and error log file can be checked with :guilabel:`IN`, :guilabel:`LOG` and :guilabel:`ERR` (:ref:`text`)."
+
+#: ../../usage/result.rst:107
+msgid ""
+"Advance/NeuralMD連携機能の結果については、\\ :doc:`grandproject`\\ 、\\ :doc:`metro`\\ "
+"、\\ :doc:`slhmc`\\ を参照してください。"
+msgstr "For the results of the features cooperating with Advance/NeuralMD, see :doc:`grandproject`, :doc:`metro` and :doc:`slhmc`."
+
+#: ../../usage/result.rst:112
 msgid "2Dプロット"
 msgstr "2D plot"
 
-#: ../../usage/result.rst:39
+#: ../../usage/result.rst:114
 msgid ""
 "時系列データや状態密度・バンド構造は2Dプロットで表示します。画面右側のパネルでプロットの体裁を調整します。 :guilabel:`Data "
 "Series` でデータ系列ごとに表示・非表示の設定、体裁の調整が可能です。"
@@ -6196,17 +6674,19 @@ msgstr ""
 ":guilabel:`Data Series`\\ section, you can select which data series to "
 "display and tweak their appearance."
 
-#: ../../usage/result.rst:41
+#: ../../usage/result.rst:116
 msgid "状態密度のプロットは\\ :doc:`PDOS電卓<resultpdos>`\\ を使った詳細な設定が可能です。"
-msgstr "You can customize the density of states plot in detail using the :doc:`PDOS Calculator<resultpdos>`."
+msgstr ""
+"You can customize the density of states plot in detail using the "
+":doc:`PDOS Calculator<resultpdos>`."
 
-#: ../../usage/result.rst:43
+#: ../../usage/result.rst:118
 msgid "計算実行中の場合、 :guilabel:`Reload` をクリックすると出力ファイルを読み込んで表示を更新します。"
 msgstr ""
 "If the calculation is running, click :guilabel:`Reload` to read the "
 "output file and update the display."
 
-#: ../../usage/result.rst:45
+#: ../../usage/result.rst:120
 msgid ""
 ":guilabel:`Screen-shot` をクリックしてプロットを画像ファイルに保存します。また、 :guilabel:`Export as"
 " CSV file` をクリックすると表示しているデータをCSVファイルとして保存します。"
@@ -6214,7 +6694,7 @@ msgstr ""
 "Click :guilabel:`Screen-shot` to save the plot as an image file. Click "
 ":guilabel:`Export as CSV file` to save the displayed data as a CSV file."
 
-#: ../../usage/result.rst:47
+#: ../../usage/result.rst:122
 msgid ""
 "LAMMPSの時系列プロットは、データ数が多い場合には表示速度向上のため一部のデータ点を省略して表示します。この設定は画面左上のアイコン "
 "|mainmenuicon| から :menuselection:`Properties --> LAMMPS` を開き、 "
@@ -6226,11 +6706,11 @@ msgstr ""
 "|mainmenuicon| in the upper left and toggle :guilabel:`Data to Plot "
 "Graphs` ."
 
-#: ../../usage/result.rst:60
+#: ../../usage/result.rst:135
 msgid "3D表示"
 msgstr "3D display"
 
-#: ../../usage/result.rst:62
+#: ../../usage/result.rst:137
 msgid ""
 ":guilabel:`3D` "
 "の各ボタンをクリックすると、SCF計算結果の電荷密度・ポテンシャル・（スピンを有効にしている場合）スピン偏極の空間分布・波動関数が3D表示できます。"
@@ -6239,7 +6719,7 @@ msgstr ""
 " charge density / potential / spin polarization (if spin is enabled) / "
 "wave function obtained from SCF calculation in 3D."
 
-#: ../../usage/result.rst:66
+#: ../../usage/result.rst:141
 msgid ""
 "等値面(Isosurface)、点の集合(Cloud)での可視化が可能です。右側パネルには可視化オブジェクトの一覧が表示され、 |eye| "
 "で表示／非表示の切り替え、 |edit| で表示の詳細設定を行います。 |add| と |remove| でオブジェクトの追加と削除を行います。"
@@ -6249,16 +6729,16 @@ msgstr ""
 "hidden using the |eye| , and you can adjust the display setting using "
 "|edit| . You can add or remove the object using the |add| or |remove| ."
 
-#: ../../usage/result.rst:68
+#: ../../usage/result.rst:143
 msgid "eye"
 msgstr ""
 
-#: ../../usage/result.rst:69 ../../usage/resultpdos.rst:36
+#: ../../usage/result.rst:144 ../../usage/resultpdos.rst:36
 #: ../../usage/sshserver.rst:158
 msgid "edit"
 msgstr ""
 
-#: ../../usage/result.rst:73
+#: ../../usage/result.rst:148
 msgid ""
 ":guilabel:`Referential Data` "
 "のボタンをクリックし、あらかじめ計算したデータ（プロジェクト／cubeファイル）を選択することで、差分の表示が可能です。データのメッシュ分割数は一致している必要があります。データを2つ設定すると、2つとも差し引いた値（元データ"
@@ -6269,11 +6749,11 @@ msgstr ""
 "The mesh division number must be the same. If you set two sets of data, "
 "the values from both are subtracted (current - #1 - #2) and displayed."
 
-#: ../../usage/result.rst:78
+#: ../../usage/result.rst:153
 msgid "動画"
 msgstr "Movie"
 
-#: ../../usage/result.rst:80
+#: ../../usage/result.rst:155
 msgid ""
 ":guilabel:`.movie` をクリックすると、原子構造の変化を動画として表示します。計算実行中の場合、 "
 ":guilabel:`Reload` をクリックすると出力ファイルを読み込み、増えたフレーム（コマ）を追加します。"
@@ -6282,13 +6762,13 @@ msgstr ""
 "animation. If the calculation is running, click :guilabel:`Reload` to "
 "read the output file and add updated frames."
 
-#: ../../usage/result.rst:82
+#: ../../usage/result.rst:157
 msgid "視点の操作は原子構造ビューワーと同様に行うことができます。再生中でも視点を変えられます。"
 msgstr ""
 "You can change the viewpoint in the same way as in the atomic structure "
 "viewer. You can also adjust the viewpoint even during playback."
 
-#: ../../usage/result.rst:84
+#: ../../usage/result.rst:159
 msgid ""
 ":guilabel:`Screen-shot` をクリックして表示中のフレーム（コマ）を画像ファイルに保存します。 :guilabel:`Save"
 " Movie` をクリックしてすべてのフレーム（コマ）を動画ファイルに保存します。"
@@ -6296,27 +6776,27 @@ msgstr ""
 "Click :guilabel:`Screen-shot` to save the current frame as an image file."
 " Click :guilabel:`Save Movie` to save all the frames as a movie file."
 
-#: ../../usage/result.rst:86
+#: ../../usage/result.rst:161
 msgid ":guilabel:`New Project` をクリックすると、表示中の原子構造を使って新しく別のプロジェクトを作成し、解析を行うことができます。"
 msgstr ""
 "Click :guilabel:`New Project` to create a new project using the current "
 "atomic structure and start the analysis."
 
-#: ../../usage/result.rst:93
+#: ../../usage/result.rst:168
 msgid "フォノンモード"
 msgstr "Phonon modes"
 
-#: ../../usage/result.rst:95
+#: ../../usage/result.rst:170
 msgid ":guilabel:`Phonon.mode` をクリックすると、各振動モードを矢印で可視化することができます。"
 msgstr ""
 "Click :guilabel:`Phonon.mode` to visualize each vibrational mode with "
 "arrows."
 
-#: ../../usage/result.rst:102
+#: ../../usage/result.rst:177
 msgid "テキスト"
 msgstr "Text"
 
-#: ../../usage/result.rst:104
+#: ../../usage/result.rst:179
 msgid ""
 ":guilabel:`IN` （入力ファイル）、 :guilabel:`LOG` （ログファイル）、 :guilabel:`ERR` "
 "（エラーログファイル）をクリックすると、テキストファイルの内容をそのまま表示します。ファイル内検索、ハイライト表示や抽出も可能です。"
@@ -6325,24 +6805,24 @@ msgstr ""
 ":guilabel:`ERR` (error log file) to display the contents of the file. You"
 " can utilize in-file search, highlighting and extracting features."
 
-#: ../../usage/result.rst:106
+#: ../../usage/result.rst:181
 msgid ":guilabel:`Text editor` をクリックすると、外部のテキストエディターでファイルを開きます。"
 msgstr ""
 "Click :guilabel:`Text editor` to open the file with an external text "
 "editor."
 
-#: ../../usage/result.rst:113
+#: ../../usage/result.rst:188
 msgid "原子構造の更新"
 msgstr "Update atomic configuration"
 
-#: ../../usage/result.rst:115
+#: ../../usage/result.rst:190
 msgid "原子構造の変化を伴う計算を行った後、更新 |updateatomconfig| をクリックすると、プロジェクトの原子構造を変化後のものに更新します。"
 msgstr ""
 "After performing a calculation involving changes in atomic configuration,"
 " click Update |updateatomconfig| to refresh the project's atomic "
 "configuration to the modified one."
 
-#: ../../usage/result.rst:117
+#: ../../usage/result.rst:192
 msgid "updateatomconfig"
 msgstr ""
 
@@ -6427,6 +6907,206 @@ msgid "全てのDOSの設定が終わったら、画面左下の戻るボタン 
 msgstr ""
 "Once editing is finished, click the back button |back| on the lower left "
 "to return to the DOS plot view."
+
+#: ../../usage/settings.rst:5
+msgid "メインメニューの設定項目"
+msgstr "Settings in the Main Menu"
+
+#: ../../usage/settings.rst:7
+msgid ""
+"画面左上のアイコン |mainmenuicon| "
+"から開くメインメニューのうち、各種設定を行う項目の一覧です。それぞれの設定の詳しい使い方は、リンク先のページを参照してください。"
+msgstr "This is a list of the setting items in the main menu opened from the icon |mainmenuicon| at the top left of the screen. For details of how to use each setting, see the linked pages."
+
+#: ../../usage/settings.rst:14
+msgid "Properties"
+msgstr ""
+
+#: ../../usage/settings.rst:16
+msgid "NanoLabo本体や、外部のプログラム・計算エンジンに関する設定を行います。"
+msgstr "Settings related to NanoLabo itself, external programs and calculation engines."
+
+#: ../../usage/settings.rst:22 ../../usage/settings.rst:61
+#: ../../usage/settings.rst:83
+msgid "項目"
+msgstr "Item"
+
+#: ../../usage/settings.rst:24
+msgid ":guilabel:`Java VM`"
+msgstr ""
+
+#: ../../usage/settings.rst:25
+msgid ""
+"NanoLabo本体(Java VM)が使用するメモリの最小・最大サイズと、Java "
+"VMの追加の引数を設定します。大きな系を扱う場合や、メモリ不足で動作が遅くなる場合に変更してください。"
+msgstr "Sets the minimum and maximum memory used by NanoLabo itself (Java VM) and additional arguments for the Java VM. Change these when handling large systems or when operation becomes slow due to insufficient memory."
+
+#: ../../usage/settings.rst:26
+msgid ":guilabel:`Python`"
+msgstr ""
+
+#: ../../usage/settings.rst:27
+msgid ""
+"LAMMPSで汎用グラフニューラルネットワーク(GNN)力場を使うためのPython実行ファイルを、力場のパッケージごとに設定します（\\ "
+":doc:`gnnp`\\ ）。"
+msgstr "Sets the Python executable for each force field package, used for general-purpose graph neural network (GNN) force fields in LAMMPS (:doc:`gnnp`)."
+
+#: ../../usage/settings.rst:28
+msgid ":guilabel:`Julia`"
+msgstr ""
+
+#: ../../usage/settings.rst:29
+msgid ""
+"ThreeBodyTBを実行するためのJulia実行ファイルと、実行時のオプションを設定します（\\ "
+":doc:`inputeditortb3`\\ ）。"
+msgstr "Sets the Julia executable for running ThreeBodyTB and its runtime options (:doc:`inputeditortb3`)."
+
+#: ../../usage/settings.rst:30
+msgid ":guilabel:`Jupyter Lab`"
+msgstr ""
+
+#: ../../usage/settings.rst:31
+msgid ""
+"Jupyter Interface for NanoLaboで接続するJupyterLabの環境を設定します（\\ "
+":doc:`jupyter`\\ ）。"
+msgstr "Sets the JupyterLab environment that Jupyter Interface for NanoLabo connects to (:doc:`jupyter`)."
+
+#: ../../usage/settings.rst:32
+msgid ":guilabel:`Text editor`"
+msgstr ""
+
+#: ../../usage/settings.rst:33
+msgid "結果画面の :guilabel:`Text editor` 等で使用する外部のテキストエディターと、その引数を設定します。"
+msgstr "Sets the external text editor used by :guilabel:`Text editor` on the result screen and elsewhere, and its arguments."
+
+#: ../../usage/settings.rst:34
+msgid ":guilabel:`Autopilot`"
+msgstr ""
+
+#: ../../usage/settings.rst:35
+msgid "モデラーのAutopilot機能の動作、音声入力、利用規約等の設定を行います（\\ :ref:`autopilot`\\ ）。"
+msgstr "Settings of the Autopilot feature of the modeler, such as its behavior, voice input and terms of use (:ref:`autopilot`)."
+
+#: ../../usage/settings.rst:36
+msgid ":guilabel:`Advance/PHASE`"
+msgstr ""
+
+#: ../../usage/settings.rst:37
+msgid "（Windows・Linuxのみ）Advance/PHASEを使用するかどうかと、PHASE-Viewerのパスを設定します。"
+msgstr "(Windows and Linux only) Sets whether to use Advance/PHASE and the path of PHASE-Viewer."
+
+#: ../../usage/settings.rst:38
+msgid ":guilabel:`Advance/NeuralMD`"
+msgstr ""
+
+#: ../../usage/settings.rst:39
+msgid ""
+"NeuralMDの実行ファイル・ライセンス・MPI・GPU数など、NeuralMD連携機能の実行に関する設定を行います（\\ "
+":doc:`grandproject`\\ 、\\ :doc:`slhmc`\\ ）。"
+msgstr "Settings for running the features cooperating with NeuralMD, such as the NeuralMD executable, license, MPI and number of GPUs (:doc:`grandproject`, :doc:`slhmc`)."
+
+#: ../../usage/settings.rst:40
+msgid ":guilabel:`Quantum ESPRESSO`"
+msgstr ""
+
+#: ../../usage/settings.rst:41
+msgid ""
+"ローカル実行時に使用するQuantum ESPRESSOの実行ファイル（ :file:`pw.x` "
+"等）とMPIのパス・コマンドを設定します。パスがデフォルトで正しく設定されない場合や、別のビルドを使いたい場合に設定してください。"
+msgstr "Sets the paths and commands of the Quantum ESPRESSO executables (such as :file:`pw.x`) and MPI used for local execution. Set these if the paths are not set correctly by default, or if you want to use a different build."
+
+#: ../../usage/settings.rst:42
+msgid ":guilabel:`LAMMPS`"
+msgstr ""
+
+#: ../../usage/settings.rst:43
+msgid ""
+"ローカル実行時に使用するLAMMPSの実行ファイルとMPIのパス・コマンドのほか、実行前の入力ファイル確認画面の表示や、結果のプロットに使うデータ点数を設定します（\\"
+" :doc:`calculation`\\ 、\\ :doc:`result`\\ ）。"
+msgstr "Sets the paths and commands of the LAMMPS executable and MPI used for local execution, as well as whether to show the input file confirmation screen before running, and the number of data points used for result plots (:doc:`calculation`, :doc:`result`)."
+
+#: ../../usage/settings.rst:48
+msgid "Job manager"
+msgstr "Job manager"
+
+#: ../../usage/settings.rst:50
+msgid "（Linuxのみ）ローカル実行時に使用するジョブ管理システムを設定します（\\ :ref:`job`\\ ）。"
+msgstr "(Linux only) Sets the job management system used for local execution (:ref:`job`)."
+
+#: ../../usage/settings.rst:55
+msgid "Network"
+msgstr ""
+
+#: ../../usage/settings.rst:63
+msgid ":guilabel:`SSH server`"
+msgstr ""
+
+#: ../../usage/settings.rst:64
+msgid ""
+"リモート実行に使用するサーバーとキューを設定します。 :guilabel:`Add FOCUS` "
+"で、FOCUSスパコン用の設定例を追加できます（\\ :doc:`sshserver`\\ ）。"
+msgstr "Sets the servers and queues used for remote execution. :guilabel:`Add FOCUS` adds an example configuration for the FOCUS supercomputer (:doc:`sshserver`)."
+
+#: ../../usage/settings.rst:65
+msgid ":guilabel:`Lambda server`"
+msgstr ""
+
+#: ../../usage/settings.rst:66
+msgid "外部プログラムを介してジョブを投入するための設定です（\\ :ref:`lambdaserver`\\ ）。"
+msgstr "Settings for submitting jobs via external programs (:ref:`lambdaserver`)."
+
+#: ../../usage/settings.rst:67
+msgid ":guilabel:`Proxy server`"
+msgstr ""
+
+#: ../../usage/settings.rst:68
+msgid "インターネットへの接続にプロキシサーバーを使う場合に、ホスト名・ポート・PAC・認証情報を設定します。"
+msgstr "Sets the host name, port, PAC and authentication information when a proxy server is used to connect to the Internet."
+
+#: ../../usage/settings.rst:69
+msgid ":guilabel:`cURL command`"
+msgstr ""
+
+#: ../../usage/settings.rst:70
+msgid "材料データベース検索やライセンス認証などの通信に使用するcURLのコマンドとオプションを設定します。"
+msgstr "Sets the cURL command and options used for communication such as material database searches and license activation."
+
+#: ../../usage/settings.rst:75
+msgid "Import"
+msgstr ""
+
+#: ../../usage/settings.rst:77
+msgid "NanoLaboで使用するデータの追加・削除を行います。"
+msgstr "Adds or deletes data used in NanoLabo."
+
+#: ../../usage/settings.rst:85
+msgid ":guilabel:`Import Pseudopotential` / :guilabel:`Delete Pseudopotential`"
+msgstr ""
+
+#: ../../usage/settings.rst:86
+msgid "Quantum ESPRESSOで使用する擬ポテンシャルファイルの追加・削除を行います（\\ :ref:`pseudopotential`\\ ）。"
+msgstr "Adds or deletes pseudopotential files used in Quantum ESPRESSO (:ref:`pseudopotential`)."
+
+#: ../../usage/settings.rst:87
+msgid ""
+":guilabel:`Import Adsorbate molecule` / :guilabel:`Delete Adsorbate "
+"molecule`"
+msgstr ""
+
+#: ../../usage/settings.rst:88
+msgid "モデラーの分子吸着で使用する吸着分子の追加・削除を行います（\\ :ref:`adsorption`\\ ）。"
+msgstr "Adds or deletes adsorbate molecules used in molecular adsorption in the modeler (:ref:`adsorption`)."
+
+#: ../../usage/settings.rst:89
+msgid ":guilabel:`Import GNNP model` / :guilabel:`Delete GNNP model`"
+msgstr ""
+
+#: ../../usage/settings.rst:90
+msgid ""
+"LAMMPSで使用する汎用グラフニューラルネットワーク(GNN)力場のモデルファイルの追加・削除を、力場のパッケージ（MatGL、CHGNet、MACE"
+"、MACE-OFF、Orb、MatterSim、FAIR-Chem、SevenNet）ごとに行います（\\ :ref:`gnnpimport`\\"
+" ）。"
+msgstr "Adds or deletes model files of general-purpose graph neural network (GNN) force fields used in LAMMPS, for each force field package (MatGL, CHGNet, MACE, MACE-OFF, Orb, MatterSim, FAIR-Chem, SevenNet) (:ref:`gnnpimport`)."
 
 #: ../../usage/slhmc.rst:5
 msgid "自己学習ハイブリッドモンテカルロ法による力場自動生成（NeuralMD連携）"
@@ -6969,6 +7649,53 @@ msgstr ""
 "To add a new setting by copying existing configuration, press the |add| "
 "button, then select the desired source setting in the dialog under "
 ":guilabel:`Copy from`."
+
+#: ../../usage/sshserver.rst:163
+msgid "SSH以外の方法でのジョブ投入（Lambdaサーバー）"
+msgstr "Submitting jobs by methods other than SSH (Lambda server)"
+
+#: ../../usage/sshserver.rst:165
+msgid "SSHで接続できない計算環境や、独自のジョブ管理システムに計算ジョブを投入するために、ユーザーが用意した外部プログラムを介してジョブの投入・結果の取得を行う仕組みがあります。"
+msgstr "To submit jobs to computing environments that cannot be accessed by SSH, or to custom job management systems, NanoLabo can submit jobs and retrieve results via external programs prepared by the user."
+
+#: ../../usage/sshserver.rst:167
+msgid ""
+"画面左上のアイコン |mainmenuicon| から :menuselection:`Network --> Lambda server` "
+"を開き、以下の3つをすべて設定すると、計算実行時の :guilabel:`Host Name` で :guilabel:`Lambda` "
+"が選択できるようになります。"
+msgstr "Open :menuselection:`Network --> Lambda server` from the icon |mainmenuicon| at the top left of the screen. When all three of the following are set, :guilabel:`Lambda` can be selected in :guilabel:`Host Name` when running a calculation."
+
+#: ../../usage/sshserver.rst:169
+msgid "Posting a job"
+msgstr ""
+
+#: ../../usage/sshserver.rst:170
+msgid "計算ジョブを投入するための実行ファイル"
+msgstr "Executable file for submitting calculation jobs"
+
+#: ../../usage/sshserver.rst:172
+msgid "Downloading Files"
+msgstr ""
+
+#: ../../usage/sshserver.rst:173
+msgid "計算結果のファイルを取得するための実行ファイル"
+msgstr "Executable file for retrieving result files"
+
+#: ../../usage/sshserver.rst:175
+msgid "Queue Names"
+msgstr ""
+
+#: ../../usage/sshserver.rst:176
+msgid "計算実行時の :guilabel:`Queue Type` で選択できるキューの名前（カンマ区切りで複数指定できます）"
+msgstr "Names of the queues that can be selected in :guilabel:`Queue Type` when running a calculation (multiple names can be given, separated by commas)"
+
+#: ../../usage/sshserver.rst:178
+msgid "計算を実行すると、NanoLaboはプロジェクトのフォルダーに入力ファイルと実行するコマンドの情報を書き出し、設定した実行ファイルを呼び出します。これらの実行ファイルは、連携先の計算環境に合わせてユーザー側で用意していただく必要があります。"
+msgstr "When a calculation is run, NanoLabo writes the input files and information about the commands to run into the project folder, and calls the configured executable. These executables must be prepared by the user to suit the target computing environment."
+
+#: ../../usage/sshserver.rst:180
+msgid "実行ファイルが満たすべき仕様など、詳細についてはお問い合わせください。"
+msgstr "For details such as the specifications the executables must meet, please contact us."
 
 #: ../../usage/webbrowser.rst:5
 msgid "ウェブブラウザー"

@@ -31,6 +31,81 @@
 
 .. |folder| image:: /img/folder.png
 
+.. _resulttypes:
+
+結果の種類
+=======================
+
+表示される結果のボタンは、計算エンジンと計算の種類によって異なります。主なものを以下に示します。
+
+.. _resulttypes_qe:
+
+Quantum ESPRESSO
+-----------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 70
+
+   * - ボタン
+     - 内容
+   * - :guilabel:`SCF.ene` / :guilabel:`SCF.accuracy` / :guilabel:`SCF.mag`
+     - SCF計算の繰り返しごとの全エネルギー・収束精度・磁化
+   * - :guilabel:`OPT.ene` / :guilabel:`OPT.force` / :guilabel:`OPT.stress` / :guilabel:`OPT.latt`
+     - 構造最適化の過程での全エネルギー・原子に働く力・応力・格子定数
+   * - :guilabel:`MD` / :guilabel:`MD.latt`
+     - 分子動力学計算の時間変化（エネルギー・温度等）・格子定数
+   * - :guilabel:`DOS` / :guilabel:`BAND`
+     - 電子の状態密度・バンド構造
+   * - :guilabel:`Phonon.DOS` / :guilabel:`Phonon.band` / :guilabel:`Phonon.IR` / :guilabel:`Phonon.mode`
+     - フォノンの状態密度・分散関係・赤外スペクトル・振動モード
+   * - :guilabel:`NEB.ene` / :guilabel:`NEB.ene+` / :guilabel:`NEB.force+` / :guilabel:`NEB.image`
+     - NEB法の反応経路に沿ったエネルギー・力、および各イメージの構造
+   * - :guilabel:`TD-DFT.abs` / :guilabel:`TD-DFT.chi` / :guilabel:`EELS.eps` / :guilabel:`EELS.chi`
+     - 吸収スペクトル・電気感受率・EELSの誘電関数（\ :ref:`tddft`\ ）
+   * - :guilabel:`XAFS`
+     - X線吸収微細構造スペクトル
+   * - :guilabel:`NMR`
+     - NMRスペクトル
+   * - :guilabel:`ESM.chg` / :guilabel:`ESM.pot`
+     - ESM法での面方向に平均した電荷密度・静電ポテンシャル
+   * - :guilabel:`3D` （ :guilabel:`.chg` / :guilabel:`.pot` / :guilabel:`.spin` / :guilabel:`.wfc` ）
+     - 電荷密度・ポテンシャル・スピン密度・波動関数の3D表示
+   * - :guilabel:`OPT.movie` / :guilabel:`MD.movie` / :guilabel:`NEB.movie`
+     - 原子構造の変化の動画
+
+.. _resulttypes_lammps:
+
+LAMMPS
+-----------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 70
+
+   * - ボタン
+     - 内容
+   * - :guilabel:`Temp` / :guilabel:`Press` / :guilabel:`Volume` / :guilabel:`Density` / :guilabel:`Enthalpy`
+     - 温度・圧力・体積・密度・エンタルピーの時間変化
+   * - :guilabel:`Pot.Eng` / :guilabel:`Kin.Eng` / :guilabel:`Tot.Eng`
+     - ポテンシャルエネルギー・運動エネルギー・全エネルギーの時間変化
+   * - :guilabel:`Cell` （長さ・角度）
+     - セルの格子定数の時間変化
+   * - :guilabel:`Thermal Conduct` / :guilabel:`Viscosity Coeff` / :guilabel:`Diffusion Coeff` / :guilabel:`MeanSqr Displace` / :guilabel:`RDF`
+     - 熱伝導率・粘性係数・拡散係数・平均二乗変位・動径分布関数（\ :ref:`scheme`\ の :guilabel:`Statistical Properties` で設定した場合）
+   * - :guilabel:`<J*J>` / :guilabel:`<P*P>`
+     - 熱伝導率・粘性係数の計算に使う自己相関関数
+   * - ユーザー定義の変数
+     - :ref:`users`\ で追加した変数の時間変化
+   * - :guilabel:`CSV file`
+     - 時系列データをまとめたCSVファイル
+   * - :guilabel:`Movie`
+     - 原子構造の変化の動画
+
+すべての計算エンジンで、 :guilabel:`IN` ・ :guilabel:`LOG` ・ :guilabel:`ERR` から入力ファイル・ログファイル・エラーログファイルの内容を確認できます（\ :ref:`text`\ ）。
+
+Advance/NeuralMD連携機能の結果については、\ :doc:`grandproject`\ 、\ :doc:`metro`\ 、\ :doc:`slhmc`\ を参照してください。
+
 .. _plot:
 
 2Dプロット

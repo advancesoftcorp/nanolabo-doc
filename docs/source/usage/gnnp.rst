@@ -240,7 +240,7 @@ NanoLaboへの設定
 モデルファイルのインポート
 =============================
 
-ファインチューニングしたモデルや第三者の配布モデルを使う場合など、 :guilabel:`Model` リストボックスにないモデルを使いたい場合は、画面左上のアイコン |mainmenuicon| から :menuselection:`Import --> Import GNNP model` でモデルファイルをインポートしてください。インポートしたモデルは :guilabel:`Model` リストボックスに追加され、選択できるようになります。
+ファインチューニングしたモデルや第三者の配布モデルを使う場合など、 :guilabel:`Model` リストボックスにないモデルを使いたい場合は、画面左上のアイコン |mainmenuicon| から :menuselection:`Import --> Import GNNP model` から、使用する力場パッケージのメニュー（ :guilabel:`Import MACE model` 等）を選んでモデルファイルをインポートしてください。インポートしたモデルは :guilabel:`Model` リストボックスに追加され、選択できるようになります。
 
 .. _gnnperror:
 

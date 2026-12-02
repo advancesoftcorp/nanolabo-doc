@@ -102,7 +102,7 @@ SevenNet
 
 SevenNetに対応したLAMMPSの実行ファイルはNanoLaboに同梱されておりません。リポジトリの説明に従ってリモートサーバー上に実行環境を用意し、実行ファイルを :file:`lammps_sevennet` というファイル名で用意してください。必要に応じ、\ :guilabel:`Job Script`\ 設定画面で :envvar:`PATH` を設定してください。
 
-:guilabel:`Model` にはSevenNetに同梱されている学習済みモデルが表示されます。また、画面左上のアイコン |mainmenuicon| から :menuselection:`Import --> Import SevenNet model` でモデルをインポートできます。
+:guilabel:`Model` にはSevenNetに同梱されている学習済みモデルが表示されます。また、画面左上のアイコン |mainmenuicon| から :menuselection:`Import --> Import GNNP model --> Import SevenNet model` でモデルをインポートできます。
 
 .. _scheme:
 

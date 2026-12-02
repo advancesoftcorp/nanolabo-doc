@@ -29,7 +29,7 @@
 
 画面右下のメニュー |editormenuicon| から :guilabel:`Geometry` を選び、 :guilabel:`Elements` の :guilabel:`Element's Properties` で擬ポテンシャルの設定を行います。各元素の :guilabel:`Pseudopotential` 欄にあるボタンをクリックすると、擬ポテンシャルファイルを選択できます。また、設定に応じたカットオフエネルギーの推奨値が下部に表示されます。
 
-擬ポテンシャルファイルを追加する場合は、左上メニュー |mainmenuicon| から :menuselection:`Import --> Import Poseudopotential` でインポートします。
+擬ポテンシャルファイルを追加する場合は、左上メニュー |mainmenuicon| から :menuselection:`Import --> Import Pseudopotential` でインポートします。
 
 擬ポテンシャル変更後、 :guilabel:`SCF` の設定で :guilabel:`Cutoff` 入力欄のデフォルト値設定ボタン |default| をクリックすると、更新されたカットオフエネルギーの推奨値が入力されます。
 
@@ -113,6 +113,28 @@ XAFSの設定
 次に、 :guilabel:`Core-hole P.P.` のボタンをクリックし、励起される原子に対する擬ポテンシャルを選択します。ここでは励起された後の、内殻にホールがある擬ポテンシャル（コアホール擬ポテンシャル）を選択する必要があります。NanoLabo Toolにはコアホール擬ポテンシャルは同梱されていませんので、必要に応じ :guilabel:`Download` ボタンからダウンロードしてください。通常、ファイル名に「star + 軌道名」（例えばstar1s）のようにホールの位置（＝励起元の軌道）が入っています。
 
 また、XAFSの計算には内殻の波動関数の情報を使うため、その情報を含むGIPAW擬ポテンシャルを設定する必要があります。 画面右下のメニュー |editormenuicon| から :menuselection:`Geometry --> Elements` を開き、励起される原子の元素にGIPAW擬ポテンシャルを設定してください。通常、ファイル名に「gipaw」が入っています。
+
+.. _tddft:
+
+TD-DFTの設定
+=================================
+
+画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum ESPRESSOの :file:`turbo_lanczos.x` （EELSの場合は :file:`turbo_eels.x` ）と :file:`turbo_spectrum.x` を使用します。
+
+計算を実行すると、まずSCF計算を行い、その結果を使ってTD-DFTの計算を行います。既に同じ条件でのSCF計算結果がある場合、SCF計算は省略されます。
+
+- Controlling Calculation
+   :guilabel:`Max Steps` （Lanczos法の繰り返し回数）、 :guilabel:`Max Time` （最大計算時間）、 :guilabel:`Restart Mode` （前回の計算からの再開）を設定します。
+
+- Linear Response
+   :guilabel:`Algorithm` で近似の方法（TDDFT、RPA_with_CLFE、IPA）を選択します。 :guilabel:`Perform EELS` をyesにすると、光吸収スペクトルの代わりにEELSを計算します。光吸収スペクトルの場合は :guilabel:`Susceptibility` で計算する電気感受率の成分（xx、yy、zz、またはすべて）を、EELSの場合は運動量移行 :guilabel:`qx` ・ :guilabel:`qy` ・ :guilabel:`qz` を指定します。
+
+- Spectrum
+   スペクトルを計算するエネルギーの範囲（ :guilabel:`Min Energy` ・ :guilabel:`Max Energy` ）、刻み幅（ :guilabel:`Energy Step` ）、ブロードニングの幅（ :guilabel:`Broadening Width` ）を設定します。
+
+各設定項目の詳細については、メインメニューの :menuselection:`Links of Web --> Quantum ESPRESSO` から開ける各プログラムのマニュアルを参照してください。
+
+計算結果は、結果画面の :guilabel:`TD-DFT.abs` （吸収スペクトル。エネルギー・波長それぞれの表示があります）・ :guilabel:`TD-DFT.chi` （電気感受率）、EELSの場合は :guilabel:`EELS.eps` （誘電関数）・ :guilabel:`EELS.chi` （電気感受率）で確認できます。
 
 .. _cpmd:
 

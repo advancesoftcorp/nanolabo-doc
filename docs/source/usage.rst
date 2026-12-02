@@ -12,6 +12,7 @@
    :maxdepth: 2
 
    usage/initial
+   usage/settings
    usage/explorer
    usage/webbrowser
    usage/project

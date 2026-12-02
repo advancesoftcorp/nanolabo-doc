@@ -62,6 +62,8 @@
    | :guilabel:`Quit`         | 終了します。                                                                            |
    +--------------------------+-----------------------------------------------------------------------------------------+
 
+:guilabel:`Properties` ・ :guilabel:`Job Manager` ・ :guilabel:`Network` ・ :guilabel:`Import` の各項目の詳細は\ :doc:`settings`\ を参照してください。
+
 .. |mainmenuicon| image:: /img/mainmenuicon.png
 
 .. _materialsfinder:

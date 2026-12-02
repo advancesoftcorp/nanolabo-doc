@@ -12,6 +12,17 @@
 
 編集が終わりましたら、左下の戻るボタン |back| をクリックしてプロジェクト画面に戻ります。
 
+画面右側のパネル上部の :guilabel:`Controls` には、以下の操作ボタンがあります。
+
+- :guilabel:`Undo` （ :kbd:`Ctrl` + :kbd:`Z` ） / :guilabel:`Redo` （ :kbd:`Ctrl` + :kbd:`Shift` + :kbd:`Z` ）
+   直前の編集を取り消す／やり直します。macOSでは :kbd:`Ctrl` を :kbd:`command` と読み替えてください。
+
+- :guilabel:`Screen-shot`
+   ビューワーに表示中の構造を画像ファイルに保存します。
+
+- :guilabel:`Operations for Viewer`
+   原子の中心への移動、軸方向からの表示、回転、拡大・縮小など、視点を微調整するためのウィンドウを開きます（\ :ref:`viewpoint`\ ）。
+
 .. |projectmenuicon| image:: /img/projectmenuicon.png
 
 .. _autopilot:
@@ -181,7 +192,13 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 
    .. image:: /img/hexa_ortho.svg
 
-また、 :guilabel:`Cell` タブの :guilabel:`Operation for Axis` の各ボタンで、格子ベクトルの反転操作、および格子ベクトルの入れ替えができます。
+また、 :guilabel:`Cell` タブの :guilabel:`Operations for Axis` の各ボタンで、格子ベクトルの反転操作、および格子ベクトルの入れ替えができます。
+
+- :guilabel:`Inversion`
+   :guilabel:`a-axis` ・ :guilabel:`b-axis` ・ :guilabel:`c-axis` で、それぞれの格子ベクトルの向きを反転します。
+
+- :guilabel:`Swapping`
+   :guilabel:`a <--> b` ・ :guilabel:`a <--> c` ・ :guilabel:`b <--> c` で、2つの格子ベクトルを入れ替えます。
 
 .. _substitution:
 
@@ -229,6 +246,15 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 左下の戻るボタン |back| をクリックすると、ビューワーに表示されている構造が確定され、モデラ―画面に戻ります。
 
 また、スラブモデル作成後、 :guilabel:`Editing Slab Model` の各ボタンから、スラブモデルに対する追加の編集が可能です。
+
+- :guilabel:`Finding a Primitive Slab`
+   スラブの面内方向の単位胞を、より小さな基本単位胞に変換します。
+
+- :guilabel:`Upside-Down along c-axis`
+   スラブをc軸方向に上下反転します。
+
+- :guilabel:`Changing Vacuum's Width`
+   真空層の厚さを変更します。
 
 .. |back| image:: /img/back.png
 

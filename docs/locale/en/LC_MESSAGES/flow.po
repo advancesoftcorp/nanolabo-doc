@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-12 16:02+0900\n"
+"POT-Creation-Date: 2026-12-02 16:02+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -64,7 +64,7 @@ msgstr ""
 msgid "(\\ |rarr|\\ :doc:`usage/project` |rarr|\\ :doc:`usage/inputeditor`)"
 msgstr "(\\ |rarr|\\ :doc:`usage/project` |rarr|\\ :doc:`usage/inputeditor`)"
 
-#: ../../flow.rst:22
+#: ../../flow.rst:22 ../../flow.rst:56
 msgid "計算を実行します。"
 msgstr "Run the calculation."
 
@@ -72,7 +72,7 @@ msgstr "Run the calculation."
 msgid "(\\ |rarr|\\ :doc:`usage/calculation`)"
 msgstr "(\\ |rarr|\\ :doc:`usage/calculation`)"
 
-#: ../../flow.rst:25
+#: ../../flow.rst:25 ../../flow.rst:59
 msgid "結果を確認します。"
 msgstr "Review the result."
 
@@ -85,4 +85,90 @@ msgstr ""
 #: ../../flow.rst:28
 msgid "(\\ |rarr|\\ :doc:`usage/result`)"
 msgstr "(\\ |rarr|\\ :doc:`usage/result`)"
+
+#: ../../flow.rst:38
+msgid "チュートリアル：シリコンのバンド構造"
+msgstr "Tutorial: Band Structure of Silicon"
+
+#: ../../flow.rst:40
+msgid ""
+"上記の流れに沿って、Quantum "
+"ESPRESSOでシリコン結晶のバンド構造を計算する例を示します。各操作の詳細はリンク先のページを参照してください。"
+msgstr "Following the workflow above, this example calculates the band structure of crystalline silicon with Quantum ESPRESSO. For details of each operation, see the linked pages."
+
+#: ../../flow.rst:42
+msgid "原子構造を用意します。"
+msgstr "Prepare the atomic structure."
+
+#: ../../flow.rst:43
+msgid ""
+"画面右上の検索ボックスに ``Si`` と入力し、Materials Projectを検索します。検索結果から、ダイヤモンド構造のシリコン（ "
+"``mp-149`` ）を開くと、プロジェクト画面が表示されます。"
+msgstr "Enter ``Si`` in the search box at the top right of the screen to search Materials Project. Open diamond-structure silicon (``mp-149``) from the search results, and the project screen is displayed."
+
+#: ../../flow.rst:45
+msgid ""
+"Materials Projectの検索にはAPIキーの設定が必要です（\\ :ref:`materialsfinder`\\ "
+"）。APIキーを設定していない場合は、お手持ちのCIFファイルなどをエクスプローラーから開いても構いません。"
+msgstr "Searching Materials Project requires an API key (:ref:`materialsfinder`). If you have not set an API key, you can instead open your own CIF file or similar from the explorer."
+
+#: ../../flow.rst:47
+msgid "計算エンジンを選びます。"
+msgstr "Choose the calculation engine."
+
+#: ../../flow.rst:48
+msgid ""
+"左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックし、 "
+":guilabel:`Quantum ESPRESSO` を選択します（既に選択されている場合はそのままで構いません）。"
+msgstr "Click :guilabel:`Change calculator` from the menu |projectmenuicon| at the bottom left and select :guilabel:`Quantum ESPRESSO` (if it is already selected, leave it as it is)."
+
+#: ../../flow.rst:64
+msgid "projectmenuicon"
+msgstr ""
+
+#: ../../flow.rst:50
+msgid "計算条件を設定します。"
+msgstr "Set the calculation conditions."
+
+#: ../../flow.rst:51
+msgid ""
+"右下のメニュー |editormenuicon| から :guilabel:`SCF` を選び、計算条件を確認します。続いて "
+":guilabel:`Band` を選び、バンド計算の経路（ :guilabel:`Path through B.Z.` "
+"）を確認し、必要に応じて変更します（\\ :ref:`kpointpath`\\ ）。"
+msgstr "Select :guilabel:`SCF` from the menu |editormenuicon| at the bottom right and check the calculation conditions. Then select :guilabel:`Band`, check the path for the band calculation (:guilabel:`Path through B.Z.`), and change it if necessary (:ref:`kpointpath`)."
+
+#: ../../flow.rst:65
+msgid "editormenuicon"
+msgstr ""
+
+#: ../../flow.rst:53
+msgid "プロジェクトを保存します。"
+msgstr "Save the project."
+
+#: ../../flow.rst:54
+msgid ""
+"左下のメニュー |projectmenuicon| から :guilabel:`Save` "
+"をクリックし、保存場所とプロジェクト名を設定します（\\ :ref:`save`\\ ）。"
+msgstr "Click :guilabel:`Save` from the menu |projectmenuicon| at the bottom left and set the location and name of the project (:ref:`save`)."
+
+#: ../../flow.rst:57
+msgid ""
+"左下のメニュー |projectmenuicon| から :guilabel:`Run` をクリックし、 :guilabel:`Job Type`"
+" で :guilabel:`Band` を選択します。 :guilabel:`Host Name` は :guilabel:`localhost`"
+" のまま、 :guilabel:`#Processes` ・ :guilabel:`#Threads` でお使いのマシンに合わせた並列数を設定し、"
+" :guilabel:`OK` をクリックします（\\ :doc:`usage/calculation`\\ ）。"
+msgstr "Click :guilabel:`Run` from the menu |projectmenuicon| at the bottom left and select :guilabel:`Band` in :guilabel:`Job Type`. Leave :guilabel:`Host Name` as :guilabel:`localhost`, set the degree of parallelism suitable for your machine in :guilabel:`#Processes` and :guilabel:`#Threads`, and click :guilabel:`OK` (:doc:`usage/calculation`)."
+
+#: ../../flow.rst:60
+msgid ""
+"計算が終わったら、結果画面で :guilabel:`BAND` をクリックし、バンド構造を表示します（\\ "
+":doc:`usage/result`\\ ）。"
+msgstr "When the calculation finishes, click :guilabel:`BAND` on the result screen to display the band structure (:doc:`usage/result`)."
+
+#: ../../flow.rst:62
+msgid ""
+"同じプロジェクトで :guilabel:`DOS` の計算を行えば状態密度を、 :guilabel:`Optimize` "
+"の計算を行えば構造最適化を行うことができます。各計算エンジンで行える計算の種類は\\ :ref:`計算エンジンの選択 <project>`\\ "
+"を参照してください。"
+msgstr "In the same project, you can calculate the density of states with :guilabel:`DOS`, or optimize the structure with :guilabel:`Optimize`. For the types of calculations available in each calculation engine, see :ref:`Selecting calculation engine <project>`."
 

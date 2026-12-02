@@ -30,3 +30,36 @@
 .. |rarr| raw:: html
 
    &rarr;
+
+
+.. _tutorial:
+
+チュートリアル：シリコンのバンド構造
+==========================================
+
+上記の流れに沿って、Quantum ESPRESSOでシリコン結晶のバンド構造を計算する例を示します。各操作の詳細はリンク先のページを参照してください。
+
+1. 原子構造を用意します。
+    画面右上の検索ボックスに ``Si`` と入力し、Materials Projectを検索します。検索結果から、ダイヤモンド構造のシリコン（ ``mp-149`` ）を開くと、プロジェクト画面が表示されます。
+
+    .. hint:: Materials Projectの検索にはAPIキーの設定が必要です（\ :ref:`materialsfinder`\ ）。APIキーを設定していない場合は、お手持ちのCIFファイルなどをエクスプローラーから開いても構いません。
+
+2. 計算エンジンを選びます。
+    左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックし、 :guilabel:`Quantum ESPRESSO` を選択します（既に選択されている場合はそのままで構いません）。
+
+3. 計算条件を設定します。
+    右下のメニュー |editormenuicon| から :guilabel:`SCF` を選び、計算条件を確認します。続いて :guilabel:`Band` を選び、バンド計算の経路（ :guilabel:`Path through B.Z.` ）を確認し、必要に応じて変更します（\ :ref:`kpointpath`\ ）。
+
+4. プロジェクトを保存します。
+    左下のメニュー |projectmenuicon| から :guilabel:`Save` をクリックし、保存場所とプロジェクト名を設定します（\ :ref:`save`\ ）。
+
+5. 計算を実行します。
+    左下のメニュー |projectmenuicon| から :guilabel:`Run` をクリックし、 :guilabel:`Job Type` で :guilabel:`Band` を選択します。 :guilabel:`Host Name` は :guilabel:`localhost` のまま、 :guilabel:`#Processes` ・ :guilabel:`#Threads` でお使いのマシンに合わせた並列数を設定し、 :guilabel:`OK` をクリックします（\ :doc:`usage/calculation`\ ）。
+
+6. 結果を確認します。
+    計算が終わったら、結果画面で :guilabel:`BAND` をクリックし、バンド構造を表示します（\ :doc:`usage/result`\ ）。
+
+同じプロジェクトで :guilabel:`DOS` の計算を行えば状態密度を、 :guilabel:`Optimize` の計算を行えば構造最適化を行うことができます。各計算エンジンで行える計算の種類は\ :ref:`計算エンジンの選択 <project>`\ を参照してください。
+
+.. |projectmenuicon| image:: /img/projectmenuicon.png
+.. |editormenuicon| image:: /img/editormenuicon.png

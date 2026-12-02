@@ -40,6 +40,18 @@
 
 右クリックメニューの :guilabel:`Operations for Atoms` をクリックすると、視点を微調整するためのウィンドウが表示されます。
 
+- :guilabel:`Centering Atoms`
+   原子が画面の中心に来るように表示位置を調整します。
+
+- :guilabel:`Principal Axis`
+   x・y・z軸、またはa・b・c軸の方向から見た表示に切り替えます。
+
+- :guilabel:`Rotation`
+   X・Y・Z軸のまわりに、指定した角度だけ表示を回転します。
+
+- :guilabel:`Scaling`
+   指定した倍率で表示を拡大・縮小します。
+
 .. |rarr| raw:: html
 
    &rarr;
