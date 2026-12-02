@@ -68,7 +68,7 @@ Quantum ESPRESSO
    * - :guilabel:`NMR`
      - NMRスペクトル
    * - :guilabel:`ESM.chg` / :guilabel:`ESM.pot`
-     - ESM法での面方向に平均した電荷密度・静電ポテンシャル
+     - ESM法での面方向に平均した電荷密度・静電ポテンシャル。 :guilabel:`ESM.pot` には仕事関数も表示されます（\ :ref:`esm`\ ）。
    * - :guilabel:`3D` （ :guilabel:`.chg` / :guilabel:`.pot` / :guilabel:`.spin` / :guilabel:`.wfc` ）
      - 電荷密度・ポテンシャル・スピン密度・波動関数の3D表示
    * - :guilabel:`OPT.movie` / :guilabel:`MD.movie` / :guilabel:`NEB.movie`

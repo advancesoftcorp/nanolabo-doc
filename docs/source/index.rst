@@ -21,6 +21,8 @@
 
 初めて使用される場合は、\ :doc:`インストール<install>`\ を行った後、\ :doc:`使用の流れ<flow>`\ をご確認ください。
 
+やりたいことから機能を探す場合は、\ :doc:`目的別ガイド<howto>`\ をご覧ください。
+
 |strong_link|_\ はこちら。
 
 .. role:: strong
@@ -38,6 +40,7 @@
 
    install
    flow
+   howto
    demo
 
 .. toctree::

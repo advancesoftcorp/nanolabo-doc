@@ -1,0 +1,894 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2020, AdvanceSoft Corporation
+# This file is distributed under the same license as the Advance/NanoLabo
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Advance/NanoLabo \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 18:14+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../howto.rst:5
+msgid "目的別ガイド"
+msgstr "Task-based guide"
+
+#: ../../howto.rst:7
+msgid ""
+"「何をしたいか」から、使う機能とマニュアルの該当箇所を探すためのページです。各項目のリンク先で、詳しい操作方法を説明しています。計算エンジンの選び方は\\"
+" :ref:`engine`\\ を、全体の操作の流れは\\ :doc:`flow`\\ を参照してください。"
+msgstr ""
+"This page helps you find the features to use and the relevant sections of"
+" this manual based on what you want to do. The linked pages describe the "
+"operations in detail. For how to choose a calculation engine, see "
+":ref:`engine`; for the overall workflow, see :doc:`flow`."
+
+#: ../../howto.rst:9
+msgid ":guilabel:`[Pro版]` と記載した機能は、Pro版でのみ使用できます（\\ :ref:`edition`\\ ）。"
+msgstr ""
+"Features marked :guilabel:`[Pro]` are available only in the Pro edition "
+"(:ref:`edition`)."
+
+#: ../../howto.rst:14
+msgid "原子構造を用意する"
+msgstr "Preparing atomic structures"
+
+#: ../../howto.rst:20 ../../howto.rst:44 ../../howto.rst:80 ../../howto.rst:100
+#: ../../howto.rst:146 ../../howto.rst:170 ../../howto.rst:184
+#: ../../howto.rst:222 ../../howto.rst:246 ../../howto.rst:278
+msgid "やりたいこと"
+msgstr "What you want to do"
+
+#: ../../howto.rst:21 ../../howto.rst:45 ../../howto.rst:81 ../../howto.rst:101
+#: ../../howto.rst:147 ../../howto.rst:171 ../../howto.rst:185
+#: ../../howto.rst:223 ../../howto.rst:247 ../../howto.rst:279
+msgid "方法"
+msgstr "How to do it"
+
+#: ../../howto.rst:22
+msgid "結晶構造をデータベースから探す"
+msgstr "Find a crystal structure in a database"
+
+#: ../../howto.rst:23
+msgid ""
+"画面右上の検索欄に物質名・化学式を入力し、Materials Projectを検索します（\\ :ref:`materialsfinder`\\ "
+"）。APIキーの設定が必要です。"
+msgstr ""
+"Enter a substance name or chemical formula in the search box at the top "
+"right of the screen to search Materials Project (:ref:`materialsfinder`)."
+" An API key must be set."
+
+#: ../../howto.rst:24
+msgid "分子の構造をデータベースから探す"
+msgstr "Find a molecular structure in a database"
+
+#: ../../howto.rst:25
+msgid "同じ検索欄から、PubChemを検索できます（\\ :ref:`materialsfinder`\\ ）。"
+msgstr "You can search PubChem from the same search box (:ref:`materialsfinder`)."
+
+#: ../../howto.rst:26
+msgid "手元の構造ファイル（CIF・POSCAR・XYZ等）を開く"
+msgstr "Open a structure file you have (CIF, POSCAR, XYZ, etc.)"
+
+#: ../../howto.rst:27
+msgid ""
+"NanoLaboの画面にファイルをドラッグ＆ドロップするか、エクスプローラーからファイルを開きます。対応形式は\\ "
+":ref:`filetype`\\ を参照してください。"
+msgstr ""
+"Drag and drop the file onto the NanoLabo window, or open it from the "
+"explorer. For supported formats, see :ref:`filetype`."
+
+#: ../../howto.rst:28
+msgid "ウェブサイトから構造ファイルをダウンロードして使う"
+msgstr "Download a structure file from a website and use it"
+
+#: ../../howto.rst:29
+msgid ""
+"内蔵のウェブブラウザーでダウンロードしたファイルは、エクスプローラーの :guilabel:`Downloads` から開けます（\\ "
+":ref:`download`\\ ）。"
+msgstr ""
+"Files downloaded with the built-in web browser can be opened from "
+":guilabel:`Downloads` in the explorer (:ref:`download`)."
+
+#: ../../howto.rst:30
+msgid "有機分子を描いて作る"
+msgstr "Draw an organic molecule"
+
+#: ../../howto.rst:31
+msgid "分子エディター（JSME）で作図します（\\ :ref:`createmolecule`\\ 、\\ :ref:`drawing`\\ ）。"
+msgstr ""
+"Draw it with the molecule editor (JSME) (:ref:`createmolecule`, "
+":ref:`drawing`)."
+
+#: ../../howto.rst:32
+msgid "言葉で指示してモデルを作る"
+msgstr "Create a model by giving instructions in words"
+
+#: ../../howto.rst:33
+msgid "Autopilot機能を使います（\\ :ref:`autopilot`\\ ）。"
+msgstr "Use the Autopilot function (:ref:`autopilot`)."
+
+#: ../../howto.rst:38
+msgid "モデルを作る・加工する"
+msgstr "Creating and editing models"
+
+#: ../../howto.rst:46
+msgid "スーパーセルを作る"
+msgstr "Create a supercell"
+
+#: ../../howto.rst:47
+msgid ""
+"モデラーの :guilabel:`Cell` タブを使います（\\ :ref:`supercell`\\ 、\\ "
+":ref:`nondiagsupercell`\\ ）。"
+msgstr ""
+"Use the :guilabel:`Cell` tab of the modeler (:ref:`supercell`, "
+":ref:`nondiagsupercell`)."
+
+#: ../../howto.rst:48
+msgid "基本単位胞（Primitive Cell）・標準単位胞（Standard Cell）に変換する"
+msgstr "Convert to a primitive cell or standard cell"
+
+#: ../../howto.rst:49
+msgid "モデラーの :guilabel:`Crystal` タブを使います（\\ :ref:`conversion`\\ ）。"
+msgstr "Use the :guilabel:`Crystal` tab of the modeler (:ref:`conversion`)."
+
+#: ../../howto.rst:50
+msgid "元素を置換する（不純物・ドープ）"
+msgstr "Substitute elements (impurities, doping)"
+
+#: ../../howto.rst:51
+msgid ":ref:`substitution`"
+msgstr ""
+
+#: ../../howto.rst:52
+msgid "空孔（点欠陥）を作る"
+msgstr "Create vacancies (point defects)"
+
+#: ../../howto.rst:53
+msgid ":ref:`defect`"
+msgstr ""
+
+#: ../../howto.rst:54
+msgid "表面（スラブ）モデルを作る"
+msgstr "Create a surface (slab) model"
+
+#: ../../howto.rst:55
+msgid "結晶面をミラー指数で指定し、スラブと真空層の厚さを調整して作成します（\\ :ref:`slab`\\ ）。"
+msgstr ""
+"Specify the crystal plane by Miller indices, then adjust the thickness of"
+" the slab and the vacuum layer (:ref:`slab`)."
+
+#: ../../howto.rst:56
+msgid "表面に分子を吸着させる"
+msgstr "Adsorb molecules on a surface"
+
+#: ../../howto.rst:57
+msgid ":ref:`adsorption`"
+msgstr ""
+
+#: ../../howto.rst:58
+msgid "2つの結晶の界面モデルを作る"
+msgstr "Create an interface model of two crystals"
+
+#: ../../howto.rst:59
+msgid ":guilabel:`[Pro版]` :ref:`interface`"
+msgstr ":guilabel:`[Pro]` :ref:`interface`"
+
+#: ../../howto.rst:60
+msgid "液体・溶媒分子を詰めたモデルを作る"
+msgstr "Create a model filled with liquid or solvent molecules"
+
+#: ../../howto.rst:61
+msgid "分子充填を使います（\\ :ref:`packing`\\ ）。"
+msgstr "Use molecule packing (:ref:`packing`)."
+
+#: ../../howto.rst:62
+msgid "高分子を詰めたモデルを作る"
+msgstr "Create a model filled with polymers"
+
+#: ../../howto.rst:63
+msgid ":guilabel:`[Pro版]` :ref:`polymer`"
+msgstr ":guilabel:`[Pro]` :ref:`polymer`"
+
+#: ../../howto.rst:64
+msgid "格子ベクトル・原子位置を数値で調整する"
+msgstr "Adjust lattice vectors and atomic positions numerically"
+
+#: ../../howto.rst:65
+msgid ":ref:`latticevector`\\ 、\\ :ref:`atompositions`\\ 、\\ :ref:`translation`"
+msgstr ""
+
+#: ../../howto.rst:66
+msgid "原子を追加・削除・移動する"
+msgstr "Add, delete, or move atoms"
+
+#: ../../howto.rst:67
+msgid "ビューワー上で直接編集できます（\\ :ref:`basic-mod`\\ ）。"
+msgstr "You can edit them directly in the viewer (:ref:`basic-mod`)."
+
+#: ../../howto.rst:68
+msgid "計算中に一部の原子を固定する"
+msgstr "Fix some atoms during a calculation"
+
+#: ../../howto.rst:69
+msgid ":ref:`mobile`"
+msgstr ""
+
+#: ../../howto.rst:74
+msgid "原子構造を調べる"
+msgstr "Examining atomic structures"
+
+#: ../../howto.rst:82
+msgid "空間群を調べる"
+msgstr "Determine the space group"
+
+#: ../../howto.rst:83
+msgid ":ref:`spacegroup`"
+msgstr ""
+
+#: ../../howto.rst:84
+msgid "結合長・結合角・二面角を測る"
+msgstr "Measure bond lengths, bond angles, and dihedral angles"
+
+#: ../../howto.rst:85
+msgid ":ref:`geoinfo`"
+msgstr ""
+
+#: ../../howto.rst:86
+msgid "原子構造をファイルに書き出す"
+msgstr "Export an atomic structure to a file"
+
+#: ../../howto.rst:87
+msgid ":ref:`exportatomconfig`"
+msgstr ""
+
+#: ../../howto.rst:88
+msgid "構造最適化・MDの後の構造で次の計算を行う"
+msgstr "Use the structure after optimization or MD in the next calculation"
+
+#: ../../howto.rst:89
+msgid "結果画面で原子構造を更新します（\\ :ref:`updateatomconfig`\\ ）。"
+msgstr ""
+"Update the atomic structure on the result screen "
+"(:ref:`updateatomconfig`)."
+
+#: ../../howto.rst:94
+msgid "電子状態を計算する（Quantum ESPRESSO）"
+msgstr "Electronic structure calculations (Quantum ESPRESSO)"
+
+#: ../../howto.rst:102
+msgid "全エネルギーを求める"
+msgstr "Obtain the total energy"
+
+#: ../../howto.rst:103
+msgid ""
+":guilabel:`SCF` で計算します（\\ :ref:`engine`\\ ）。結果の :guilabel:`SCF.ene` "
+"で収束の様子を確認できます（\\ :ref:`resulttypes_qe`\\ ）。"
+msgstr ""
+"Calculate with :guilabel:`SCF` (:ref:`engine`). You can check the "
+"convergence with :guilabel:`SCF.ene` in the results "
+"(:ref:`resulttypes_qe`)."
+
+#: ../../howto.rst:104
+msgid "構造を最適化する"
+msgstr "Optimize a structure"
+
+#: ../../howto.rst:105
+msgid ""
+":guilabel:`Optimize` で計算します（\\ :ref:`engine`\\ ）。 :guilabel:`Cell's "
+"Optimization` を設定すると、格子定数も最適化できます。"
+msgstr ""
+"Calculate with :guilabel:`Optimize` (:ref:`engine`). Lattice constants "
+"can also be optimized by setting :guilabel:`Cell's Optimization`."
+
+#: ../../howto.rst:106
+msgid "バンド構造を描く"
+msgstr "Plot a band structure"
+
+#: ../../howto.rst:107
+msgid ""
+":guilabel:`Band` で計算します。バンドの経路はセルに合わせて自動設定されます（\\ :ref:`kpointpath`\\ "
+"）。手順は\\ :ref:`tutorial`\\ を参照してください。"
+msgstr ""
+"Calculate with :guilabel:`Band`. The band path is set automatically "
+"according to the cell (:ref:`kpointpath`). For the procedure, see "
+":ref:`tutorial`."
+
+#: ../../howto.rst:108
+msgid "バンドギャップを調べる"
+msgstr "Find the band gap"
+
+#: ../../howto.rst:109
+msgid ""
+":guilabel:`BAND` ・ :guilabel:`DOS` のプロットに、バンドギャップの値が表示されます（\\ "
+":ref:`plot`\\ ）。"
+msgstr ""
+"The band gap value is shown in the :guilabel:`BAND` and :guilabel:`DOS` "
+"plots (:ref:`plot`)."
+
+#: ../../howto.rst:110
+msgid "状態密度（DOS）・部分状態密度（PDOS）を描く"
+msgstr "Plot the density of states (DOS) and projected DOS (PDOS)"
+
+#: ../../howto.rst:111
+msgid ""
+":guilabel:`DOS` で計算します。PDOSは元素・軌道を選んで表示できます（\\ :doc:`usage/resultpdos`\\ "
+"）。"
+msgstr ""
+"Calculate with :guilabel:`DOS`. PDOS can be displayed by selecting "
+"elements and orbitals (:doc:`usage/resultpdos`)."
+
+#: ../../howto.rst:112
+msgid "電荷密度・ポテンシャル・波動関数を3Dで見る"
+msgstr "View the charge density, potential, and wave functions in 3D"
+
+#: ../../howto.rst:113
+msgid ""
+":guilabel:`SCF` の :guilabel:`Standard Setting` にある :guilabel:`3D Volumes`"
+" で出力する量を選び、結果の :guilabel:`3D` で表示します（\\ :ref:`viewer3d`\\ ）。差分の表示もできます。"
+msgstr ""
+"Select the quantities to output with :guilabel:`3D Volumes` in "
+":guilabel:`Standard Setting` of :guilabel:`SCF`, then display them with "
+":guilabel:`3D` in the results (:ref:`viewer3d`). Differences can also be "
+"displayed."
+
+#: ../../howto.rst:114
+msgid "吸着エネルギーを求める"
+msgstr "Obtain the adsorption energy"
+
+#: ../../howto.rst:115
+msgid ""
+"吸着構造・表面のみ・分子のみの各モデルで計算した全エネルギーの差から求めます。モデルの作り方は\\ :ref:`slab`\\ 、\\ "
+":ref:`adsorption`\\ を参照してください。"
+msgstr ""
+"Obtain it from the differences in total energy calculated for the "
+"adsorbed structure, the surface only, and the molecule only. For how to "
+"create the models, see :ref:`slab` and :ref:`adsorption`."
+
+#: ../../howto.rst:116
+msgid "仕事関数を求める"
+msgstr "Obtain the work function"
+
+#: ../../howto.rst:117
+msgid ""
+":guilabel:`SCF` でESM法を設定して計算すると、結果の :guilabel:`ESM.pot` "
+"に、セルの両端の仕事関数が表示されます（\\ :ref:`esm`\\ ）。"
+msgstr ""
+"Calculate with :guilabel:`SCF` using the ESM method; the work functions "
+"at both ends of the cell are shown in :guilabel:`ESM.pot` in the results "
+"(:ref:`esm`)."
+
+#: ../../howto.rst:118
+msgid "ショットキー障壁を調べる"
+msgstr "Examine Schottky barriers"
+
+#: ../../howto.rst:119
+msgid ""
+"金属と半導体の界面モデルで :guilabel:`DOS` を計算し、PDOS電卓で界面付近とバルク部分の層ごとのPDOSを描いて比べます（\\ "
+":doc:`usage/resultpdos`\\ ）。"
+msgstr ""
+"Calculate :guilabel:`DOS` for a metal-semiconductor interface model, then"
+" plot and compare the layer-by-layer PDOS near the interface and in the "
+"bulk region with the PDOS calculator (:doc:`usage/resultpdos`)."
+
+#: ../../howto.rst:120
+msgid "磁性体（スピン分極）を計算する"
+msgstr "Calculate magnetic materials (spin polarization)"
+
+#: ../../howto.rst:121
+msgid ""
+":guilabel:`SCF` の :guilabel:`Magnetization` で、スピン分極と各原子の初期磁化を設定します（\\ "
+":doc:`usage/inputeditorqe`\\ ）。スピン軌道相互作用の設定もここにあります。"
+msgstr ""
+"Set the spin polarization and the initial magnetization of each atom in "
+":guilabel:`Magnetization` of :guilabel:`SCF` "
+"(:doc:`usage/inputeditorqe`). The spin-orbit coupling setting is also "
+"here."
+
+#: ../../howto.rst:122
+msgid "DFT+U（GGA+U）を使う"
+msgstr "Use DFT+U (GGA+U)"
+
+#: ../../howto.rst:123
+msgid ":guilabel:`SCF` の :guilabel:`GGA+U` で、元素ごとのU値を設定します。"
+msgstr "Set the U value for each element in :guilabel:`GGA+U` of :guilabel:`SCF`."
+
+#: ../../howto.rst:124
+msgid "ファンデルワールス補正・ハイブリッド汎関数を使う"
+msgstr "Use van der Waals corrections or hybrid functionals"
+
+#: ../../howto.rst:125
+msgid ":guilabel:`SCF` の :guilabel:`XC Functional` で設定します。"
+msgstr "Set them in :guilabel:`XC Functional` of :guilabel:`SCF`."
+
+#: ../../howto.rst:126
+msgid "金属を計算する（スメアリング）"
+msgstr "Calculate metals (smearing)"
+
+#: ../../howto.rst:127
+msgid ""
+":guilabel:`SCF` の :guilabel:`Standard Setting` にある "
+":guilabel:`Occupations` ・ :guilabel:`Smearing` で設定します。"
+msgstr ""
+"Set :guilabel:`Occupations` and :guilabel:`Smearing` in "
+":guilabel:`Standard Setting` of :guilabel:`SCF`."
+
+#: ../../howto.rst:128
+msgid "イオン・荷電状態を計算する"
+msgstr "Calculate ions and charged states"
+
+#: ../../howto.rst:129
+msgid ":guilabel:`SCF` の :guilabel:`Charge` で、系の全電荷を設定します。"
+msgstr ""
+"Set the total charge of the system in :guilabel:`Charge` of "
+":guilabel:`SCF`."
+
+#: ../../howto.rst:130
+msgid "表面・界面に電場をかける、電極界面を扱う"
+msgstr ""
+"Apply an electric field to a surface or interface, or treat electrode "
+"interfaces"
+
+#: ../../howto.rst:131
+msgid "ESM法を使います（\\ :ref:`esm`\\ ）。"
+msgstr "Use the ESM method (:ref:`esm`)."
+
+#: ../../howto.rst:132
+msgid "擬ポテンシャルを選ぶ・追加する"
+msgstr "Select or add pseudopotentials"
+
+#: ../../howto.rst:133
+msgid ":ref:`pseudopotential`"
+msgstr ""
+
+#: ../../howto.rst:134
+msgid "計算が収束しない"
+msgstr "The calculation does not converge"
+
+#: ../../howto.rst:135
+msgid ":ref:`error`\\ と\\ :doc:`faq`\\ を参照してください。"
+msgstr "See :ref:`error` and :doc:`faq`."
+
+#: ../../howto.rst:140
+msgid "スペクトル・物性値を求める（Quantum ESPRESSO）"
+msgstr "Spectra and physical properties (Quantum ESPRESSO)"
+
+#: ../../howto.rst:148
+msgid "光吸収スペクトル（UV-可視）・誘電関数を求める"
+msgstr "Obtain optical absorption spectra (UV-visible) and dielectric functions"
+
+#: ../../howto.rst:149
+msgid ":guilabel:`TD-DFT` で計算します（\\ :ref:`tddft`\\ ）。"
+msgstr "Calculate with :guilabel:`TD-DFT` (:ref:`tddft`)."
+
+#: ../../howto.rst:150
+msgid "電子エネルギー損失スペクトル（EELS）を求める"
+msgstr "Obtain electron energy loss spectra (EELS)"
+
+#: ../../howto.rst:151
+msgid ":guilabel:`TD-DFT` でEELSを選びます（\\ :ref:`tddft`\\ ）。"
+msgstr "Select EELS in :guilabel:`TD-DFT` (:ref:`tddft`)."
+
+#: ../../howto.rst:152
+msgid "X線吸収スペクトル（XAFS）を求める"
+msgstr "Obtain X-ray absorption spectra (XAFS)"
+
+#: ../../howto.rst:153
+msgid ":ref:`xafs`"
+msgstr ""
+
+#: ../../howto.rst:154
+msgid "NMRスペクトルを求める"
+msgstr "Obtain NMR spectra"
+
+#: ../../howto.rst:155
+msgid ":guilabel:`[Pro版]` :ref:`gipaw`"
+msgstr ":guilabel:`[Pro]` :ref:`gipaw`"
+
+#: ../../howto.rst:156
+msgid "フォノン分散・フォノン状態密度を求める"
+msgstr "Obtain phonon dispersion and phonon density of states"
+
+#: ../../howto.rst:157
+msgid ":guilabel:`Ph. Dispersion` で設定します（\\ :ref:`phdisp`\\ ）。"
+msgstr "Set them up with :guilabel:`Ph. Dispersion` (:ref:`phdisp`)."
+
+#: ../../howto.rst:158
+msgid "赤外（IR）スペクトル・振動モードを見る"
+msgstr "View infrared (IR) spectra and vibrational modes"
+
+#: ../../howto.rst:159
+msgid ""
+":guilabel:`Phonon` の結果の :guilabel:`Phonon.IR` ・ :guilabel:`Phonon.mode` "
+"で確認します（\\ :ref:`phononmode`\\ ）。"
+msgstr ""
+"Check them with :guilabel:`Phonon.IR` and :guilabel:`Phonon.mode` in the "
+":guilabel:`Phonon` results (:ref:`phononmode`)."
+
+#: ../../howto.rst:164
+msgid "反応経路・拡散の障壁を求める"
+msgstr "Reaction paths and diffusion barriers"
+
+#: ../../howto.rst:172
+msgid "反応・拡散の経路とエネルギー障壁を求める"
+msgstr "Obtain the path and energy barrier of a reaction or diffusion"
+
+#: ../../howto.rst:173
+msgid ""
+"NEB法を使います（\\ :ref:`neb`\\ ）。結果の :guilabel:`NEB.ene` でエネルギー障壁を、 "
+":guilabel:`NEB.movie` で経路を確認できます。"
+msgstr ""
+"Use the NEB method (:ref:`neb`). You can check the energy barrier with "
+":guilabel:`NEB.ene` and the path with :guilabel:`NEB.movie` in the "
+"results."
+
+#: ../../howto.rst:178
+msgid "分子動力学計算を行う"
+msgstr "Molecular dynamics calculations"
+
+#: ../../howto.rst:186
+msgid "第一原理分子動力学計算を行う"
+msgstr "Perform first-principles molecular dynamics"
+
+#: ../../howto.rst:187
+msgid ""
+"Quantum ESPRESSOの :guilabel:`MD` で計算します。Car-Parrinello法も使えます（\\ "
+":ref:`cpmd`\\ ）。"
+msgstr ""
+"Calculate with :guilabel:`MD` of Quantum ESPRESSO. The Car-Parrinello "
+"method is also available (:ref:`cpmd`)."
+
+#: ../../howto.rst:188
+msgid "古典分子動力学計算を行う"
+msgstr "Perform classical molecular dynamics"
+
+#: ../../howto.rst:189
+msgid ""
+"LAMMPSを使い、力場（\\ :ref:`forcefield`\\ ）と計算過程（\\ :ref:`scheme`\\ ）を設定します。 "
+":guilabel:`Scheme` の :guilabel:`Type of Calculation` は "
+":guilabel:`Molecular Dynamics` にします。"
+msgstr "Use LAMMPS and set the force field (:ref:`forcefield`) and the calculation scheme (:ref:`scheme`). Set :guilabel:`Type of Calculation` in :guilabel:`Scheme` to :guilabel:`Molecular Dynamics`."
+
+#: ../../howto.rst:190
+msgid "力場を使って構造を最適化する"
+msgstr "Optimize a structure with a force field"
+
+#: ../../howto.rst:191
+msgid ""
+"LAMMPSの :guilabel:`Scheme` で、 :guilabel:`Type of Calculation` を "
+":guilabel:`Optimization` （原子座標のみ）または :guilabel:`Optimization with Cell` "
+"（セルと原子座標）に設定します（\\ :ref:`scheme`\\ ）。"
+msgstr "In :guilabel:`Scheme` of LAMMPS, set :guilabel:`Type of Calculation` to :guilabel:`Optimization` (atomic positions only) or :guilabel:`Optimization with Cell` (cell and atomic positions) (:ref:`scheme`)."
+
+#: ../../howto.rst:192
+msgid "有機分子・高分子の力場を割り当てる"
+msgstr "Assign force fields to organic molecules and polymers"
+
+#: ../../howto.rst:193
+msgid ""
+"LAMMPSの :guilabel:`Force-Field` で、OPLS-AAパラメーターセットに基づく電荷・Lennard-"
+"Jonesパラメーターを自動で割り当てられます（\\ :ref:`forcefield`\\ ）。"
+msgstr ""
+"In :guilabel:`Force-Field` of LAMMPS, charges and Lennard-Jones "
+"parameters can be assigned automatically based on the OPLS-AA parameter "
+"set (:ref:`forcefield`)."
+
+#: ../../howto.rst:194
+msgid "第一原理計算に近い精度で大規模な系を計算する"
+msgstr ""
+"Calculate large systems with accuracy close to first-principles "
+"calculations"
+
+#: ../../howto.rst:195
+msgid ""
+"汎用グラフニューラルネットワーク力場（\\ :doc:`usage/gnnp`\\ ）、またはAdvance/NeuralMDの力場（\\ "
+":ref:`forcefield_neuralmd`\\ ）を使います。"
+msgstr "Use universal graph neural network force fields (:doc:`usage/gnnp`) or Advance/NeuralMD force fields (:ref:`forcefield_neuralmd`)."
+
+#: ../../howto.rst:196
+msgid "温度・圧力を制御する（NVT・NPT等）"
+msgstr "Control temperature and pressure (NVT, NPT, etc.)"
+
+#: ../../howto.rst:197
+msgid "LAMMPSの :guilabel:`Scheme` で設定します（\\ :ref:`scheme`\\ ）。"
+msgstr "Set them in :guilabel:`Scheme` of LAMMPS (:ref:`scheme`)."
+
+#: ../../howto.rst:198
+msgid "電場・外力をかける、セルを変形させる"
+msgstr "Apply electric fields or external forces, or deform the cell"
+
+#: ../../howto.rst:199
+msgid "LAMMPSの :guilabel:`Option` で設定します（\\ :ref:`option`\\ ）。"
+msgstr "Set them in :guilabel:`Option` of LAMMPS (:ref:`option`)."
+
+#: ../../howto.rst:200
+msgid "拡散係数・平均二乗変位（MSD）を求める"
+msgstr "Obtain diffusion coefficients and mean square displacement (MSD)"
+
+#: ../../howto.rst:201
+msgid ""
+"LAMMPSの :guilabel:`Scheme` の :guilabel:`Statistical Properties` で設定します（\\"
+" :ref:`scheme`\\ 、\\ :ref:`resulttypes_lammps`\\ ）。"
+msgstr ""
+"Set them in :guilabel:`Statistical Properties` of :guilabel:`Scheme` in "
+"LAMMPS (:ref:`scheme`, :ref:`resulttypes_lammps`)."
+
+#: ../../howto.rst:202
+msgid "動径分布関数（RDF）を求める"
+msgstr "Obtain the radial distribution function (RDF)"
+
+#: ../../howto.rst:203 ../../howto.rst:205
+msgid "同上"
+msgstr "Same as above"
+
+#: ../../howto.rst:204
+msgid "粘性係数・熱伝導率を求める"
+msgstr "Obtain viscosity coefficients and thermal conductivity"
+
+#: ../../howto.rst:206
+msgid "密度・体積・エネルギーの時間変化を見る"
+msgstr "View the time evolution of density, volume, and energy"
+
+#: ../../howto.rst:207
+msgid "結果のグラフで確認できます（\\ :ref:`resulttypes_lammps`\\ ）。データはCSVファイルにも保存できます。"
+msgstr ""
+"Check them in the result graphs (:ref:`resulttypes_lammps`). The data can"
+" also be saved as a CSV file."
+
+#: ../../howto.rst:208
+msgid "任意の量を出力・グラフ化する"
+msgstr "Output and plot arbitrary quantities"
+
+#: ../../howto.rst:209
+msgid "LAMMPSの :guilabel:`User's` で設定します（\\ :ref:`users`\\ ）。"
+msgstr "Set them in :guilabel:`User's` of LAMMPS (:ref:`users`)."
+
+#: ../../howto.rst:210
+msgid "原子の動きを動画で見る・保存する"
+msgstr "View or save the motion of atoms as a movie"
+
+#: ../../howto.rst:211
+msgid ":ref:`movie`"
+msgstr ""
+
+#: ../../howto.rst:216
+msgid "機械学習力場を使う・作る"
+msgstr "Using and creating machine learning force fields"
+
+#: ../../howto.rst:224
+msgid "学習済みの汎用力場（MACE・SevenNet・ORB等）を使う"
+msgstr "Use pre-trained universal force fields (MACE, SevenNet, ORB, etc.)"
+
+#: ../../howto.rst:225
+msgid ":doc:`usage/gnnp`"
+msgstr ""
+
+#: ../../howto.rst:226
+msgid "教師データを作り、Advance/NeuralMDで力場を学習する"
+msgstr "Create training data and train a force field with Advance/NeuralMD"
+
+#: ../../howto.rst:227
+msgid ":doc:`usage/grandproject`"
+msgstr ""
+
+#: ../../howto.rst:228
+msgid "1つの初期構造から力場を自動生成する"
+msgstr "Generate a force field automatically from a single initial structure"
+
+#: ../../howto.rst:229
+msgid ":doc:`usage/slhmc`"
+msgstr ""
+
+#: ../../howto.rst:230
+msgid "学習済みのAdvance/NeuralMD力場を入手する"
+msgstr "Obtain pre-trained Advance/NeuralMD force fields"
+
+#: ../../howto.rst:231
+msgid ""
+"`力場データベース <https://www.nanolabo.advancesoft.jp/forcefield/>`_\\ "
+"から、学習済みの力場ファイルをダウンロードできます。"
+msgstr ""
+"You can download pre-trained force field files from the `force field "
+"database <https://www.nanolabo.advancesoft.jp/forcefield/>`_."
+
+#: ../../howto.rst:232
+msgid "Advance/NeuralMDの力場で分子動力学計算を行う"
+msgstr "Perform molecular dynamics with Advance/NeuralMD force fields"
+
+#: ../../howto.rst:233
+msgid ""
+"LAMMPSの :guilabel:`Force-Field` でNeuralMDを選び、 :guilabel:`Potential File` "
+"に力場ファイルを設定します（\\ :ref:`forcefield_neuralmd`\\ ）。"
+msgstr ""
+"Select NeuralMD in :guilabel:`Force-Field` of LAMMPS, and set the force "
+"field file in :guilabel:`Potential File` (:ref:`forcefield_neuralmd`)."
+
+#: ../../howto.rst:234
+msgid "学習した力場を使い、メトロポリス法（モンテカルロ法）で安定な原子配置を探索する"
+msgstr ""
+"Search for stable atomic configurations by the Metropolis (Monte Carlo) "
+"method with a trained force field"
+
+#: ../../howto.rst:235
+msgid ""
+"元素の入れ替えや原子の変位を繰り返し、エネルギーの低い原子配置を探索します（\\ :doc:`usage/metro`\\ "
+"）。合金・固溶体の元素配置や空孔の位置の探索に使えます。"
+msgstr ""
+"Search for low-energy atomic configurations by repeatedly swapping "
+"elements and displacing atoms (:doc:`usage/metro`). This can be used to "
+"search for element arrangements in alloys and solid solutions, or for "
+"vacancy positions."
+
+#: ../../howto.rst:240
+msgid "計算を実行・管理する"
+msgstr "Running and managing calculations"
+
+#: ../../howto.rst:248
+msgid "自分のパソコンで計算を実行する"
+msgstr "Run calculations on your own computer"
+
+#: ../../howto.rst:249
+msgid ":doc:`usage/calculation`"
+msgstr ""
+
+#: ../../howto.rst:250
+msgid "ローカルのジョブ管理システムで計算を実行する"
+msgstr "Run calculations with a local job management system"
+
+#: ../../howto.rst:251
+msgid "ローカルジョブマネージャーで、PBS・SLURM・PJMを設定します（\\ :ref:`localjobmanager`\\ ）。"
+msgstr "Set PBS, SLURM, or PJM in the local job manager (:ref:`localjobmanager`)."
+
+#: ../../howto.rst:252
+msgid "計算サーバー・スパコンで計算を実行する"
+msgstr "Run calculations on a calculation server or supercomputer"
+
+#: ../../howto.rst:253
+msgid "SSHサーバーを設定します（\\ :doc:`usage/sshserver`\\ ）。"
+msgstr "Configure an SSH server (:doc:`usage/sshserver`)."
+
+#: ../../howto.rst:254
+msgid "SSHで接続できない計算機で計算を実行する"
+msgstr "Run calculations on a computer that cannot be connected to via SSH"
+
+#: ../../howto.rst:255
+msgid ":ref:`lambdaserver`"
+msgstr ""
+
+#: ../../howto.rst:256
+msgid "Advance/NeuralMDの力場の学習・分子動力学計算でGPUを使う"
+msgstr "Use GPUs for training and molecular dynamics with Advance/NeuralMD force fields"
+
+#: ../../howto.rst:257
+msgid ""
+"（Linuxのみ） :menuselection:`Properties --> Advance/NeuralMD` "
+"でGPUの数を設定します（\\ :ref:`localgpu`\\ ）。"
+msgstr "(Linux only) Set the number of GPUs in :menuselection:`Properties --> Advance/NeuralMD` (:ref:`localgpu`)."
+
+#: ../../howto.rst:258
+msgid "汎用グラフニューラルネットワーク力場でGPUを使う"
+msgstr "Use GPUs with universal graph neural network force fields"
+
+#: ../../howto.rst:259
+msgid "GPU版のPyTorchをインストールします（\\ :doc:`usage/gnnp`\\ ）。"
+msgstr "Install the GPU version of PyTorch (:doc:`usage/gnnp`)."
+
+#: ../../howto.rst:260
+msgid "実行中の計算を確認・中止する"
+msgstr "Check or stop running calculations"
+
+#: ../../howto.rst:261
+msgid ":ref:`job`"
+msgstr ""
+
+#: ../../howto.rst:262
+msgid "入力ファイルを直接確認・編集する"
+msgstr "Check or edit input files directly"
+
+#: ../../howto.rst:263
+msgid ":ref:`texteditor`"
+msgstr ""
+
+#: ../../howto.rst:264
+msgid "エラーの原因を調べる"
+msgstr "Investigate the cause of errors"
+
+#: ../../howto.rst:265
+msgid "ログファイル・エラー出力を確認します（\\ :ref:`text`\\ 、\\ :ref:`error`\\ ）。"
+msgstr "Check the log files and error output (:ref:`text`, :ref:`error`)."
+
+#: ../../howto.rst:266
+msgid "グラフ・画像を保存する"
+msgstr "Save graphs and images"
+
+#: ../../howto.rst:267
+msgid ""
+"モデラーや結果画面の :guilabel:`Screen-shot` で画像ファイルに保存したり、クリップボードにコピーしたりできます（\\ "
+":ref:`plot`\\ ）。"
+msgstr ""
+"With :guilabel:`Screen-shot` in the modeler or result screens, you can "
+"save images to a file or copy them to the clipboard (:ref:`plot`)."
+
+#: ../../howto.rst:272
+msgid "自動化・他ツールと連携する"
+msgstr "Automation and integration with other tools"
+
+#: ../../howto.rst:280
+msgid "Pythonのスクリプトで多数の計算を自動実行する"
+msgstr "Run many calculations automatically with Python scripts"
+
+#: ../../howto.rst:281
+msgid ":doc:`python`"
+msgstr ""
+
+#: ../../howto.rst:282
+msgid "JupyterLab・Matlantisと構造をやり取りする"
+msgstr "Exchange structures with JupyterLab or Matlantis"
+
+#: ../../howto.rst:283
+msgid ":doc:`usage/jupyter`"
+msgstr ""
+
+#: ../../howto.rst:284
+msgid "Advance/PHASEで計算する"
+msgstr "Calculate with Advance/PHASE"
+
+#: ../../howto.rst:285
+msgid "計算エンジンにAdvance/PHASEを選びます（\\ :ref:`engine`\\ ）。"
+msgstr "Select Advance/PHASE as the calculation engine (:ref:`engine`)."
+
+#: ../../howto.rst:286
+msgid "タイトバインディング法で電子状態を手早く計算する（ThreeBodyTB）"
+msgstr "Quickly calculate electronic structures by the tight-binding method (ThreeBodyTB)"
+
+#: ../../howto.rst:287
+msgid ""
+"計算エンジンにThreeBodyTBを選びます。事前にJulia環境の設定が必要です（\\ "
+":doc:`usage/inputeditortb3`\\ ）。"
+msgstr "Select ThreeBodyTB as the calculation engine. The Julia environment must be set up in advance (:doc:`usage/inputeditortb3`)."
+
+#: ../../howto.rst:288
+msgid "操作方法をチャットで質問する"
+msgstr "Ask questions about operations in a chat"
+
+#: ../../howto.rst:289
+msgid ":ref:`chatbot_initial`"
+msgstr ""
+
+#~ msgid "高分子の周期構造を作る"
+#~ msgstr "Create a periodic polymer structure"
+
+#~ msgid ":doc:`usage/metro`"
+#~ msgstr ""
+
+#~ msgid ":ref:`localjobmanager`"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "`力場データベース "
+#~ "<https://www.nanolabo.advancesoft.jp/forcefield/>`_から、学習済みの力場ファイルをダウンロードできます。"
+#~ msgstr ""
+
+#~ msgid "LAMMPSを使い、力場（\\ :ref:`forcefield`\\ ）と計算過程（\\ :ref:`scheme`\\ ）を設定します。"
+#~ msgstr ""
+#~ "Use LAMMPS and set the force field"
+#~ " (:ref:`forcefield`) and the calculation "
+#~ "scheme (:ref:`scheme`)."
+
+#~ msgid "GPUを使って計算する"
+#~ msgstr "Calculate using GPUs"
+
+#~ msgid ":ref:`localgpu`"
+#~ msgstr ""
+

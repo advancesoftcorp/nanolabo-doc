@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:24+0900\n"
+"POT-Creation-Date: 2026-12-02 17:14+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,15 +18,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.17.0\n"
 
-#: ../../index.rst:35
+#: ../../index.rst:37
 msgid "はじめに"
 msgstr "Getting Started"
 
-#: ../../index.rst:43
+#: ../../index.rst:46
 msgid "機能の説明"
 msgstr "Feature Guide"
 
-#: ../../index.rst:51
+#: ../../index.rst:54
 msgid "サポート"
 msgstr "Support"
 
@@ -71,6 +71,10 @@ msgstr ""
 ":doc:`Installation <install>`\\ ."
 
 #: ../../index.rst:24
+msgid "やりたいことから機能を探す場合は、\\ :doc:`目的別ガイド<howto>`\\ をご覧ください。"
+msgstr "To find features based on what you want to do, see the :doc:`task-based guide<howto>`."
+
+#: ../../index.rst:26
 msgid "|strong_link|_\\ はこちら。"
 msgstr "Click here for |strong_link_en|_\\ ."
 
