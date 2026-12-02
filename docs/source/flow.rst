@@ -44,11 +44,11 @@
 
     .. hint:: Materials Projectの検索にはAPIキーの設定が必要です（\ :ref:`materialsfinder`\ ）。APIキーを設定していない場合は、お手持ちのCIFファイルなどをエクスプローラーから開いても構いません。
 
-2. 計算エンジンを選びます。
-    左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックし、 :guilabel:`Quantum ESPRESSO` を選択します（既に選択されている場合はそのままで構いません）。
+2. 計算エンジンを確認します。
+    シリコン（ ``mp-149`` ）のように原子数が少ない構造では、計算エンジンとしてQuantum ESPRESSOが自動的に選ばれています（\ :ref:`engine`\ ）。他の計算エンジンを使う場合は、左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` で変更します。
 
 3. 計算条件を設定します。
-    右下のメニュー |editormenuicon| から :guilabel:`SCF` を選び、計算条件を確認します。続いて :guilabel:`Band` を選び、バンド計算の経路（ :guilabel:`Path through B.Z.` ）を確認し、必要に応じて変更します（\ :ref:`kpointpath`\ ）。
+    右下のメニュー |editormenuicon| から :guilabel:`SCF` を選び、計算条件を確認します。続いて :guilabel:`Band` を選びます。バンド計算の経路（ :guilabel:`Path through B.Z.` ）はセルに合わせて自動的に設定されていますので、必要に応じて変更します（\ :ref:`kpointpath`\ ）。
 
 4. プロジェクトを保存します。
     左下のメニュー |projectmenuicon| から :guilabel:`Save` をクリックし、保存場所とプロジェクト名を設定します（\ :ref:`save`\ ）。
@@ -59,7 +59,7 @@
 6. 結果を確認します。
     計算が終わったら、結果画面で :guilabel:`BAND` をクリックし、バンド構造を表示します（\ :doc:`usage/result`\ ）。
 
-同じプロジェクトで :guilabel:`DOS` の計算を行えば状態密度を、 :guilabel:`Optimize` の計算を行えば構造最適化を行うことができます。各計算エンジンで行える計算の種類は\ :ref:`計算エンジンの選択 <project>`\ を参照してください。
+同じプロジェクトで :guilabel:`DOS` の計算を行えば状態密度を、 :guilabel:`Optimize` の計算を行えば構造最適化を行うことができます。各計算エンジンで行える計算の種類は\ :ref:`engine`\ を参照してください。
 
 .. |projectmenuicon| image:: /img/projectmenuicon.png
 .. |editormenuicon| image:: /img/editormenuicon.png

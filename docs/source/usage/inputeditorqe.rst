@@ -41,7 +41,7 @@
 バンド計算の経路
 =================================
 
-画面右下のメニュー |editormenuicon| から :guilabel:`Band` または :guilabel:`Ph. Dispersion` を選ぶと、設定項目の中に :guilabel:`Path through B.Z.` （バンド計算の経路）があります。この設定方法を説明します。
+画面右下のメニュー |editormenuicon| から :guilabel:`Band` または :guilabel:`Ph. Dispersion` を選ぶと、設定項目の中に :guilabel:`Path through B.Z.` （バンド計算の経路）があります。経路は、セル（ブラベー格子）に合わせて自動的に設定されます。ここでは、経路を変更する場合の設定方法を説明します。
 
 :guilabel:`Symbol` では、経由する点を指定します。リストボックス中に無い任意の点を指定したい場合は、 :guilabel:`Symbol` を空白にし、座標を :guilabel:`kx, ky, kz` （または :guilabel:`qx, qy, qz` ）に入力します。
 
@@ -119,7 +119,7 @@ XAFSの設定
 TD-DFTの設定
 =================================
 
-画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum ESPRESSOの :file:`turbo_lanczos.x` （EELSの場合は :file:`turbo_eels.x` ）と :file:`turbo_spectrum.x` を使用します。
+画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum ESPRESSOの ``turbo_lanczos`` （EELSの場合は ``turbo_eels`` ）と ``turbo_spectrum`` を使用します。
 
 計算を実行すると、まずSCF計算を行い、その結果を使ってTD-DFTの計算を行います。既に同じ条件でのSCF計算結果がある場合、SCF計算は省略されます。
 

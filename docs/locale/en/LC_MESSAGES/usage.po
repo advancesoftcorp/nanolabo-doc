@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 16:02+0900\n"
+"POT-Creation-Date: 2026-12-02 16:37+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -59,7 +59,7 @@ msgstr "Viewpoint manipulation"
 #: ../../usage/atomsviewer.rst:148 ../../usage/atomsviewer.rst:174
 #: ../../usage/atomsviewer.rst:198 ../../usage/explorer.rst:140
 #: ../../usage/grandproject.rst:116 ../../usage/initial.rst:143
-#: ../../usage/inputeditorlammps.rst:165 ../../usage/project.rst:129
+#: ../../usage/inputeditorlammps.rst:165 ../../usage/project.rst:131
 #: ../../usage/webbrowser.rst:37
 msgid "操作"
 msgstr "Operation"
@@ -173,7 +173,9 @@ msgstr ""
 
 #: ../../usage/atomsviewer.rst:44
 msgid "原子が画面の中心に来るように表示位置を調整します。"
-msgstr "Adjusts the display position so that the atoms are at the center of the screen."
+msgstr ""
+"Adjusts the display position so that the atoms are at the center of the "
+"screen."
 
 #: ../../usage/atomsviewer.rst:46
 msgid ":guilabel:`Principal Axis`"
@@ -218,7 +220,7 @@ msgstr ""
 #: ../../usage/atomsviewer.rst:66 ../../usage/calculation.rst:9
 #: ../../usage/grandproject.rst:27 ../../usage/inputeditor.rst:44
 #: ../../usage/jupyter.rst:90 ../../usage/metro.rst:24
-#: ../../usage/modeler.rst:26 ../../usage/project.rst:20
+#: ../../usage/modeler.rst:26 ../../usage/project.rst:22
 #: ../../usage/result.rst:9 ../../usage/slhmc.rst:107
 msgid "projectmenuicon"
 msgstr ""
@@ -287,7 +289,7 @@ msgstr ""
 #: ../../usage/atomsviewer.rst:116 ../../usage/atomsviewer.rst:159
 #: ../../usage/atomsviewer.rst:185 ../../usage/grandproject.rst:127
 #: ../../usage/initial.rst:150 ../../usage/inputeditorlammps.rst:174
-#: ../../usage/project.rst:138
+#: ../../usage/project.rst:140
 msgid "`*`:sup: macOSでは :kbd:`Ctrl` |rarr| :kbd:`command` と読み替えてください。"
 msgstr "`*`:sup: For macOS, replace :kbd:`Ctrl` |rarr| :kbd:`command` ."
 
@@ -412,7 +414,7 @@ msgid ":kbd:`Esc` キーを押すと、位置が確定します。"
 msgstr "Press :kbd:`Esc` key to fix the position."
 
 #: ../../usage/atomsviewer.rst:192 ../../usage/explorer.rst:134
-#: ../../usage/initial.rst:137 ../../usage/project.rst:123
+#: ../../usage/initial.rst:137 ../../usage/project.rst:125
 #: ../../usage/webbrowser.rst:31
 msgid "ショートカットキー一覧"
 msgstr "Shortcut keys list"
@@ -1768,7 +1770,14 @@ msgid ""
 "--> Import GNNP model` から、使用する力場パッケージのメニュー（ :guilabel:`Import MACE model`"
 " 等）を選んでモデルファイルをインポートしてください。インポートしたモデルは :guilabel:`Model` "
 "リストボックスに追加され、選択できるようになります。"
-msgstr "If you want to use a model that is not in the :guilabel:`Model` list box, such as a fine-tuned model or a model distributed by a third party, import the model file from the icon |mainmenuicon| at the top left of the screen via :menuselection:`Import --> Import GNNP model`, choosing the menu item for the force field package you use (such as :guilabel:`Import MACE model`). The imported model will be added to the :guilabel:`Model` list box and will be available for selection."
+msgstr ""
+"If you want to use a model that is not in the :guilabel:`Model` list box,"
+" such as a fine-tuned model or a model distributed by a third party, "
+"import the model file from the icon |mainmenuicon| at the top left of the"
+" screen via :menuselection:`Import --> Import GNNP model`, choosing the "
+"menu item for the force field package you use (such as :guilabel:`Import "
+"MACE model`). The imported model will be added to the :guilabel:`Model` "
+"list box and will be available for selection."
 
 #: ../../usage/gnnp.rst:248 ../../usage/inputeditortb3.rst:57
 msgid "実行時のエラー"
@@ -3212,7 +3221,10 @@ msgstr "Quit the software."
 msgid ""
 ":guilabel:`Properties` ・ :guilabel:`Job Manager` ・ :guilabel:`Network` ・ "
 ":guilabel:`Import` の各項目の詳細は\\ :doc:`settings`\\ を参照してください。"
-msgstr "For details of the items in :guilabel:`Properties`, :guilabel:`Job Manager`, :guilabel:`Network` and :guilabel:`Import`, see :doc:`settings`."
+msgstr ""
+"For details of the items in :guilabel:`Properties`, :guilabel:`Job "
+"Manager`, :guilabel:`Network` and :guilabel:`Import`, see "
+":doc:`settings`."
 
 #: ../../usage/initial.rst:72
 msgid "材料データベース検索 (Materials Finder)"
@@ -3391,7 +3403,7 @@ msgstr ""
 
 #: ../../usage/inputeditor.rst:17 ../../usage/inputeditorlammps.rst:114
 #: ../../usage/inputeditorqe.rst:3 ../../usage/metro.rst:55
-#: ../../usage/project.rst:24
+#: ../../usage/project.rst:26
 msgid "editormenuicon"
 msgstr ""
 
@@ -3775,7 +3787,11 @@ msgid ""
 ":guilabel:`Model` にはSevenNetに同梱されている学習済みモデルが表示されます。また、画面左上のアイコン "
 "|mainmenuicon| から :menuselection:`Import --> Import GNNP model --> Import"
 " SevenNet model` でモデルをインポートできます。"
-msgstr "In :guilabel:`Model`, pretrained models bundled with SevenNet will be displayed. Also, you can import a model from the top left menu |mainmenuicon| by selecting :menuselection:`Import --> Import GNNP model --> Import SevenNet model`."
+msgstr ""
+"In :guilabel:`Model`, pretrained models bundled with SevenNet will be "
+"displayed. Also, you can import a model from the top left menu "
+"|mainmenuicon| by selecting :menuselection:`Import --> Import GNNP model "
+"--> Import SevenNet model`."
 
 #: ../../usage/inputeditorlammps.rst:110
 msgid "Scheme（計算過程）"
@@ -4156,7 +4172,9 @@ msgstr ""
 msgid ""
 "擬ポテンシャルファイルを追加する場合は、左上メニュー |mainmenuicon| から :menuselection:`Import --> "
 "Import Pseudopotential` でインポートします。"
-msgstr "To add a pseudopotential file, go to the top-left menu |mainmenuicon| and select :menuselection:`Import --> Import Pseudopotential`."
+msgstr ""
+"To add a pseudopotential file, go to the top-left menu |mainmenuicon| and"
+" select :menuselection:`Import --> Import Pseudopotential`."
 
 #: ../../usage/inputeditorqe.rst:34
 msgid ""
@@ -4176,12 +4194,8 @@ msgstr "Path of the band calculation"
 msgid ""
 "画面右下のメニュー |editormenuicon| から :guilabel:`Band` または :guilabel:`Ph. "
 "Dispersion` を選ぶと、設定項目の中に :guilabel:`Path through B.Z.` "
-"（バンド計算の経路）があります。この設定方法を説明します。"
-msgstr ""
-"When you select :guilabel:`Band` or :guilabel:`Ph. Dispersion` from the "
-"menu |editormenuicon| in the lower right, you will find :guilabel:`Path "
-"through B.Z.` among the available settings. The method for configuring "
-"this setting is described."
+"（バンド計算の経路）があります。経路は、セル（ブラベー格子）に合わせて自動的に設定されます。ここでは、経路を変更する場合の設定方法を説明します。"
+msgstr "When you select :guilabel:`Band` or :guilabel:`Ph. Dispersion` from the menu |editormenuicon| in the lower right, you will find :guilabel:`Path through B.Z.` among the available settings. The path is set automatically according to the cell (Bravais lattice). This section describes how to configure it when you want to change the path."
 
 #: ../../usage/inputeditorqe.rst:46
 msgid ""
@@ -4410,15 +4424,18 @@ msgstr "TD-DFT settings"
 msgid ""
 "画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-"
 "DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum "
-"ESPRESSOの :file:`turbo_lanczos.x` （EELSの場合は :file:`turbo_eels.x` ）と "
-":file:`turbo_spectrum.x` を使用します。"
-msgstr "Selecting :guilabel:`TD-DFT` from the menu |editormenuicon| at the bottom right of the screen displays the settings for calculating optical absorption spectra and electron energy loss spectra (EELS) by linear-response time-dependent density functional theory (TD-DFT). The calculation uses :file:`turbo_lanczos.x` (:file:`turbo_eels.x` for EELS) and :file:`turbo_spectrum.x` of Quantum ESPRESSO."
+"ESPRESSOの ``turbo_lanczos`` （EELSの場合は ``turbo_eels`` ）と "
+"``turbo_spectrum`` を使用します。"
+msgstr "Selecting :guilabel:`TD-DFT` from the menu |editormenuicon| at the bottom right of the screen displays the settings for calculating optical absorption spectra and electron energy loss spectra (EELS) by linear-response time-dependent density functional theory (TD-DFT). The calculation uses ``turbo_lanczos`` (``turbo_eels`` for EELS) and ``turbo_spectrum`` of Quantum ESPRESSO."
 
 #: ../../usage/inputeditorqe.rst:124
 msgid ""
 "計算を実行すると、まずSCF計算を行い、その結果を使ってTD-"
 "DFTの計算を行います。既に同じ条件でのSCF計算結果がある場合、SCF計算は省略されます。"
-msgstr "When the calculation is run, an SCF calculation is performed first, and its result is used for the TD-DFT calculation. If an SCF result under the same conditions already exists, the SCF calculation is skipped."
+msgstr ""
+"When the calculation is run, an SCF calculation is performed first, and "
+"its result is used for the TD-DFT calculation. If an SCF result under the"
+" same conditions already exists, the SCF calculation is skipped."
 
 #: ../../usage/inputeditorqe.rst:126
 msgid "Controlling Calculation"
@@ -4428,7 +4445,10 @@ msgstr ""
 msgid ""
 ":guilabel:`Max Steps` （Lanczos法の繰り返し回数）、 :guilabel:`Max Time` （最大計算時間）、 "
 ":guilabel:`Restart Mode` （前回の計算からの再開）を設定します。"
-msgstr "Sets :guilabel:`Max Steps` (number of Lanczos iterations), :guilabel:`Max Time` (maximum calculation time) and :guilabel:`Restart Mode` (restart from the previous calculation)."
+msgstr ""
+"Sets :guilabel:`Max Steps` (number of Lanczos iterations), :guilabel:`Max"
+" Time` (maximum calculation time) and :guilabel:`Restart Mode` (restart "
+"from the previous calculation)."
 
 #: ../../usage/inputeditorqe.rst:129
 msgid "Linear Response"
@@ -4440,7 +4460,14 @@ msgid ""
 ":guilabel:`Perform EELS` をyesにすると、光吸収スペクトルの代わりにEELSを計算します。光吸収スペクトルの場合は "
 ":guilabel:`Susceptibility` で計算する電気感受率の成分（xx、yy、zz、またはすべて）を、EELSの場合は運動量移行 "
 ":guilabel:`qx` ・ :guilabel:`qy` ・ :guilabel:`qz` を指定します。"
-msgstr "Select the approximation (TDDFT, RPA_with_CLFE or IPA) in :guilabel:`Algorithm`. Setting :guilabel:`Perform EELS` to yes calculates EELS instead of the optical absorption spectrum. For the optical absorption spectrum, specify the component of the electric susceptibility to calculate (xx, yy, zz or all) in :guilabel:`Susceptibility`; for EELS, specify the momentum transfer :guilabel:`qx`, :guilabel:`qy` and :guilabel:`qz`."
+msgstr ""
+"Select the approximation (TDDFT, RPA_with_CLFE or IPA) in "
+":guilabel:`Algorithm`. Setting :guilabel:`Perform EELS` to yes calculates"
+" EELS instead of the optical absorption spectrum. For the optical "
+"absorption spectrum, specify the component of the electric susceptibility"
+" to calculate (xx, yy, zz or all) in :guilabel:`Susceptibility`; for "
+"EELS, specify the momentum transfer :guilabel:`qx`, :guilabel:`qy` and "
+":guilabel:`qz`."
 
 #: ../../usage/inputeditorqe.rst:132
 msgid "Spectrum"
@@ -4451,20 +4478,31 @@ msgid ""
 "スペクトルを計算するエネルギーの範囲（ :guilabel:`Min Energy` ・ :guilabel:`Max Energy` "
 "）、刻み幅（ :guilabel:`Energy Step` ）、ブロードニングの幅（ :guilabel:`Broadening Width` "
 "）を設定します。"
-msgstr "Sets the energy range of the spectrum (:guilabel:`Min Energy`, :guilabel:`Max Energy`), the step (:guilabel:`Energy Step`) and the broadening width (:guilabel:`Broadening Width`)."
+msgstr ""
+"Sets the energy range of the spectrum (:guilabel:`Min Energy`, "
+":guilabel:`Max Energy`), the step (:guilabel:`Energy Step`) and the "
+"broadening width (:guilabel:`Broadening Width`)."
 
 #: ../../usage/inputeditorqe.rst:135
 msgid ""
 "各設定項目の詳細については、メインメニューの :menuselection:`Links of Web --> Quantum ESPRESSO`"
 " から開ける各プログラムのマニュアルを参照してください。"
-msgstr "For details of each setting, see the manual of each program, which can be opened from :menuselection:`Links of Web --> Quantum ESPRESSO` in the main menu."
+msgstr ""
+"For details of each setting, see the manual of each program, which can be"
+" opened from :menuselection:`Links of Web --> Quantum ESPRESSO` in the "
+"main menu."
 
 #: ../../usage/inputeditorqe.rst:137
 msgid ""
 "計算結果は、結果画面の :guilabel:`TD-DFT.abs` （吸収スペクトル。エネルギー・波長それぞれの表示があります）・ "
 ":guilabel:`TD-DFT.chi` （電気感受率）、EELSの場合は :guilabel:`EELS.eps` （誘電関数）・ "
 ":guilabel:`EELS.chi` （電気感受率）で確認できます。"
-msgstr "The results can be checked on the result screen with :guilabel:`TD-DFT.abs` (absorption spectrum, displayed both against energy and against wavelength) and :guilabel:`TD-DFT.chi` (electric susceptibility), or for EELS with :guilabel:`EELS.eps` (dielectric function) and :guilabel:`EELS.chi` (electric susceptibility)."
+msgstr ""
+"The results can be checked on the result screen with :guilabel:`TD-"
+"DFT.abs` (absorption spectrum, displayed both against energy and against "
+"wavelength) and :guilabel:`TD-DFT.chi` (electric susceptibility), or for "
+"EELS with :guilabel:`EELS.eps` (dielectric function) and "
+":guilabel:`EELS.chi` (electric susceptibility)."
 
 #: ../../usage/inputeditorqe.rst:142
 msgid "CPMDの設定"
@@ -4944,13 +4982,19 @@ msgstr "Metropolis method"
 
 #: ../../usage/metro.rst:7
 msgid "学習を行ったニューラルネットワーク力場を使って、メトロポリス法（モンテカルロ法）による構造生成を行います。計算エンジンとしては、Advance/NeuralMDのメトロポリス法の機能を使用します。"
-msgstr "Generates structures by the Metropolis method (Monte Carlo method) using a trained neural network force field. The Metropolis method function of Advance/NeuralMD is used as the calculation engine."
+msgstr ""
+"Generates structures by the Metropolis method (Monte Carlo method) using "
+"a trained neural network force field. The Metropolis method function of "
+"Advance/NeuralMD is used as the calculation engine."
 
 #: ../../usage/metro.rst:9
 msgid ""
 "メトロポリス法による構造生成には、NeuralMDのライセンスは必要ありません。ただし、事前に学習済みのニューラルネットワークのデータ（ "
 ":file:`sannp.data` 等）が必要です。"
-msgstr "Structure generation by the Metropolis method does not require a NeuralMD license. However, data of a trained neural network (such as :file:`sannp.data`) is required in advance."
+msgstr ""
+"Structure generation by the Metropolis method does not require a NeuralMD"
+" license. However, data of a trained neural network (such as "
+":file:`sannp.data`) is required in advance."
 
 #: ../../usage/metro.rst:11
 msgid "本機能は、以下の2通りの方法で使用できます。"
@@ -4973,7 +5017,10 @@ msgid ""
 "グランドプロジェクトの :guilabel:`Generating Geometries` で :guilabel:`Monte-Carlo "
 "(Metropolis)` を選び、 :guilabel:`Calculate MC` のボタンをクリックします（\\ "
 ":ref:`grand_neumd`\\ ）。"
-msgstr "In :guilabel:`Generating Geometries` of the grand-project, select :guilabel:`Monte-Carlo (Metropolis)` and click the :guilabel:`Calculate MC` button (:ref:`grand_neumd`)."
+msgstr ""
+"In :guilabel:`Generating Geometries` of the grand-project, select "
+":guilabel:`Monte-Carlo (Metropolis)` and click the :guilabel:`Calculate "
+"MC` button (:ref:`grand_neumd`)."
 
 #: ../../usage/metro.rst:21
 msgid "単独のプロジェクトでの構造探索"
@@ -4984,7 +5031,11 @@ msgid ""
 "プロジェクトの左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックし、"
 " :guilabel:`Metropolis w/ NNP` を選択します。また、NeuralMDの設定ファイル "
 ":file:`sannp.metro` をエクスプローラーで開くこともできます。"
-msgstr "Click :guilabel:`Change calculator` from the menu |projectmenuicon| at the bottom left of the project and select :guilabel:`Metropolis w/ NNP`. You can also open the NeuralMD configuration file :file:`sannp.metro` in the explorer."
+msgstr ""
+"Click :guilabel:`Change calculator` from the menu |projectmenuicon| at "
+"the bottom left of the project and select :guilabel:`Metropolis w/ NNP`. "
+"You can also open the NeuralMD configuration file :file:`sannp.metro` in "
+"the explorer."
 
 #: ../../usage/metro.rst:29
 msgid "グランドプロジェクトでの使用"
@@ -5012,7 +5063,11 @@ msgstr "Use in a single project"
 
 #: ../../usage/metro.rst:40
 msgid "学習済みのニューラルネットワーク力場を使い、元素の入れ替えや原子の変位を繰り返して、エネルギーの低い原子配置を探索します。例えば、合金や固溶体における元素の配置や、空孔の位置の探索に利用できます。"
-msgstr "Using a trained neural network force field, searches for low-energy atomic configurations by repeatedly swapping elements and displacing atoms. For example, it can be used to search for the arrangement of elements in alloys and solid solutions, or the positions of vacancies."
+msgstr ""
+"Using a trained neural network force field, searches for low-energy "
+"atomic configurations by repeatedly swapping elements and displacing "
+"atoms. For example, it can be used to search for the arrangement of "
+"elements in alloys and solid solutions, or the positions of vacancies."
 
 #: ../../usage/metro.rst:45
 msgid "設定画面"
@@ -5048,7 +5103,9 @@ msgstr ""
 
 #: ../../usage/metro.rst:53
 msgid "右下のメニュー |editormenuicon| から、以下のエディターのモードを選びます。"
-msgstr "Select one of the following editor modes from the menu |editormenuicon| at the bottom right."
+msgstr ""
+"Select one of the following editor modes from the menu |editormenuicon| "
+"at the bottom right."
 
 #: ../../usage/metro.rst:60
 msgid ":guilabel:`Atoms`"
@@ -5064,7 +5121,9 @@ msgstr ""
 
 #: ../../usage/metro.rst:63
 msgid "格子ベクトルと、入れ替えを行う元素の組み合わせ（ :guilabel:`Swapping Elements` ）の設定です。"
-msgstr "Settings of the lattice vectors and the pairs of elements to be swapped (:guilabel:`Swapping Elements`)."
+msgstr ""
+"Settings of the lattice vectors and the pairs of elements to be swapped "
+"(:guilabel:`Swapping Elements`)."
 
 #: ../../usage/metro.rst:64
 msgid ":guilabel:`Metropolis`"
@@ -5072,7 +5131,10 @@ msgstr ""
 
 #: ../../usage/metro.rst:65
 msgid "ステップ数・温度・生成する構造の数・原子の変位量など、メトロポリス法の計算条件の設定です。"
-msgstr "Settings of the calculation conditions of the Metropolis method, such as the number of steps, temperature, number of structures to generate and atomic displacement."
+msgstr ""
+"Settings of the calculation conditions of the Metropolis method, such as "
+"the number of steps, temperature, number of structures to generate and "
+"atomic displacement."
 
 #: ../../usage/metro.rst:67
 msgid "原子の入れ替えのための空孔を設定したい場合は、 :guilabel:`Atoms` でElementをXに変更してください。"
@@ -5107,7 +5169,11 @@ msgid ""
 ":guilabel:`Energy` ではステップごとの相対エネルギーの推移を、 :guilabel:`Adopted` "
 "ではステップごとの採用された構造の数をグラフで確認できます。また、 :guilabel:`IN` ・ :guilabel:`LOG` ・ "
 ":guilabel:`ERR` で入力ファイル・出力ファイル・エラー出力の内容を確認できます。"
-msgstr ":guilabel:`Energy` shows a graph of the relative energy at each step, and :guilabel:`Adopted` shows the number of adopted structures at each step. You can also check the input file, output file and error output with :guilabel:`IN`, :guilabel:`LOG` and :guilabel:`ERR`."
+msgstr ""
+":guilabel:`Energy` shows a graph of the relative energy at each step, and"
+" :guilabel:`Adopted` shows the number of adopted structures at each step."
+" You can also check the input file, output file and error output with "
+":guilabel:`IN`, :guilabel:`LOG` and :guilabel:`ERR`."
 
 #: ../../usage/modeler.rst:5
 msgid "モデラ―"
@@ -5146,7 +5212,9 @@ msgstr ""
 
 #: ../../usage/modeler.rst:15
 msgid "画面右側のパネル上部の :guilabel:`Controls` には、以下の操作ボタンがあります。"
-msgstr ":guilabel:`Controls` at the top of the right panel has the following buttons."
+msgstr ""
+":guilabel:`Controls` at the top of the right panel has the following "
+"buttons."
 
 #: ../../usage/modeler.rst:17
 msgid ""
@@ -5156,15 +5224,17 @@ msgstr ""
 
 #: ../../usage/modeler.rst:18
 msgid "直前の編集を取り消す／やり直します。macOSでは :kbd:`Ctrl` を :kbd:`command` と読み替えてください。"
-msgstr "Undoes / redoes the last edit. On macOS, read :kbd:`Ctrl` as :kbd:`command`."
+msgstr ""
+"Undoes / redoes the last edit. On macOS, read :kbd:`Ctrl` as "
+":kbd:`command`."
 
 #: ../../usage/modeler.rst:20
 msgid ":guilabel:`Screen-shot`"
 msgstr ""
 
 #: ../../usage/modeler.rst:21
-msgid "ビューワーに表示中の構造を画像ファイルに保存します。"
-msgstr "Saves the structure shown in the viewer as an image file."
+msgid "ビューワーに表示中の構造を画像ファイルに保存したりクリップボードにコピーできます。"
+msgstr "Saves the structure shown in the viewer as an image file, or copies it to the clipboard."
 
 #: ../../usage/modeler.rst:23
 msgid ":guilabel:`Operations for Viewer`"
@@ -5174,7 +5244,9 @@ msgstr ""
 msgid ""
 "原子の中心への移動、軸方向からの表示、回転、拡大・縮小など、視点を微調整するためのウィンドウを開きます（\\ :ref:`viewpoint`\\"
 " ）。"
-msgstr "Opens a window for fine-tuning the view, such as centering the atoms, viewing along an axis, rotating and zooming (:ref:`viewpoint`)."
+msgstr ""
+"Opens a window for fine-tuning the view, such as centering the atoms, "
+"viewing along an axis, rotating and zooming (:ref:`viewpoint`)."
 
 #: ../../usage/modeler.rst:31
 msgid "Autopilot"
@@ -5522,7 +5594,9 @@ msgstr "Transform into hexagonal crystal / orthorhombic crystal."
 msgid ""
 "また、 :guilabel:`Cell` タブの :guilabel:`Operations for Axis` "
 "の各ボタンで、格子ベクトルの反転操作、および格子ベクトルの入れ替えができます。"
-msgstr "Additionally, by using the :guilabel:`Operations for Axis` buttons in the :guilabel:`Cell` tab, you can flip / swap the lattice vectors."
+msgstr ""
+"Additionally, by using the :guilabel:`Operations for Axis` buttons in the"
+" :guilabel:`Cell` tab, you can flip / swap the lattice vectors."
 
 #: ../../usage/modeler.rst:197
 msgid ":guilabel:`Inversion`"
@@ -5532,7 +5606,9 @@ msgstr ""
 msgid ""
 ":guilabel:`a-axis` ・ :guilabel:`b-axis` ・ :guilabel:`c-axis` "
 "で、それぞれの格子ベクトルの向きを反転します。"
-msgstr ":guilabel:`a-axis`, :guilabel:`b-axis` and :guilabel:`c-axis` reverse the direction of the respective lattice vector."
+msgstr ""
+":guilabel:`a-axis`, :guilabel:`b-axis` and :guilabel:`c-axis` reverse the"
+" direction of the respective lattice vector."
 
 #: ../../usage/modeler.rst:200
 msgid ":guilabel:`Swapping`"
@@ -5542,7 +5618,9 @@ msgstr ""
 msgid ""
 ":guilabel:`a <--> b` ・ :guilabel:`a <--> c` ・ :guilabel:`b <--> c` "
 "で、2つの格子ベクトルを入れ替えます。"
-msgstr ":guilabel:`a <--> b`, :guilabel:`a <--> c` and :guilabel:`b <--> c` swap two lattice vectors."
+msgstr ""
+":guilabel:`a <--> b`, :guilabel:`a <--> c` and :guilabel:`b <--> c` swap "
+"two lattice vectors."
 
 #: ../../usage/modeler.rst:206
 msgid "元素置換"
@@ -5685,8 +5763,8 @@ msgid ":guilabel:`Finding a Primitive Slab`"
 msgstr ""
 
 #: ../../usage/modeler.rst:251
-msgid "スラブの面内方向の単位胞を、より小さな基本単位胞に変換します。"
-msgstr "Converts the in-plane unit cell of the slab into a smaller primitive cell."
+msgid "空間群の解析により、スラブの面内方向の格子ベクトルを、同じ構造を表す最小の（原子数が最も少ない）ものに取り直します。このとき、スラブの法線方向をc軸とし、a軸・b軸と直交するように整えます。スラブの上下の向きは元のまま保たれます。"
+msgstr "Using space group analysis, redefines the in-plane lattice vectors of the slab as the smallest ones (with the fewest atoms) that represent the same structure. The slab normal is set as the c-axis, orthogonal to the a- and b-axes. The up-down orientation of the slab is kept unchanged."
 
 #: ../../usage/modeler.rst:253
 msgid ":guilabel:`Upside-Down along c-axis`"
@@ -6079,7 +6157,14 @@ msgstr ""
 "the lower left. Select a calculation engine from available options that "
 "you'd like to use for the analysis."
 
-#: ../../usage/project.rst:22
+#: ../../usage/project.rst:20
+msgid ""
+"なお、構造情報ファイルから新しいプロジェクトを開いた場合は、原子数に応じて計算エンジンが自動的に選ばれます。原子数が128個以下の場合はQuantum"
+" ESPRESSO、128個を超える場合はLAMMPSになります。また、Quantum "
+"ESPRESSO・LAMMPSの入力ファイルを開いた場合は、それぞれの計算エンジンが選ばれます。"
+msgstr "When a new project is opened from a structure file, the calculation engine is selected automatically according to the number of atoms: Quantum ESPRESSO for 128 atoms or fewer, and LAMMPS for more than 128 atoms. When an input file of Quantum ESPRESSO or LAMMPS is opened, the corresponding calculation engine is selected."
+
+#: ../../usage/project.rst:24
 msgid ""
 "さらに、選択した計算エンジンの機能に応じ、どの入力ファイルを作成するか、右下のメニュー |editormenuicon| "
 "からエディターのモードを選びます。"
@@ -6088,198 +6173,198 @@ msgstr ""
 "right to create the input file which corresponds to the functionality of "
 "the selected calculation engine."
 
-#: ../../usage/project.rst:31
+#: ../../usage/project.rst:33
 msgid "計算エンジン"
 msgstr "Calculation engine"
 
-#: ../../usage/project.rst:31
+#: ../../usage/project.rst:33
 msgid "エディターのモード"
 msgstr "Editor mode"
 
-#: ../../usage/project.rst:33
+#: ../../usage/project.rst:35
 msgid "`Advance/PHASE`_"
 msgstr ""
 
-#: ../../usage/project.rst:33
+#: ../../usage/project.rst:35
 msgid "（PHASE-Viewerが起動し、プロジェクトが開きます。）"
 msgstr "(The PHASE-Viewer is launched to open the project.)"
 
-#: ../../usage/project.rst:35
+#: ../../usage/project.rst:37
 msgid "`Quantum ESPRESSO`_"
 msgstr ""
 
-#: ../../usage/project.rst:35 ../../usage/project.rst:57
-#: ../../usage/project.rst:67
+#: ../../usage/project.rst:37 ../../usage/project.rst:59
+#: ../../usage/project.rst:69
 msgid ":guilabel:`Geometry`"
 msgstr ""
 
-#: ../../usage/project.rst:35
+#: ../../usage/project.rst:37
 msgid "原子構造・結晶構造・擬ポテンシャルの設定"
 msgstr "atomic/crystal structure / pseudo potential settings"
 
-#: ../../usage/project.rst:37 ../../usage/project.rst:69
+#: ../../usage/project.rst:39 ../../usage/project.rst:71
 msgid ":guilabel:`SCF`"
 msgstr ""
 
-#: ../../usage/project.rst:37
+#: ../../usage/project.rst:39
 msgid "自己無撞着場計算"
 msgstr "self consistent field calculation"
 
-#: ../../usage/project.rst:39 ../../usage/project.rst:71
+#: ../../usage/project.rst:41 ../../usage/project.rst:73
 msgid ":guilabel:`Optimize`"
 msgstr ""
 
-#: ../../usage/project.rst:39
+#: ../../usage/project.rst:41
 msgid "第一原理構造最適化"
 msgstr "first principle structure optimization"
 
-#: ../../usage/project.rst:41
+#: ../../usage/project.rst:43
 msgid ":guilabel:`MD`"
 msgstr ""
 
-#: ../../usage/project.rst:41
+#: ../../usage/project.rst:43
 msgid "第一原理分子動力学法"
 msgstr "first principle molecular dynamics"
 
-#: ../../usage/project.rst:43 ../../usage/project.rst:73
+#: ../../usage/project.rst:45 ../../usage/project.rst:75
 msgid ":guilabel:`DOS`"
 msgstr ""
 
-#: ../../usage/project.rst:43 ../../usage/project.rst:73
+#: ../../usage/project.rst:45 ../../usage/project.rst:75
 msgid "状態密度計算"
 msgstr "density of states calculation"
 
-#: ../../usage/project.rst:45 ../../usage/project.rst:75
+#: ../../usage/project.rst:47 ../../usage/project.rst:77
 msgid ":guilabel:`Band`"
 msgstr ""
 
-#: ../../usage/project.rst:45 ../../usage/project.rst:75
+#: ../../usage/project.rst:47 ../../usage/project.rst:77
 msgid "バンド計算"
 msgstr "band calculation"
 
-#: ../../usage/project.rst:47
+#: ../../usage/project.rst:49
 msgid ":guilabel:`TD-DFT`"
 msgstr ""
 
-#: ../../usage/project.rst:47
+#: ../../usage/project.rst:49
 msgid "時間依存密度汎関数法"
 msgstr "time dependent density functional theory"
 
-#: ../../usage/project.rst:49 ../../usage/result.rst:66
+#: ../../usage/project.rst:51 ../../usage/result.rst:66
 msgid ":guilabel:`XAFS`"
 msgstr ""
 
-#: ../../usage/project.rst:49
+#: ../../usage/project.rst:51
 msgid "X線吸収微細構造計算"
 msgstr "X-ray absorption fine structure calculation"
 
-#: ../../usage/project.rst:51
+#: ../../usage/project.rst:53
 msgid ":guilabel:`Phonon`"
 msgstr ""
 
-#: ../../usage/project.rst:51
+#: ../../usage/project.rst:53
 msgid "フォノン計算"
 msgstr "phonon calculation"
 
-#: ../../usage/project.rst:53
+#: ../../usage/project.rst:55
 msgid ":guilabel:`Ph. Dispersion`"
 msgstr ""
 
-#: ../../usage/project.rst:53
+#: ../../usage/project.rst:55
 msgid "フォノン状態密度・バンド計算"
 msgstr "phonon density of states / band calculation"
 
-#: ../../usage/project.rst:55
+#: ../../usage/project.rst:57
 msgid ":guilabel:`NEB`"
 msgstr ""
 
-#: ../../usage/project.rst:55
+#: ../../usage/project.rst:57
 msgid "Nudged Elastic Band法"
 msgstr "Nudged Elastic Band method"
 
-#: ../../usage/project.rst:57
+#: ../../usage/project.rst:59
 msgid "`LAMMPS`_"
 msgstr ""
 
-#: ../../usage/project.rst:57 ../../usage/project.rst:67
+#: ../../usage/project.rst:59 ../../usage/project.rst:69
 msgid "原子構造・結晶構造の設定"
 msgstr "atomic / crystal structure settings"
 
-#: ../../usage/project.rst:59
+#: ../../usage/project.rst:61
 msgid ":guilabel:`Force-Field`"
 msgstr ""
 
-#: ../../usage/project.rst:59
+#: ../../usage/project.rst:61
 msgid "力場の設定"
 msgstr "force field settings"
 
-#: ../../usage/project.rst:61
+#: ../../usage/project.rst:63
 msgid ":guilabel:`Scheme`"
 msgstr ""
 
-#: ../../usage/project.rst:61
+#: ../../usage/project.rst:63
 msgid "計算過程の設定"
 msgstr "calculation scheme settings"
 
-#: ../../usage/project.rst:63
+#: ../../usage/project.rst:65
 msgid ":guilabel:`Option`"
 msgstr ""
 
-#: ../../usage/project.rst:63
+#: ../../usage/project.rst:65
 msgid "外場・外力等の設定"
 msgstr "optional operations"
 
-#: ../../usage/project.rst:65
+#: ../../usage/project.rst:67
 msgid ":guilabel:`User's`"
 msgstr ""
 
-#: ../../usage/project.rst:65
+#: ../../usage/project.rst:67
 msgid "任意コマンド追加、任意変数出力・グラフ化の設定"
 msgstr "user's additional commands / variables to output and plot settings"
 
-#: ../../usage/project.rst:67
+#: ../../usage/project.rst:69
 msgid "`ThreeBodyTB`_"
 msgstr ""
 
-#: ../../usage/project.rst:69
+#: ../../usage/project.rst:71
 msgid "自己無撞着場計算（汎用タイトバインディング法）"
 msgstr "SCF calculation (versatile tight-binding method)"
 
-#: ../../usage/project.rst:71
+#: ../../usage/project.rst:73
 msgid "構造最適化"
 msgstr "structure optimization"
 
-#: ../../usage/project.rst:77
+#: ../../usage/project.rst:79
 msgid "Metropolis w/ NNP"
 msgstr ""
 
-#: ../../usage/project.rst:77
+#: ../../usage/project.rst:79
 msgid "メトロポリス法による構造生成（\\ `Advance/NeuralMD`_\\ 連携機能）"
 msgstr ""
 "generate structures by Metropolis method (cooperation function with "
 "`Advance/NeuralMD`_ )"
 
-#: ../../usage/project.rst:79
+#: ../../usage/project.rst:81
 msgid "SLHMC"
 msgstr ""
 
-#: ../../usage/project.rst:79
+#: ../../usage/project.rst:81
 msgid "自己学習ハイブリッドモンテカルロ法による力場作成（\\ `Advance/NeuralMD`_\\ 連携機能）"
 msgstr ""
 "create a force field using the self-learning hybrid Monte Carlo method "
 "(collaboration function with `Advance/NeuralMD`_ )"
 
-#: ../../usage/project.rst:89
+#: ../../usage/project.rst:91
 msgid "使用する計算エンジンとエディターのモードを選ぶと、それに応じた設定項目が画面右側のエディターパネルに表示されます。"
 msgstr ""
 "When you select the calculation engine and the editor mode, corresponding"
 " setting items are displayed in editor panel on the right side."
 
-#: ../../usage/project.rst:94
+#: ../../usage/project.rst:96
 msgid "プロジェクトの保存"
 msgstr "Saving project"
 
-#: ../../usage/project.rst:96
+#: ../../usage/project.rst:98
 msgid ""
 "新しいプロジェクトを開いた場合、そのままではまだ保存されていません。左下のメニュー |projectmenuicon| から "
 ":guilabel:`Save` をクリックし、保存場所とプロジェクト名を設定して保存してください。タブにプロジェクト名が表示されます。"
@@ -6289,14 +6374,14 @@ msgstr ""
 "specify the name and the location for saving. The project name will be "
 "displayed on the tab."
 
-#: ../../usage/project.rst:98
+#: ../../usage/project.rst:100
 msgid "保存していないプロジェクトで計算を実行しようとしたり、エディターで変更を加えたまま保存せずにタブを閉じようとしたりすると、保存するよう促されます。"
 msgstr ""
 "You will be prompted to save the project if you attempt to run the "
 "calculation in an unsaved project or try to close a tab with unsaved "
 "changes."
 
-#: ../../usage/project.rst:102
+#: ../../usage/project.rst:104
 msgid ""
 "Windowsで、Quantum "
 "ESPRESSOの計算をローカルで行う場合、プロジェクトの保存先はCドライブ内にする必要があります（Quantum "
@@ -6306,7 +6391,7 @@ msgstr ""
 "project must be saved on the C drive (due to Quantum ESPRESSO's "
 "specifications)."
 
-#: ../../usage/project.rst:104
+#: ../../usage/project.rst:106
 msgid "この制限は、ジャンクションを使うことで回避できます。下記の例のようにコマンドを実行して設定することで、NanoLabo上でextフォルダに保存したデータが、実体としてはnanolaboDataフォルダに保存されます。"
 msgstr ""
 "This limitation can be circumvented using a junction. You can set it up "
@@ -6314,7 +6399,7 @@ msgstr ""
 "in the ext folder on NanoLabo, the actual data will be stored in the "
 "nanolaboData folder."
 
-#: ../../usage/project.rst:106
+#: ../../usage/project.rst:108
 msgid ""
 "また、Linuxでもシンボリックリンクを使うことで、\\ :file:`.nanolabo`\\ の外にあるフォルダを\\ "
 ":file:`.nanolabo`\\ 内にあるように扱うことができます。"
@@ -6322,11 +6407,11 @@ msgstr ""
 "Also on Linux, by using simbolic link, you can manege a folder outside of"
 " :file:`.nanolabo` as if it were inside :file:`.nanolabo`\\ ."
 
-#: ../../usage/project.rst:108
+#: ../../usage/project.rst:110
 msgid "Windows"
 msgstr ""
 
-#: ../../usage/project.rst:108
+#: ../../usage/project.rst:110
 msgid ""
 "mkdir D:\\nanolaboData\n"
 "mklink /J C:\\Users\\ユーザー名\\.nanolabo\\ext D:\\nanolaboData"
@@ -6334,11 +6419,11 @@ msgstr ""
 "mkdir D:\\nanolaboData\n"
 "mklink /J C:\\Users\\username\\.nanolabo\\ext D:\\nanolaboData"
 
-#: ../../usage/project.rst:114
+#: ../../usage/project.rst:116
 msgid "Linux"
 msgstr ""
 
-#: ../../usage/project.rst:114
+#: ../../usage/project.rst:116
 msgid ""
 "mkdir /home/ユーザー名/nanolaboData\n"
 "ln -s /home/ユーザー名/nanolaboData /home/ユーザー名/.nanolabo/ext"
@@ -6346,27 +6431,27 @@ msgstr ""
 "mkdir /home/username/nanolaboData\n"
 "ln -s /home/username/nanolaboData /home/username/.nanolabo/ext"
 
-#: ../../usage/project.rst:131
+#: ../../usage/project.rst:133
 msgid "プロジェクト保存"
 msgstr "Save project"
 
-#: ../../usage/project.rst:131
+#: ../../usage/project.rst:133
 msgid ":kbd:`Ctrl` + :kbd:`S`"
 msgstr ""
 
-#: ../../usage/project.rst:133
+#: ../../usage/project.rst:135
 msgid "戻る（左下の矢印ボタン）"
 msgstr "Go back (arrow button on lower left)"
 
-#: ../../usage/project.rst:133 ../../usage/webbrowser.rst:41
+#: ../../usage/project.rst:135 ../../usage/webbrowser.rst:41
 msgid ":kbd:`Ctrl` + |larr|"
 msgstr ""
 
-#: ../../usage/project.rst:135
+#: ../../usage/project.rst:137
 msgid "スクリーンショット（画像保存）"
 msgstr "Screenshot (save as image)"
 
-#: ../../usage/project.rst:135
+#: ../../usage/project.rst:137
 msgid ":kbd:`PrintScreen`"
 msgstr ""
 
@@ -6459,7 +6544,9 @@ msgstr "Types of results"
 
 #: ../../usage/result.rst:39
 msgid "表示される結果のボタンは、計算エンジンと計算の種類によって異なります。主なものを以下に示します。"
-msgstr "The result buttons displayed depend on the calculation engine and the type of calculation. The main ones are listed below."
+msgstr ""
+"The result buttons displayed depend on the calculation engine and the "
+"type of calculation. The main ones are listed below."
 
 #: ../../usage/result.rst:44
 msgid "Quantum ESPRESSO"
@@ -6481,7 +6568,9 @@ msgstr ""
 
 #: ../../usage/result.rst:53
 msgid "SCF計算の繰り返しごとの全エネルギー・収束精度・磁化"
-msgstr "Total energy, convergence accuracy and magnetization for each SCF iteration"
+msgstr ""
+"Total energy, convergence accuracy and magnetization for each SCF "
+"iteration"
 
 #: ../../usage/result.rst:54
 msgid ""
@@ -6491,7 +6580,9 @@ msgstr ""
 
 #: ../../usage/result.rst:55
 msgid "構造最適化の過程での全エネルギー・原子に働く力・応力・格子定数"
-msgstr "Total energy, forces on atoms, stress and lattice constants during structure optimization"
+msgstr ""
+"Total energy, forces on atoms, stress and lattice constants during "
+"structure optimization"
 
 #: ../../usage/result.rst:56
 msgid ":guilabel:`MD` / :guilabel:`MD.latt`"
@@ -6499,7 +6590,9 @@ msgstr ""
 
 #: ../../usage/result.rst:57
 msgid "分子動力学計算の時間変化（エネルギー・温度等）・格子定数"
-msgstr "Time evolution of molecular dynamics (energy, temperature, etc.) and lattice constants"
+msgstr ""
+"Time evolution of molecular dynamics (energy, temperature, etc.) and "
+"lattice constants"
 
 #: ../../usage/result.rst:58
 msgid ":guilabel:`DOS` / :guilabel:`BAND`"
@@ -6517,7 +6610,9 @@ msgstr ""
 
 #: ../../usage/result.rst:61
 msgid "フォノンの状態密度・分散関係・赤外スペクトル・振動モード"
-msgstr "Phonon density of states, dispersion, infrared spectrum and vibration modes"
+msgstr ""
+"Phonon density of states, dispersion, infrared spectrum and vibration "
+"modes"
 
 #: ../../usage/result.rst:62
 msgid ""
@@ -6527,7 +6622,9 @@ msgstr ""
 
 #: ../../usage/result.rst:63
 msgid "NEB法の反応経路に沿ったエネルギー・力、および各イメージの構造"
-msgstr "Energy and forces along the reaction path of the NEB method, and the structure of each image"
+msgstr ""
+"Energy and forces along the reaction path of the NEB method, and the "
+"structure of each image"
 
 #: ../../usage/result.rst:64
 msgid ""
@@ -6537,7 +6634,9 @@ msgstr ""
 
 #: ../../usage/result.rst:65
 msgid "吸収スペクトル・電気感受率・EELSの誘電関数（\\ :ref:`tddft`\\ ）"
-msgstr "Absorption spectrum, electric susceptibility and dielectric function of EELS (:ref:`tddft`)"
+msgstr ""
+"Absorption spectrum, electric susceptibility and dielectric function of "
+"EELS (:ref:`tddft`)"
 
 #: ../../usage/result.rst:67
 msgid "X線吸収微細構造スペクトル"
@@ -6557,7 +6656,9 @@ msgstr ""
 
 #: ../../usage/result.rst:71
 msgid "ESM法での面方向に平均した電荷密度・静電ポテンシャル"
-msgstr "Planar-averaged charge density and electrostatic potential in the ESM method"
+msgstr ""
+"Planar-averaged charge density and electrostatic potential in the ESM "
+"method"
 
 #: ../../usage/result.rst:72
 msgid ""
@@ -6618,7 +6719,10 @@ msgstr ""
 msgid ""
 "熱伝導率・粘性係数・拡散係数・平均二乗変位・動径分布関数（\\ :ref:`scheme`\\ の :guilabel:`Statistical "
 "Properties` で設定した場合）"
-msgstr "Thermal conductivity, viscosity coefficient, diffusion coefficient, mean square displacement and radial distribution function (when set in :guilabel:`Statistical Properties` of :ref:`scheme`)"
+msgstr ""
+"Thermal conductivity, viscosity coefficient, diffusion coefficient, mean "
+"square displacement and radial distribution function (when set in "
+":guilabel:`Statistical Properties` of :ref:`scheme`)"
 
 #: ../../usage/result.rst:96
 msgid ":guilabel:`<J*J>` / :guilabel:`<P*P>`"
@@ -6626,7 +6730,9 @@ msgstr ""
 
 #: ../../usage/result.rst:97
 msgid "熱伝導率・粘性係数の計算に使う自己相関関数"
-msgstr "Autocorrelation functions used to calculate thermal conductivity and viscosity"
+msgstr ""
+"Autocorrelation functions used to calculate thermal conductivity and "
+"viscosity"
 
 #: ../../usage/result.rst:98
 msgid "ユーザー定義の変数"
@@ -6652,13 +6758,18 @@ msgstr ""
 msgid ""
 "すべての計算エンジンで、 :guilabel:`IN` ・ :guilabel:`LOG` ・ :guilabel:`ERR` "
 "から入力ファイル・ログファイル・エラーログファイルの内容を確認できます（\\ :ref:`text`\\ ）。"
-msgstr "For all calculation engines, the contents of the input file, log file and error log file can be checked with :guilabel:`IN`, :guilabel:`LOG` and :guilabel:`ERR` (:ref:`text`)."
+msgstr ""
+"For all calculation engines, the contents of the input file, log file and"
+" error log file can be checked with :guilabel:`IN`, :guilabel:`LOG` and "
+":guilabel:`ERR` (:ref:`text`)."
 
 #: ../../usage/result.rst:107
 msgid ""
 "Advance/NeuralMD連携機能の結果については、\\ :doc:`grandproject`\\ 、\\ :doc:`metro`\\ "
 "、\\ :doc:`slhmc`\\ を参照してください。"
-msgstr "For the results of the features cooperating with Advance/NeuralMD, see :doc:`grandproject`, :doc:`metro` and :doc:`slhmc`."
+msgstr ""
+"For the results of the features cooperating with Advance/NeuralMD, see "
+":doc:`grandproject`, :doc:`metro` and :doc:`slhmc`."
 
 #: ../../usage/result.rst:112
 msgid "2Dプロット"
@@ -6688,11 +6799,9 @@ msgstr ""
 
 #: ../../usage/result.rst:120
 msgid ""
-":guilabel:`Screen-shot` をクリックしてプロットを画像ファイルに保存します。また、 :guilabel:`Export as"
-" CSV file` をクリックすると表示しているデータをCSVファイルとして保存します。"
-msgstr ""
-"Click :guilabel:`Screen-shot` to save the plot as an image file. Click "
-":guilabel:`Export as CSV file` to save the displayed data as a CSV file."
+":guilabel:`Screen-shot` をクリックしてプロットを画像ファイルに保存したりクリップボードにコピーできます。また、 "
+":guilabel:`Export as CSV file` をクリックすると表示しているデータをCSVファイルとして保存します。"
+msgstr "Click :guilabel:`Screen-shot` to save the plot as an image file or copy it to the clipboard. Click :guilabel:`Export as CSV file` to save the displayed data as a CSV file."
 
 #: ../../usage/result.rst:122
 msgid ""
@@ -6770,11 +6879,9 @@ msgstr ""
 
 #: ../../usage/result.rst:159
 msgid ""
-":guilabel:`Screen-shot` をクリックして表示中のフレーム（コマ）を画像ファイルに保存します。 :guilabel:`Save"
-" Movie` をクリックしてすべてのフレーム（コマ）を動画ファイルに保存します。"
-msgstr ""
-"Click :guilabel:`Screen-shot` to save the current frame as an image file."
-" Click :guilabel:`Save Movie` to save all the frames as a movie file."
+":guilabel:`Screen-shot` をクリックして表示中のフレーム（コマ）を画像ファイルに保存したりクリップボードにコピーできます。 "
+":guilabel:`Save Movie` をクリックしてすべてのフレーム（コマ）を動画ファイルに保存します。"
+msgstr "Click :guilabel:`Screen-shot` to save the current frame as an image file or copy it to the clipboard. Click :guilabel:`Save Movie` to save all the frames as a movie file."
 
 #: ../../usage/result.rst:161
 msgid ":guilabel:`New Project` をクリックすると、表示中の原子構造を使って新しく別のプロジェクトを作成し、解析を行うことができます。"
@@ -6916,7 +7023,10 @@ msgstr "Settings in the Main Menu"
 msgid ""
 "画面左上のアイコン |mainmenuicon| "
 "から開くメインメニューのうち、各種設定を行う項目の一覧です。それぞれの設定の詳しい使い方は、リンク先のページを参照してください。"
-msgstr "This is a list of the setting items in the main menu opened from the icon |mainmenuicon| at the top left of the screen. For details of how to use each setting, see the linked pages."
+msgstr ""
+"This is a list of the setting items in the main menu opened from the icon"
+" |mainmenuicon| at the top left of the screen. For details of how to use "
+"each setting, see the linked pages."
 
 #: ../../usage/settings.rst:14
 msgid "Properties"
@@ -6924,7 +7034,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:16
 msgid "NanoLabo本体や、外部のプログラム・計算エンジンに関する設定を行います。"
-msgstr "Settings related to NanoLabo itself, external programs and calculation engines."
+msgstr ""
+"Settings related to NanoLabo itself, external programs and calculation "
+"engines."
 
 #: ../../usage/settings.rst:22 ../../usage/settings.rst:61
 #: ../../usage/settings.rst:83
@@ -6939,7 +7051,10 @@ msgstr ""
 msgid ""
 "NanoLabo本体(Java VM)が使用するメモリの最小・最大サイズと、Java "
 "VMの追加の引数を設定します。大きな系を扱う場合や、メモリ不足で動作が遅くなる場合に変更してください。"
-msgstr "Sets the minimum and maximum memory used by NanoLabo itself (Java VM) and additional arguments for the Java VM. Change these when handling large systems or when operation becomes slow due to insufficient memory."
+msgstr ""
+"Sets the minimum and maximum memory used by NanoLabo itself (Java VM) and"
+" additional arguments for the Java VM. Change these when handling large "
+"systems or when operation becomes slow due to insufficient memory."
 
 #: ../../usage/settings.rst:26
 msgid ":guilabel:`Python`"
@@ -6949,7 +7064,10 @@ msgstr ""
 msgid ""
 "LAMMPSで汎用グラフニューラルネットワーク(GNN)力場を使うためのPython実行ファイルを、力場のパッケージごとに設定します（\\ "
 ":doc:`gnnp`\\ ）。"
-msgstr "Sets the Python executable for each force field package, used for general-purpose graph neural network (GNN) force fields in LAMMPS (:doc:`gnnp`)."
+msgstr ""
+"Sets the Python executable for each force field package, used for "
+"general-purpose graph neural network (GNN) force fields in LAMMPS "
+"(:doc:`gnnp`)."
 
 #: ../../usage/settings.rst:28
 msgid ":guilabel:`Julia`"
@@ -6959,7 +7077,9 @@ msgstr ""
 msgid ""
 "ThreeBodyTBを実行するためのJulia実行ファイルと、実行時のオプションを設定します（\\ "
 ":doc:`inputeditortb3`\\ ）。"
-msgstr "Sets the Julia executable for running ThreeBodyTB and its runtime options (:doc:`inputeditortb3`)."
+msgstr ""
+"Sets the Julia executable for running ThreeBodyTB and its runtime options"
+" (:doc:`inputeditortb3`)."
 
 #: ../../usage/settings.rst:30
 msgid ":guilabel:`Jupyter Lab`"
@@ -6969,7 +7089,9 @@ msgstr ""
 msgid ""
 "Jupyter Interface for NanoLaboで接続するJupyterLabの環境を設定します（\\ "
 ":doc:`jupyter`\\ ）。"
-msgstr "Sets the JupyterLab environment that Jupyter Interface for NanoLabo connects to (:doc:`jupyter`)."
+msgstr ""
+"Sets the JupyterLab environment that Jupyter Interface for NanoLabo "
+"connects to (:doc:`jupyter`)."
 
 #: ../../usage/settings.rst:32
 msgid ":guilabel:`Text editor`"
@@ -6977,7 +7099,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:33
 msgid "結果画面の :guilabel:`Text editor` 等で使用する外部のテキストエディターと、その引数を設定します。"
-msgstr "Sets the external text editor used by :guilabel:`Text editor` on the result screen and elsewhere, and its arguments."
+msgstr ""
+"Sets the external text editor used by :guilabel:`Text editor` on the "
+"result screen and elsewhere, and its arguments."
 
 #: ../../usage/settings.rst:34
 msgid ":guilabel:`Autopilot`"
@@ -6985,7 +7109,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:35
 msgid "モデラーのAutopilot機能の動作、音声入力、利用規約等の設定を行います（\\ :ref:`autopilot`\\ ）。"
-msgstr "Settings of the Autopilot feature of the modeler, such as its behavior, voice input and terms of use (:ref:`autopilot`)."
+msgstr ""
+"Settings of the Autopilot feature of the modeler, such as its behavior, "
+"voice input and terms of use (:ref:`autopilot`)."
 
 #: ../../usage/settings.rst:36
 msgid ":guilabel:`Advance/PHASE`"
@@ -6993,7 +7119,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:37
 msgid "（Windows・Linuxのみ）Advance/PHASEを使用するかどうかと、PHASE-Viewerのパスを設定します。"
-msgstr "(Windows and Linux only) Sets whether to use Advance/PHASE and the path of PHASE-Viewer."
+msgstr ""
+"(Windows and Linux only) Sets whether to use Advance/PHASE and the path "
+"of PHASE-Viewer."
 
 #: ../../usage/settings.rst:38
 msgid ":guilabel:`Advance/NeuralMD`"
@@ -7003,7 +7131,10 @@ msgstr ""
 msgid ""
 "NeuralMDの実行ファイル・ライセンス・MPI・GPU数など、NeuralMD連携機能の実行に関する設定を行います（\\ "
 ":doc:`grandproject`\\ 、\\ :doc:`slhmc`\\ ）。"
-msgstr "Settings for running the features cooperating with NeuralMD, such as the NeuralMD executable, license, MPI and number of GPUs (:doc:`grandproject`, :doc:`slhmc`)."
+msgstr ""
+"Settings for running the features cooperating with NeuralMD, such as the "
+"NeuralMD executable, license, MPI and number of GPUs "
+"(:doc:`grandproject`, :doc:`slhmc`)."
 
 #: ../../usage/settings.rst:40
 msgid ":guilabel:`Quantum ESPRESSO`"
@@ -7013,7 +7144,11 @@ msgstr ""
 msgid ""
 "ローカル実行時に使用するQuantum ESPRESSOの実行ファイル（ :file:`pw.x` "
 "等）とMPIのパス・コマンドを設定します。パスがデフォルトで正しく設定されない場合や、別のビルドを使いたい場合に設定してください。"
-msgstr "Sets the paths and commands of the Quantum ESPRESSO executables (such as :file:`pw.x`) and MPI used for local execution. Set these if the paths are not set correctly by default, or if you want to use a different build."
+msgstr ""
+"Sets the paths and commands of the Quantum ESPRESSO executables (such as "
+":file:`pw.x`) and MPI used for local execution. Set these if the paths "
+"are not set correctly by default, or if you want to use a different "
+"build."
 
 #: ../../usage/settings.rst:42
 msgid ":guilabel:`LAMMPS`"
@@ -7023,7 +7158,11 @@ msgstr ""
 msgid ""
 "ローカル実行時に使用するLAMMPSの実行ファイルとMPIのパス・コマンドのほか、実行前の入力ファイル確認画面の表示や、結果のプロットに使うデータ点数を設定します（\\"
 " :doc:`calculation`\\ 、\\ :doc:`result`\\ ）。"
-msgstr "Sets the paths and commands of the LAMMPS executable and MPI used for local execution, as well as whether to show the input file confirmation screen before running, and the number of data points used for result plots (:doc:`calculation`, :doc:`result`)."
+msgstr ""
+"Sets the paths and commands of the LAMMPS executable and MPI used for "
+"local execution, as well as whether to show the input file confirmation "
+"screen before running, and the number of data points used for result "
+"plots (:doc:`calculation`, :doc:`result`)."
 
 #: ../../usage/settings.rst:48
 msgid "Job manager"
@@ -7031,7 +7170,9 @@ msgstr "Job manager"
 
 #: ../../usage/settings.rst:50
 msgid "（Linuxのみ）ローカル実行時に使用するジョブ管理システムを設定します（\\ :ref:`job`\\ ）。"
-msgstr "(Linux only) Sets the job management system used for local execution (:ref:`job`)."
+msgstr ""
+"(Linux only) Sets the job management system used for local execution "
+"(:ref:`job`)."
 
 #: ../../usage/settings.rst:55
 msgid "Network"
@@ -7045,7 +7186,10 @@ msgstr ""
 msgid ""
 "リモート実行に使用するサーバーとキューを設定します。 :guilabel:`Add FOCUS` "
 "で、FOCUSスパコン用の設定例を追加できます（\\ :doc:`sshserver`\\ ）。"
-msgstr "Sets the servers and queues used for remote execution. :guilabel:`Add FOCUS` adds an example configuration for the FOCUS supercomputer (:doc:`sshserver`)."
+msgstr ""
+"Sets the servers and queues used for remote execution. :guilabel:`Add "
+"FOCUS` adds an example configuration for the FOCUS supercomputer "
+"(:doc:`sshserver`)."
 
 #: ../../usage/settings.rst:65
 msgid ":guilabel:`Lambda server`"
@@ -7061,7 +7205,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:68
 msgid "インターネットへの接続にプロキシサーバーを使う場合に、ホスト名・ポート・PAC・認証情報を設定します。"
-msgstr "Sets the host name, port, PAC and authentication information when a proxy server is used to connect to the Internet."
+msgstr ""
+"Sets the host name, port, PAC and authentication information when a proxy"
+" server is used to connect to the Internet."
 
 #: ../../usage/settings.rst:69
 msgid ":guilabel:`cURL command`"
@@ -7069,7 +7215,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:70
 msgid "材料データベース検索やライセンス認証などの通信に使用するcURLのコマンドとオプションを設定します。"
-msgstr "Sets the cURL command and options used for communication such as material database searches and license activation."
+msgstr ""
+"Sets the cURL command and options used for communication such as material"
+" database searches and license activation."
 
 #: ../../usage/settings.rst:75
 msgid "Import"
@@ -7085,7 +7233,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:86
 msgid "Quantum ESPRESSOで使用する擬ポテンシャルファイルの追加・削除を行います（\\ :ref:`pseudopotential`\\ ）。"
-msgstr "Adds or deletes pseudopotential files used in Quantum ESPRESSO (:ref:`pseudopotential`)."
+msgstr ""
+"Adds or deletes pseudopotential files used in Quantum ESPRESSO "
+"(:ref:`pseudopotential`)."
 
 #: ../../usage/settings.rst:87
 msgid ""
@@ -7095,7 +7245,9 @@ msgstr ""
 
 #: ../../usage/settings.rst:88
 msgid "モデラーの分子吸着で使用する吸着分子の追加・削除を行います（\\ :ref:`adsorption`\\ ）。"
-msgstr "Adds or deletes adsorbate molecules used in molecular adsorption in the modeler (:ref:`adsorption`)."
+msgstr ""
+"Adds or deletes adsorbate molecules used in molecular adsorption in the "
+"modeler (:ref:`adsorption`)."
 
 #: ../../usage/settings.rst:89
 msgid ":guilabel:`Import GNNP model` / :guilabel:`Delete GNNP model`"
@@ -7106,7 +7258,11 @@ msgid ""
 "LAMMPSで使用する汎用グラフニューラルネットワーク(GNN)力場のモデルファイルの追加・削除を、力場のパッケージ（MatGL、CHGNet、MACE"
 "、MACE-OFF、Orb、MatterSim、FAIR-Chem、SevenNet）ごとに行います（\\ :ref:`gnnpimport`\\"
 " ）。"
-msgstr "Adds or deletes model files of general-purpose graph neural network (GNN) force fields used in LAMMPS, for each force field package (MatGL, CHGNet, MACE, MACE-OFF, Orb, MatterSim, FAIR-Chem, SevenNet) (:ref:`gnnpimport`)."
+msgstr ""
+"Adds or deletes model files of general-purpose graph neural network (GNN)"
+" force fields used in LAMMPS, for each force field package (MatGL, "
+"CHGNet, MACE, MACE-OFF, Orb, MatterSim, FAIR-Chem, SevenNet) "
+"(:ref:`gnnpimport`)."
 
 #: ../../usage/slhmc.rst:5
 msgid "自己学習ハイブリッドモンテカルロ法による力場自動生成（NeuralMD連携）"
@@ -7656,14 +7812,21 @@ msgstr "Submitting jobs by methods other than SSH (Lambda server)"
 
 #: ../../usage/sshserver.rst:165
 msgid "SSHで接続できない計算環境や、独自のジョブ管理システムに計算ジョブを投入するために、ユーザーが用意した外部プログラムを介してジョブの投入・結果の取得を行う仕組みがあります。"
-msgstr "To submit jobs to computing environments that cannot be accessed by SSH, or to custom job management systems, NanoLabo can submit jobs and retrieve results via external programs prepared by the user."
+msgstr ""
+"To submit jobs to computing environments that cannot be accessed by SSH, "
+"or to custom job management systems, NanoLabo can submit jobs and "
+"retrieve results via external programs prepared by the user."
 
 #: ../../usage/sshserver.rst:167
 msgid ""
 "画面左上のアイコン |mainmenuicon| から :menuselection:`Network --> Lambda server` "
 "を開き、以下の3つをすべて設定すると、計算実行時の :guilabel:`Host Name` で :guilabel:`Lambda` "
 "が選択できるようになります。"
-msgstr "Open :menuselection:`Network --> Lambda server` from the icon |mainmenuicon| at the top left of the screen. When all three of the following are set, :guilabel:`Lambda` can be selected in :guilabel:`Host Name` when running a calculation."
+msgstr ""
+"Open :menuselection:`Network --> Lambda server` from the icon "
+"|mainmenuicon| at the top left of the screen. When all three of the "
+"following are set, :guilabel:`Lambda` can be selected in :guilabel:`Host "
+"Name` when running a calculation."
 
 #: ../../usage/sshserver.rst:169
 msgid "Posting a job"
@@ -7687,15 +7850,23 @@ msgstr ""
 
 #: ../../usage/sshserver.rst:176
 msgid "計算実行時の :guilabel:`Queue Type` で選択できるキューの名前（カンマ区切りで複数指定できます）"
-msgstr "Names of the queues that can be selected in :guilabel:`Queue Type` when running a calculation (multiple names can be given, separated by commas)"
+msgstr ""
+"Names of the queues that can be selected in :guilabel:`Queue Type` when "
+"running a calculation (multiple names can be given, separated by commas)"
 
 #: ../../usage/sshserver.rst:178
 msgid "計算を実行すると、NanoLaboはプロジェクトのフォルダーに入力ファイルと実行するコマンドの情報を書き出し、設定した実行ファイルを呼び出します。これらの実行ファイルは、連携先の計算環境に合わせてユーザー側で用意していただく必要があります。"
-msgstr "When a calculation is run, NanoLabo writes the input files and information about the commands to run into the project folder, and calls the configured executable. These executables must be prepared by the user to suit the target computing environment."
+msgstr ""
+"When a calculation is run, NanoLabo writes the input files and "
+"information about the commands to run into the project folder, and calls "
+"the configured executable. These executables must be prepared by the user"
+" to suit the target computing environment."
 
 #: ../../usage/sshserver.rst:180
 msgid "実行ファイルが満たすべき仕様など、詳細についてはお問い合わせください。"
-msgstr "For details such as the specifications the executables must meet, please contact us."
+msgstr ""
+"For details such as the specifications the executables must meet, please "
+"contact us."
 
 #: ../../usage/webbrowser.rst:5
 msgid "ウェブブラウザー"
@@ -7883,4 +8054,10 @@ msgstr ""
 
 #~ msgid "Python環境の設定方法"
 #~ msgstr "Setting up the Python environment"
+
+#~ msgid "スラブの面内方向の単位胞を、より小さな基本単位胞に変換します。"
+#~ msgstr ""
+#~ "Converts the in-plane unit cell of"
+#~ " the slab into a smaller primitive"
+#~ " cell."
 

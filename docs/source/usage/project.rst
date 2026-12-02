@@ -17,6 +17,8 @@
 
 左下のメニュー |projectmenuicon| から :guilabel:`Change calculator` をクリックします。使用できる計算エンジンが表示されますので、解析に使用したいものをクリックして選択してください。
 
+なお、構造情報ファイルから新しいプロジェクトを開いた場合は、原子数に応じて計算エンジンが自動的に選ばれます。原子数が128個以下の場合はQuantum ESPRESSO、128個を超える場合はLAMMPSになります。また、Quantum ESPRESSO・LAMMPSの入力ファイルを開いた場合は、それぞれの計算エンジンが選ばれます。
+
 .. |projectmenuicon| image:: /img/projectmenuicon.png
 
 さらに、選択した計算エンジンの機能に応じ、どの入力ファイルを作成するか、右下のメニュー |editormenuicon| からエディターのモードを選びます。
