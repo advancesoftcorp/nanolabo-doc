@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 16:47+0900\n"
+"POT-Creation-Date: 2026-12-02 16:56+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -7294,7 +7294,9 @@ msgstr ""
 
 #: ../../usage/slhmc.rst:5
 msgid "自己学習ハイブリッドモンテカルロ法（SLHMC法）による力場自動生成"
-msgstr "Automatic force field generation by the self-learning hybrid Monte Carlo (SLHMC) method"
+msgstr ""
+"Automatic force field generation by the self-learning hybrid Monte Carlo "
+"(SLHMC) method"
 
 #: ../../usage/slhmc.rst:7
 msgid "1つの初期構造から自動的にNeuralMDの力場を作る機能です。グランドプロジェクトを使った場合にはユーザーが教師データの生成を行いますが、本機能では1つの初期構造を用意するだけで、教師データの準備を行う必要はありません。"
@@ -7844,6 +7846,10 @@ msgstr ""
 "retrieve results via external programs prepared by the user."
 
 #: ../../usage/sshserver.rst:167
+msgid "例えば、ワンタイムパスワードなどの多要素認証が必要でNanoLaboから直接SSH接続できない計算機を使う場合に、ジョブの投入や結果のダウンロードを行うコマンドを自作して利用できます。"
+msgstr "For example, when using a computer that requires multi-factor authentication, such as one-time passwords, and cannot be connected to directly from NanoLabo via SSH, you can create your own commands for submitting jobs and downloading results."
+
+#: ../../usage/sshserver.rst:169
 msgid ""
 "画面左上のアイコン |mainmenuicon| から :menuselection:`Network --> Lambda server` "
 "を開き、以下の3つをすべて設定すると、計算実行時の :guilabel:`Host Name` で :guilabel:`Lambda` "
@@ -7854,33 +7860,33 @@ msgstr ""
 "following are set, :guilabel:`Lambda` can be selected in :guilabel:`Host "
 "Name` when running a calculation."
 
-#: ../../usage/sshserver.rst:169
+#: ../../usage/sshserver.rst:171
 msgid "Posting a job"
 msgstr ""
 
-#: ../../usage/sshserver.rst:170
+#: ../../usage/sshserver.rst:172
 msgid "計算ジョブを投入するための実行ファイル"
 msgstr "Executable file for submitting calculation jobs"
 
-#: ../../usage/sshserver.rst:172
+#: ../../usage/sshserver.rst:174
 msgid "Downloading Files"
 msgstr ""
 
-#: ../../usage/sshserver.rst:173
+#: ../../usage/sshserver.rst:175
 msgid "計算結果のファイルを取得するための実行ファイル"
 msgstr "Executable file for retrieving result files"
 
-#: ../../usage/sshserver.rst:175
+#: ../../usage/sshserver.rst:177
 msgid "Queue Names"
 msgstr ""
 
-#: ../../usage/sshserver.rst:176
+#: ../../usage/sshserver.rst:178
 msgid "計算実行時の :guilabel:`Queue Type` で選択できるキューの名前（カンマ区切りで複数指定できます）"
 msgstr ""
 "Names of the queues that can be selected in :guilabel:`Queue Type` when "
 "running a calculation (multiple names can be given, separated by commas)"
 
-#: ../../usage/sshserver.rst:178
+#: ../../usage/sshserver.rst:180
 msgid "計算を実行すると、NanoLaboはプロジェクトのフォルダーに入力ファイルと実行するコマンドの情報を書き出し、設定した実行ファイルを呼び出します。これらの実行ファイルは、連携先の計算環境に合わせてユーザー側で用意していただく必要があります。"
 msgstr ""
 "When a calculation is run, NanoLabo writes the input files and "
@@ -7888,7 +7894,7 @@ msgstr ""
 "the configured executable. These executables must be prepared by the user"
 " to suit the target computing environment."
 
-#: ../../usage/sshserver.rst:180
+#: ../../usage/sshserver.rst:182
 msgid "実行ファイルが満たすべき仕様など、詳細についてはお問い合わせください。"
 msgstr ""
 "For details such as the specifications the executables must meet, please "
