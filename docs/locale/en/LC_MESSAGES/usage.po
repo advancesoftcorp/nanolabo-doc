@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 16:37+0900\n"
+"POT-Creation-Date: 2026-12-02 16:47+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2402,8 +2402,8 @@ msgid "set PYTHONHOME=(condaのインストール先)/envs/(仮想環境名)"
 msgstr "set PYTHONHOME=(conda installation destination)/envs/(environment name)"
 
 #: ../../usage/grandproject.rst:5
-msgid "グランドプロジェクト（NeuralMD連携）"
-msgstr "Grand-project (cooperation with NeuralMD)"
+msgid "グランドプロジェクト"
+msgstr "Grand-project"
 
 #: ../../usage/grandproject.rst:7
 msgid "通常のプロジェクトでは1つの原子構造モデルだけを扱いますが、グランドプロジェクトを使うと多数の構造に対する計算結果をまとめて扱うことができます。"
@@ -4195,7 +4195,12 @@ msgid ""
 "画面右下のメニュー |editormenuicon| から :guilabel:`Band` または :guilabel:`Ph. "
 "Dispersion` を選ぶと、設定項目の中に :guilabel:`Path through B.Z.` "
 "（バンド計算の経路）があります。経路は、セル（ブラベー格子）に合わせて自動的に設定されます。ここでは、経路を変更する場合の設定方法を説明します。"
-msgstr "When you select :guilabel:`Band` or :guilabel:`Ph. Dispersion` from the menu |editormenuicon| in the lower right, you will find :guilabel:`Path through B.Z.` among the available settings. The path is set automatically according to the cell (Bravais lattice). This section describes how to configure it when you want to change the path."
+msgstr ""
+"When you select :guilabel:`Band` or :guilabel:`Ph. Dispersion` from the "
+"menu |editormenuicon| in the lower right, you will find :guilabel:`Path "
+"through B.Z.` among the available settings. The path is set automatically"
+" according to the cell (Bravais lattice). This section describes how to "
+"configure it when you want to change the path."
 
 #: ../../usage/inputeditorqe.rst:46
 msgid ""
@@ -4418,7 +4423,7 @@ msgstr ""
 
 #: ../../usage/inputeditorqe.rst:120
 msgid "TD-DFTの設定"
-msgstr "TD-DFT settings"
+msgstr "TD-DFT"
 
 #: ../../usage/inputeditorqe.rst:122
 msgid ""
@@ -4426,7 +4431,13 @@ msgid ""
 "DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum "
 "ESPRESSOの ``turbo_lanczos`` （EELSの場合は ``turbo_eels`` ）と "
 "``turbo_spectrum`` を使用します。"
-msgstr "Selecting :guilabel:`TD-DFT` from the menu |editormenuicon| at the bottom right of the screen displays the settings for calculating optical absorption spectra and electron energy loss spectra (EELS) by linear-response time-dependent density functional theory (TD-DFT). The calculation uses ``turbo_lanczos`` (``turbo_eels`` for EELS) and ``turbo_spectrum`` of Quantum ESPRESSO."
+msgstr ""
+"Selecting :guilabel:`TD-DFT` from the menu |editormenuicon| at the bottom"
+" right of the screen displays the settings for calculating optical "
+"absorption spectra and electron energy loss spectra (EELS) by linear-"
+"response time-dependent density functional theory (TD-DFT). The "
+"calculation uses ``turbo_lanczos`` (``turbo_eels`` for EELS) and "
+"``turbo_spectrum`` of Quantum ESPRESSO."
 
 #: ../../usage/inputeditorqe.rst:124
 msgid ""
@@ -4977,8 +4988,8 @@ msgstr ""
 "dialog will appear. Click :guilabel:`Open` to open the file as a project."
 
 #: ../../usage/metro.rst:5
-msgid "メトロポリス法"
-msgstr "Metropolis method"
+msgid "メトロポリス法による構造生成"
+msgstr "Structure generation by the Metropolis method"
 
 #: ../../usage/metro.rst:7
 msgid "学習を行ったニューラルネットワーク力場を使って、メトロポリス法（モンテカルロ法）による構造生成を行います。計算エンジンとしては、Advance/NeuralMDのメトロポリス法の機能を使用します。"
@@ -5234,7 +5245,9 @@ msgstr ""
 
 #: ../../usage/modeler.rst:21
 msgid "ビューワーに表示中の構造を画像ファイルに保存したりクリップボードにコピーできます。"
-msgstr "Saves the structure shown in the viewer as an image file, or copies it to the clipboard."
+msgstr ""
+"Saves the structure shown in the viewer as an image file, or copies it to"
+" the clipboard."
 
 #: ../../usage/modeler.rst:23
 msgid ":guilabel:`Operations for Viewer`"
@@ -5764,7 +5777,11 @@ msgstr ""
 
 #: ../../usage/modeler.rst:251
 msgid "空間群の解析により、スラブの面内方向の格子ベクトルを、同じ構造を表す最小の（原子数が最も少ない）ものに取り直します。このとき、スラブの法線方向をc軸とし、a軸・b軸と直交するように整えます。スラブの上下の向きは元のまま保たれます。"
-msgstr "Using space group analysis, redefines the in-plane lattice vectors of the slab as the smallest ones (with the fewest atoms) that represent the same structure. The slab normal is set as the c-axis, orthogonal to the a- and b-axes. The up-down orientation of the slab is kept unchanged."
+msgstr ""
+"Using space group analysis, redefines the in-plane lattice vectors of the"
+" slab as the smallest ones (with the fewest atoms) that represent the "
+"same structure. The slab normal is set as the c-axis, orthogonal to the "
+"a- and b-axes. The up-down orientation of the slab is kept unchanged."
 
 #: ../../usage/modeler.rst:253
 msgid ":guilabel:`Upside-Down along c-axis`"
@@ -6162,7 +6179,12 @@ msgid ""
 "なお、構造情報ファイルから新しいプロジェクトを開いた場合は、原子数に応じて計算エンジンが自動的に選ばれます。原子数が128個以下の場合はQuantum"
 " ESPRESSO、128個を超える場合はLAMMPSになります。また、Quantum "
 "ESPRESSO・LAMMPSの入力ファイルを開いた場合は、それぞれの計算エンジンが選ばれます。"
-msgstr "When a new project is opened from a structure file, the calculation engine is selected automatically according to the number of atoms: Quantum ESPRESSO for 128 atoms or fewer, and LAMMPS for more than 128 atoms. When an input file of Quantum ESPRESSO or LAMMPS is opened, the corresponding calculation engine is selected."
+msgstr ""
+"When a new project is opened from a structure file, the calculation "
+"engine is selected automatically according to the number of atoms: "
+"Quantum ESPRESSO for 128 atoms or fewer, and LAMMPS for more than 128 "
+"atoms. When an input file of Quantum ESPRESSO or LAMMPS is opened, the "
+"corresponding calculation engine is selected."
 
 #: ../../usage/project.rst:24
 msgid ""
@@ -6801,7 +6823,10 @@ msgstr ""
 msgid ""
 ":guilabel:`Screen-shot` をクリックしてプロットを画像ファイルに保存したりクリップボードにコピーできます。また、 "
 ":guilabel:`Export as CSV file` をクリックすると表示しているデータをCSVファイルとして保存します。"
-msgstr "Click :guilabel:`Screen-shot` to save the plot as an image file or copy it to the clipboard. Click :guilabel:`Export as CSV file` to save the displayed data as a CSV file."
+msgstr ""
+"Click :guilabel:`Screen-shot` to save the plot as an image file or copy "
+"it to the clipboard. Click :guilabel:`Export as CSV file` to save the "
+"displayed data as a CSV file."
 
 #: ../../usage/result.rst:122
 msgid ""
@@ -6881,7 +6906,10 @@ msgstr ""
 msgid ""
 ":guilabel:`Screen-shot` をクリックして表示中のフレーム（コマ）を画像ファイルに保存したりクリップボードにコピーできます。 "
 ":guilabel:`Save Movie` をクリックしてすべてのフレーム（コマ）を動画ファイルに保存します。"
-msgstr "Click :guilabel:`Screen-shot` to save the current frame as an image file or copy it to the clipboard. Click :guilabel:`Save Movie` to save all the frames as a movie file."
+msgstr ""
+"Click :guilabel:`Screen-shot` to save the current frame as an image file "
+"or copy it to the clipboard. Click :guilabel:`Save Movie` to save all the"
+" frames as a movie file."
 
 #: ../../usage/result.rst:161
 msgid ":guilabel:`New Project` をクリックすると、表示中の原子構造を使って新しく別のプロジェクトを作成し、解析を行うことができます。"
@@ -7265,10 +7293,8 @@ msgstr ""
 "(:ref:`gnnpimport`)."
 
 #: ../../usage/slhmc.rst:5
-msgid "自己学習ハイブリッドモンテカルロ法による力場自動生成（NeuralMD連携）"
-msgstr ""
-"Automatic force field generation by self-learning hybrid Monte Carlo "
-"method (cooperation with NeuralMD)"
+msgid "自己学習ハイブリッドモンテカルロ法（SLHMC法）による力場自動生成"
+msgstr "Automatic force field generation by the self-learning hybrid Monte Carlo (SLHMC) method"
 
 #: ../../usage/slhmc.rst:7
 msgid "1つの初期構造から自動的にNeuralMDの力場を作る機能です。グランドプロジェクトを使った場合にはユーザーが教師データの生成を行いますが、本機能では1つの初期構造を用意するだけで、教師データの準備を行う必要はありません。"
@@ -8060,4 +8086,7 @@ msgstr ""
 #~ "Converts the in-plane unit cell of"
 #~ " the slab into a smaller primitive"
 #~ " cell."
+
+#~ msgid "グランドプロジェクト（NeuralMD連携）"
+#~ msgstr "Grand-project (cooperation with NeuralMD)"
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:24+0900\n"
+"POT-Creation-Date: 2026-12-02 16:47+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -29,7 +29,12 @@ msgid ""
 "計算エンジンごとに固有の設定や、事前の準備が必要な機能について説明します。計算エンジンの選び方と、それぞれのエディターのモードの一覧は\\ "
 ":ref:`計算エンジンの選択 <project>`\\ を、すべての計算エンジンに共通する入力ファイルエディターの操作は\\ "
 ":doc:`usage/inputeditor`\\ を参照してください。"
-msgstr "This section describes settings specific to each calculation engine, and features that require preparation in advance. For how to choose a calculation engine and the list of its editor modes, see :ref:`Selecting calculation engine <project>`. For operations of the input file editor common to all calculation engines, see :doc:`usage/inputeditor`."
+msgstr ""
+"This section describes settings specific to each calculation engine, and "
+"features that require preparation in advance. For how to choose a "
+"calculation engine and the list of its editor modes, see :ref:`Selecting "
+"calculation engine <project>`. For operations of the input file editor "
+"common to all calculation engines, see :doc:`usage/inputeditor`."
 
 #: ../../engines.rst:12
 msgid "Quantum ESPRESSO"
@@ -37,7 +42,9 @@ msgstr "Quantum ESPRESSO"
 
 #: ../../engines.rst:14
 msgid "平面波基底・擬ポテンシャル法による第一原理計算（密度汎関数法）を行います。"
-msgstr "Performs first-principles calculations (density functional theory) using a plane-wave basis and pseudopotentials."
+msgstr ""
+"Performs first-principles calculations (density functional theory) using "
+"a plane-wave basis and pseudopotentials."
 
 #: ../../engines.rst:25
 msgid "LAMMPS"
@@ -45,7 +52,10 @@ msgstr "LAMMPS"
 
 #: ../../engines.rst:27
 msgid "力場を使った古典分子動力学計算を行います。汎用グラフニューラルネットワーク(GNN)力場を使う場合は、事前にPython環境の準備が必要です。"
-msgstr "Performs classical molecular dynamics calculations using force fields. To use general-purpose graph neural network (GNN) force fields, a Python environment must be prepared in advance."
+msgstr ""
+"Performs classical molecular dynamics calculations using force fields. To"
+" use general-purpose graph neural network (GNN) force fields, a Python "
+"environment must be prepared in advance."
 
 #: ../../engines.rst:38
 msgid "ThreeBodyTB"
@@ -53,13 +63,18 @@ msgstr "ThreeBodyTB"
 
 #: ../../engines.rst:40
 msgid "三体間相互作用を考慮したタイトバインディング法による計算を行います。事前にJulia環境の準備が必要です。"
-msgstr "Performs calculations based on the tight-binding method including three-body interactions. A Julia environment must be prepared in advance."
+msgstr ""
+"Performs calculations based on the tight-binding method including three-"
+"body interactions. A Julia environment must be prepared in advance."
 
 #: ../../engines.rst:50
-msgid "Advance/NeuralMD連携"
-msgstr "Cooperation with Advance/NeuralMD"
+msgid "Advance/NeuralMD"
+msgstr "Advance/NeuralMD"
 
 #: ../../engines.rst:52
 msgid "ニューラルネットワーク力場の作成（教師データの作成・学習）と、それを使った構造生成を行います。ニューラルネットワークの学習を行う場合は、別途Advance/NeuralMDのライセンスが必要です。"
-msgstr "Creates neural network force fields (creating training data and training) and generates structures using them. Training neural networks requires a separate Advance/NeuralMD license."
+msgstr ""
+"Creates neural network force fields (creating training data and training)"
+" and generates structures using them. Training neural networks requires a"
+" separate Advance/NeuralMD license."
 

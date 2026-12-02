@@ -46,7 +46,7 @@ ThreeBodyTB
 
 .. _engines_neuralmd:
 
-Advance/NeuralMD連携
+Advance/NeuralMD
 ==========================
 
 ニューラルネットワーク力場の作成（教師データの作成・学習）と、それを使った構造生成を行います。ニューラルネットワークの学習を行う場合は、別途Advance/NeuralMDのライセンスが必要です。
