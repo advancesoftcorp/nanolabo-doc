@@ -34,13 +34,24 @@
 
 .. toctree::
    :maxdepth: 2
-   :caption: 目次:
+   :caption: はじめに
 
    install
    flow
-   usage
-   python
    demo
+
+.. toctree::
+   :maxdepth: 2
+   :caption: 機能の説明
+
+   usage
+   engines
+   pyinterface
+
+.. toctree::
+   :maxdepth: 2
+   :caption: サポート
+
    faq
    version
    link

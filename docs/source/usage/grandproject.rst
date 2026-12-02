@@ -167,10 +167,7 @@ Generating Geometries
  - Monte-Carlo (Metropolis)
     NeuralMDを使い、元構造からメトロポリス法によるモンテカルロ計算で構造を生成します。予めニューラルネットワークの学習を行っておく必要があります。 :guilabel:`Calculate MC` のボタンをクリックするとメトロポリス法の設定画面が開きますので、設定を行い、左下メニューの :guilabel:`Run` から計算を実行してください。
 
-   .. toctree::
-      :maxdepth: 1
-
-      メトロポリス法の使い方 <metro>
+    メトロポリス法の使い方は\ :doc:`metro`\ を参照してください。
 
  :guilabel:`Generate Geometries` をクリックすると、指定した設定でランダム構造を生成（抽出）します。
 

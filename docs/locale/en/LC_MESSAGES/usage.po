@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 12:17+0900\n"
+"POT-Creation-Date: 2026-12-02 15:24+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,8 +19,18 @@ msgstr ""
 "Generated-By: Babel 2.17.0\n"
 
 #: ../../usage.rst:5
-msgid "各機能の説明"
-msgstr "Usage Description"
+msgid "基本操作"
+msgstr "Basic Operations"
+
+#: ../../usage.rst:7
+msgid "計算エンジンによらず共通の画面・操作について、原子構造の準備から計算の実行、結果の確認までの流れに沿って説明します。"
+msgstr "This section describes the screens and operations common to all calculation engines, following the workflow from preparing atomic structures to running calculations and checking results."
+
+#: ../../usage.rst:9
+msgid ""
+"計算エンジンごとの設定については\\ :doc:`engines`\\ を、Pythonとの連携機能については\\ "
+":doc:`pyinterface`\\ を参照してください。"
+msgstr "For settings of each calculation engine, see :doc:`engines`. For features integrating with Python, see :doc:`pyinterface`."
 
 #: ../../usage/atomsviewer.rst:5
 msgid "原子構造ビューワー"
@@ -42,9 +52,9 @@ msgstr "Viewpoint manipulation"
 
 #: ../../usage/atomsviewer.rst:18 ../../usage/atomsviewer.rst:93
 #: ../../usage/atomsviewer.rst:136 ../../usage/atomsviewer.rst:162
-#: ../../usage/atomsviewer.rst:186 ../../usage/explorer.rst:139
+#: ../../usage/atomsviewer.rst:186 ../../usage/explorer.rst:140
 #: ../../usage/grandproject.rst:116 ../../usage/initial.rst:141
-#: ../../usage/inputeditorlammps.rst:168 ../../usage/project.rst:129
+#: ../../usage/inputeditorlammps.rst:165 ../../usage/project.rst:129
 #: ../../usage/webbrowser.rst:37
 msgid "操作"
 msgstr "Operation"
@@ -135,7 +145,7 @@ msgstr ""
 msgid ":kbd:`Backspace`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:39 ../../usage/explorer.rst:160
+#: ../../usage/atomsviewer.rst:39 ../../usage/explorer.rst:161
 #: ../../usage/webbrowser.rst:64
 msgid ""
 "`*`:sup: macOSでは :kbd:`Ctrl` |rarr| :kbd:`command` 、 :kbd:`Alt` |rarr| "
@@ -169,8 +179,8 @@ msgstr ""
 "to return to the previous view."
 
 #: ../../usage/atomsviewer.rst:54 ../../usage/calculation.rst:9
-#: ../../usage/grandproject.rst:27 ../../usage/inputeditor.rst:51
-#: ../../usage/jupyter.rst:88 ../../usage/modeler.rst:15
+#: ../../usage/grandproject.rst:27 ../../usage/inputeditor.rst:44
+#: ../../usage/jupyter.rst:90 ../../usage/modeler.rst:15
 #: ../../usage/project.rst:20 ../../usage/result.rst:9
 #: ../../usage/slhmc.rst:107
 msgid "projectmenuicon"
@@ -239,7 +249,7 @@ msgstr ""
 
 #: ../../usage/atomsviewer.rst:104 ../../usage/atomsviewer.rst:147
 #: ../../usage/atomsviewer.rst:173 ../../usage/grandproject.rst:127
-#: ../../usage/initial.rst:148 ../../usage/inputeditorlammps.rst:177
+#: ../../usage/initial.rst:148 ../../usage/inputeditorlammps.rst:174
 #: ../../usage/project.rst:138
 msgid "`*`:sup: macOSでは :kbd:`Ctrl` |rarr| :kbd:`command` と読み替えてください。"
 msgstr "`*`:sup: For macOS, replace :kbd:`Ctrl` |rarr| :kbd:`command` ."
@@ -319,7 +329,7 @@ msgid "ダブルクリック"
 msgstr "double click"
 
 #: ../../usage/atomsviewer.rst:142 ../../usage/atomsviewer.rst:188
-#: ../../usage/explorer.rst:143
+#: ../../usage/explorer.rst:144
 msgid "全選択"
 msgstr "Select all"
 
@@ -328,7 +338,7 @@ msgid ":menuselection:`右クリックメニュー --> Select all atoms`"
 msgstr ":menuselection:`right click menu --> Not select any atoms`"
 
 #: ../../usage/atomsviewer.rst:144 ../../usage/atomsviewer.rst:190
-#: ../../usage/explorer.rst:145
+#: ../../usage/explorer.rst:146
 msgid "全選択解除"
 msgstr "Deselect all"
 
@@ -364,26 +374,26 @@ msgstr ""
 msgid ":kbd:`Esc` キーを押すと、位置が確定します。"
 msgstr "Press :kbd:`Esc` key to fix the position."
 
-#: ../../usage/atomsviewer.rst:180 ../../usage/explorer.rst:133
+#: ../../usage/atomsviewer.rst:180 ../../usage/explorer.rst:134
 #: ../../usage/initial.rst:135 ../../usage/project.rst:123
 #: ../../usage/webbrowser.rst:31
 msgid "ショートカットキー一覧"
 msgstr "Shortcut keys list"
 
-#: ../../usage/atomsviewer.rst:188 ../../usage/explorer.rst:143
+#: ../../usage/atomsviewer.rst:188 ../../usage/explorer.rst:144
 msgid ":kbd:`Ctrl` + :kbd:`A`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:190 ../../usage/explorer.rst:145
+#: ../../usage/atomsviewer.rst:190 ../../usage/explorer.rst:146
 msgid ":kbd:`Esc`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:147
+#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:148
 #: ../../usage/gnnp.rst:63 ../../usage/grandproject.rst:122
 msgid "削除"
 msgstr "Delete"
 
-#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:147
+#: ../../usage/atomsviewer.rst:194 ../../usage/explorer.rst:148
 #: ../../usage/grandproject.rst:122
 msgid ":kbd:`Ctrl` + :kbd:`D`"
 msgstr ""
@@ -400,25 +410,25 @@ msgstr "Change"
 msgid ":kbd:`Ctrl` + :kbd:`R`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:200 ../../usage/explorer.rst:149
+#: ../../usage/atomsviewer.rst:200 ../../usage/explorer.rst:150
 #: ../../usage/grandproject.rst:124
 msgid ":kbd:`F2`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:151
+#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:152
 msgid "切り取り"
 msgstr "Cut"
 
-#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:151
+#: ../../usage/atomsviewer.rst:202 ../../usage/explorer.rst:152
 msgid ":kbd:`Ctrl` + :kbd:`X`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:153
+#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:154
 #: ../../usage/grandproject.rst:118
 msgid "コピー"
 msgstr "Copy"
 
-#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:153
+#: ../../usage/atomsviewer.rst:204 ../../usage/explorer.rst:154
 #: ../../usage/grandproject.rst:118
 msgid ":kbd:`Ctrl` + :kbd:`C`"
 msgstr ""
@@ -427,24 +437,24 @@ msgstr ""
 msgid "貼り付け\\ `*`:sup:"
 msgstr "Paste\\ `*`:sup:"
 
-#: ../../usage/atomsviewer.rst:206 ../../usage/explorer.rst:155
+#: ../../usage/atomsviewer.rst:206 ../../usage/explorer.rst:156
 #: ../../usage/grandproject.rst:120
 msgid ":kbd:`Ctrl` + :kbd:`V`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:172
+#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:169
 msgid "アンドゥ（直前の操作の取り消し）"
 msgstr "Undo"
 
-#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:172
+#: ../../usage/atomsviewer.rst:208 ../../usage/inputeditorlammps.rst:169
 msgid ":kbd:`Ctrl` + :kbd:`Z`"
 msgstr ""
 
-#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:174
+#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:171
 msgid "リドゥ（取り消した操作のやり直し）"
 msgstr "Redo"
 
-#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:174
+#: ../../usage/atomsviewer.rst:210 ../../usage/inputeditorlammps.rst:171
 msgid ":kbd:`Ctrl` + :kbd:`Shift` + :kbd:`Z`"
 msgstr ""
 
@@ -544,34 +554,32 @@ msgstr ""
 "or the hostname for remote execution (calculate on another computer)."
 
 #: ../../usage/calculation.rst:17
-msgid "リモート実行のホスト・キューは、事前に設定画面から追加してください。"
-msgstr ""
-"The host and queue for remote execution should be added from the "
-"configuration screen beforehand."
+msgid "リモート実行のホスト・キューは、事前に設定画面から追加してください（\\ :doc:`sshserver`\\ ）。"
+msgstr "The host and queue for remote execution should be added from the configuration screen beforehand (:doc:`sshserver`)."
 
-#: ../../usage/calculation.rst:24
+#: ../../usage/calculation.rst:19
 msgid "Queue Type"
 msgstr ""
 
-#: ../../usage/calculation.rst:25
+#: ../../usage/calculation.rst:20
 msgid "（リモート実行時のみ）使用するキューを選択します。"
 msgstr "(Remote execution only) specify the queue to use."
 
-#: ../../usage/calculation.rst:27
+#: ../../usage/calculation.rst:22
 msgid "#Processes"
 msgstr ""
 
-#: ../../usage/calculation.rst:28
+#: ../../usage/calculation.rst:23
 msgid "#Threads"
 msgstr ""
 
-#: ../../usage/calculation.rst:29
+#: ../../usage/calculation.rst:24
 msgid "（ローカル実行時のみ）並列計算を行う場合、並列数を設定します。"
 msgstr ""
 "(Local execution only) If you'd like to perform a parallel calculation, "
 "set the parallel number."
 
-#: ../../usage/calculation.rst:33
+#: ../../usage/calculation.rst:28
 msgid ""
 ":guilabel:`#Threads` は1プロセスあたりのスレッド数です。(\\ :guilabel:`#Processes` "
 ":math:`\\times` :guilabel:`#Threads`\\ ) のスレッドが生成されて計算を実行します。"
@@ -580,7 +588,7 @@ msgstr ""
 ":guilabel:`#Processes` :math:`\\times` :guilabel:`#Threads`\\ ) threads "
 "are created to perform the computation."
 
-#: ../../usage/calculation.rst:35
+#: ../../usage/calculation.rst:30
 msgid ""
 "例えば12コアCPUのマシンの場合、MPI並列のみを使う場合は :guilabel:`#Processes` = 12, "
 ":guilabel:`#Threads` = 1、MPI並列とOpenMP並列を併用する場合（ハイブリッド並列）は "
@@ -593,21 +601,21 @@ msgstr ""
 "parallel and OpenMP parallel (hybrid parallel). The optimal combination "
 "depends on the machine environment."
 
-#: ../../usage/calculation.rst:37
+#: ../../usage/calculation.rst:32
 msgid "Project"
 msgstr "Project"
 
-#: ../../usage/calculation.rst:38
+#: ../../usage/calculation.rst:33
 msgid "プロジェクトが保存されていない場合は、 :guilabel:`Save Project` ボタンをクリックして保存してから計算を実行してください。"
 msgstr ""
 "If the project is not saved, click :guilabel:`Save Project` button here "
 "before running the calculation."
 
-#: ../../usage/calculation.rst:40
+#: ../../usage/calculation.rst:35
 msgid "設定が終わったら、 :guilabel:`OK` をクリックしてください。"
 msgstr "When the setting is completed, click :guilabel:`OK` ."
 
-#: ../../usage/calculation.rst:42
+#: ../../usage/calculation.rst:37
 msgid ""
 "ここで、LAMMPS実行時には入力ファイル、リモート実行時にはジョブスクリプトの内容を確認する画面がそれぞれ表示されます。必要に応じてこの場で内容を編集することもできます（変更は今回の実行に限り適用され、プロジェクトやサーバー設定には反映されません）。"
 " :guilabel:`OK` をクリックすると計算が実行されます。"
@@ -618,7 +626,7 @@ msgstr ""
 "are applied only to this run and are not reflected in the project / "
 "server settings)."
 
-#: ../../usage/calculation.rst:44
+#: ../../usage/calculation.rst:39
 msgid ""
 "LAMMPSの入力ファイル確認画面は表示しない設定にできます。画面左上のアイコン |mainmenuicon| から "
 ":menuselection:`Properties --> LAMMPS` を開き、 :guilabel:`Input File Editor`"
@@ -628,26 +636,26 @@ msgstr ""
 ":menuselection:`Properties --> LAMMPS` from the top left icon "
 "|mainmenuicon| and toggle the :guilabel:`Input File Editor` setting."
 
-#: ../../usage/calculation.rst:48 ../../usage/gnnp.rst:235
-#: ../../usage/initial.rst:65 ../../usage/inputeditorlammps.rst:187
+#: ../../usage/calculation.rst:43 ../../usage/gnnp.rst:235
+#: ../../usage/initial.rst:65 ../../usage/inputeditorlammps.rst:184
 #: ../../usage/inputeditorqe.rst:36 ../../usage/inputeditortb3.rst:52
-#: ../../usage/jupyter.rst:46 ../../usage/modeler.rst:258
-#: ../../usage/result.rst:60 ../../usage/sshserver.rst:9
+#: ../../usage/jupyter.rst:48 ../../usage/modeler.rst:258
+#: ../../usage/result.rst:55 ../../usage/sshserver.rst:9
 msgid "mainmenuicon"
 msgstr ""
 
-#: ../../usage/calculation.rst:46
+#: ../../usage/calculation.rst:41
 msgid "リモート実行時には、自動的に計算エンジンの実行ファイルをサーバーに転送して実行します。事前にサーバーに計算エンジンをインストールしておく必要はありません。"
 msgstr ""
 "When you use remote execution, the calculation engine executable files "
 "are automatically transferred to the server in advance. There is no need "
 "to install the calculation engine on the server."
 
-#: ../../usage/calculation.rst:53
+#: ../../usage/calculation.rst:48
 msgid "計算ジョブ管理"
 msgstr "Managing calculation job"
 
-#: ../../usage/calculation.rst:55
+#: ../../usage/calculation.rst:50
 msgid ""
 "実行中・実行待機中の計算ジョブは、エクスプローラーの :guilabel:`Calculating` "
 "に一覧表示されます。各計算ジョブは3Dモデルのアイコンで表示され、左上には計算エンジン、右下には計算の種類を示すラベルが表示されています。リモート実行ジョブには右上に雲のアイコン"
@@ -659,11 +667,11 @@ msgstr ""
 "on the lower right. Remote jobs appear with a cloud icon |cloud| in the "
 "upper right corner."
 
-#: ../../usage/calculation.rst:63
+#: ../../usage/calculation.rst:58
 msgid "cloud"
 msgstr ""
 
-#: ../../usage/calculation.rst:57
+#: ../../usage/calculation.rst:52
 msgid ""
 "ローカル実行ジョブは1つずつ順に実行されます。右下のラベルの色は計算ジョブの状態を示しており、赤色が実行中、黄色が実行待機中です。ジョブが終了すると、ラベルが緑色になり、"
 " Calculating から消えます。実行前にキャンセルされたリモート実行ジョブは、ラベルが灰色になります。"
@@ -674,7 +682,7 @@ msgstr ""
 "the icon disappears from :guilabel:`Calculating`\\ . The label of the "
 "remote job that is canceled before execution turns gray."
 
-#: ../../usage/calculation.rst:61
+#: ../../usage/calculation.rst:56
 msgid ""
 "実行中・実行待機中の計算ジョブを中止するには、アイコンを右クリックして :guilabel:`Delete jobs` "
 "をクリックするか、プロジェクト画面を開き、画面右側のパネルの :guilabel:`Stop Calculation` "
@@ -687,17 +695,17 @@ msgstr ""
 "view is not displayed, first click :guilabel:`Result` from the menu "
 "|projectmenuicon| at the lower left.)"
 
-#: ../../usage/calculation.rst:68
+#: ../../usage/calculation.rst:63
 msgid "ローカルジョブマネージャー"
 msgstr "Local Job Manager"
 
-#: ../../usage/calculation.rst:70
+#: ../../usage/calculation.rst:65
 msgid "ローカル実行ジョブは、NanoLaboを終了すると同時に終了します（確認が表示されます）。"
 msgstr ""
 "Local jobs are terminated when NanoLabo is terminated (confirmation is "
 "displayed)."
 
-#: ../../usage/calculation.rst:72
+#: ../../usage/calculation.rst:67
 msgid ""
 "Linuxの場合は、 :guilabel:`Job Manager` "
 "を使うことにより、ジョブをNanoLaboから切り離して実行し、NanoLaboを終了しても計算が続くようにすることができます。"
@@ -706,7 +714,7 @@ msgstr ""
 "separately from NanoLabo and continue the calculation even after NanoLabo"
 " is closed."
 
-#: ../../usage/calculation.rst:74
+#: ../../usage/calculation.rst:69
 msgid ""
 "画面左上のアイコン |mainmenuicon| から :menuselection:`Job Manager` を開き、 "
 ":guilabel:`Job Manager` をRawに設定してください。 :guilabel:`Job Queue` の |add| "
@@ -718,14 +726,14 @@ msgstr ""
 "environment variables required for execution (if any) in :guilabel:`Job "
 "Script` ."
 
-#: ../../usage/calculation.rst:82 ../../usage/explorer.rst:43
-#: ../../usage/inputeditorlammps.rst:219 ../../usage/inputeditorqe.rst:6
-#: ../../usage/modeler.rst:328 ../../usage/result.rst:75
+#: ../../usage/calculation.rst:77 ../../usage/explorer.rst:43
+#: ../../usage/inputeditorlammps.rst:216 ../../usage/inputeditorqe.rst:6
+#: ../../usage/modeler.rst:328 ../../usage/result.rst:70
 #: ../../usage/resultpdos.rst:35 ../../usage/sshserver.rst:21
 msgid "add"
 msgstr ""
 
-#: ../../usage/calculation.rst:76
+#: ../../usage/calculation.rst:71
 msgid ""
 "また、ローカルでジョブ管理システムをお使いの場合は、 :guilabel:`Job Manager` "
 "をPBS、SLURM、PJMに設定することでローカルにジョブ投入をすることもできます。"
@@ -734,7 +742,7 @@ msgstr ""
 "also set :guilabel:`Job Manager` to PBS, SLURM or PJM to post jobs to the"
 " local machine."
 
-#: ../../usage/calculation.rst:78
+#: ../../usage/calculation.rst:73
 msgid ""
 "実行時には、 :guilabel:`Host Name` はlocalhostにして、 :guilabel:`Queue Type` "
 "で追加したキュー名を指定してください。"
@@ -742,17 +750,17 @@ msgstr ""
 "When running, set :guilabel:`Host Name` to localhost, and specify the "
 "queue name you added in :guilabel:`Queue Type` ."
 
-#: ../../usage/calculation.rst:80
+#: ../../usage/calculation.rst:75
 msgid ":guilabel:`Job Manager` をBuild-inに戻すと、ジョブをNanoLabo上で実行する設定に戻ります。"
 msgstr ""
 "Set :guilabel:`Job Manager` back to Build-in to undo the setting and run "
 "jobs on NanoLabo."
 
-#: ../../usage/calculation.rst:87
+#: ../../usage/calculation.rst:82
 msgid "GPU使用の設定"
 msgstr "Configuration to use GPU"
 
-#: ../../usage/calculation.rst:89
+#: ../../usage/calculation.rst:84
 msgid ""
 "LinuxマシンでGPUが搭載されている場合、Advance/NeuralMD関連の計算をGPUを使ってより高速に実行することができます。対応しているのは、Advance/NeuralMDを使ったニューラルネットワーク力場の学習（Advance/NeuralMD"
 " Pro版のライセンスが必要）、およびNeuralMD力場を使ったLAMMPSによる分子動力学計算です。"
@@ -763,7 +771,7 @@ msgstr ""
 " (an Advance/NeuralMD Pro edition license is required) and molecular "
 "dynamics calculations with the NeuralMD force field using LAMMPS."
 
-#: ../../usage/calculation.rst:91
+#: ../../usage/calculation.rst:86
 msgid ""
 "画面左上のアイコン |mainmenuicon| から :menuselection:`Properties --> "
 "Advance/NeuralMD` を開き、 :guilabel:`Number of GPUs` "
@@ -773,7 +781,7 @@ msgstr ""
 "screen, and open :menuselection:`Properties --> Advance/NeuralMD` and set"
 " :guilabel:`Number of GPUs`\\ . To not use the GPU, set it to 0."
 
-#: ../../usage/calculation.rst:95 ../../usage/grandproject.rst:228
+#: ../../usage/calculation.rst:90 ../../usage/grandproject.rst:225
 #: ../../usage/inputeditorlammps.rst:55 ../../usage/slhmc.rst:96
 #: ../../usage/sshserver.rst:109
 msgid ""
@@ -784,7 +792,7 @@ msgstr ""
 "11.4.4 is being　utilized, a driver version of 470.82.01 or later is "
 "necessary."
 
-#: ../../usage/calculation.rst:97 ../../usage/sshserver.rst:110
+#: ../../usage/calculation.rst:92 ../../usage/sshserver.rst:110
 msgid "ここでの設定はAdvance/NeuralMD関連の計算にのみ適用されます。それ以外のグラフニューラルネットワーク力場のGPU使用の設定とは独立しています。これらのGPU使用についてはそれぞれの環境設定方法を参照してください。"
 msgstr ""
 "These settings apply only to Advance/NeuralMD related calculations. They "
@@ -792,11 +800,11 @@ msgstr ""
 "force fields. Please refer to their respective environment configuration "
 "methods for information on their GPU usage."
 
-#: ../../usage/calculation.rst:102
+#: ../../usage/calculation.rst:97
 msgid "計算がうまくいかない場合"
 msgstr "Troubleshooting"
 
-#: ../../usage/calculation.rst:104
+#: ../../usage/calculation.rst:99
 msgid ""
 "計算が正常に実行できなかった場合、 :guilabel:`Error` "
 "ウィンドウが表示されます。エラーの内容を確認するには、プロジェクト画面を開き、 :guilabel:`CRASH` や "
@@ -809,15 +817,15 @@ msgstr ""
 "shown, first click :guilabel:`Result` on the menu |projectmenuicon| in "
 "the lower left.)"
 
-#: ../../usage/calculation.rst:109
+#: ../../usage/calculation.rst:104
 msgid "よくある設定ミス"
 msgstr "Common configuration mistakes"
 
-#: ../../usage/calculation.rst:111
+#: ../../usage/calculation.rst:106
 msgid "過剰なプロセス数"
 msgstr "Excessive number of processes"
 
-#: ../../usage/calculation.rst:113
+#: ../../usage/calculation.rst:108
 msgid "計算の種類により、MPI並列（プロセス並列）数には上限があります。一般に計算対象のモデルサイズが小さいほど並列化の上限は小さくなり、並列数を大きく設定しすぎるとエラー終了するなどの問題が生じます。"
 msgstr ""
 "The number of MPI parallels (process parallels) that can be utilized is "
@@ -826,7 +834,7 @@ msgstr ""
 "the limit for parallelization is set. Setting the parallel number too "
 "high may result in errors and other operational issues."
 
-#: ../../usage/calculation.rst:115
+#: ../../usage/calculation.rst:110
 msgid ""
 "プロセス数は、ローカル実行時は :guilabel:`#Processes` 、リモート実行時は ``mpirun`` "
 "コマンドの引数等で設定します。"
@@ -835,11 +843,11 @@ msgstr ""
 ":guilabel:`#Processes` . For remote execution, it is through the "
 "arguments provided to the ``mpirun`` command or similar commands."
 
-#: ../../usage/calculation.rst:117
+#: ../../usage/calculation.rst:112
 msgid "過剰なスレッド数"
 msgstr "Excessive number of threads"
 
-#: ../../usage/calculation.rst:119
+#: ../../usage/calculation.rst:114
 msgid "スレッド数は通常、1プロセスあたりの数で指定します。MPI並列（プロセス並列）とOpenMP並列（スレッド並列）を併用する場合、スレッドの総数はプロセス並列数×スレッド並列数となり、この数がCPUコア数を超えると、計算が著しく遅くなったり、エラー終了するなどの問題が生じます。"
 msgstr ""
 "The number of threads is typically specified per process. When using MPI "
@@ -850,7 +858,7 @@ msgstr ""
 "computational slowdowns or even errors, due to overloading the system's "
 "processing capabilities."
 
-#: ../../usage/calculation.rst:121
+#: ../../usage/calculation.rst:116
 msgid ""
 "スレッド数は、ローカル実行時は :guilabel:`#Threads` 、リモート実行時は環境変数 "
 ":envvar:`OMP_NUM_THREADS` "
@@ -864,11 +872,11 @@ msgstr ""
 "values, which might unintentionally result in an excessive number of "
 "threads being used."
 
-#: ../../usage/calculation.rst:126
+#: ../../usage/calculation.rst:121
 msgid "ファイアウォールの設定"
 msgstr "Firewall configuration"
 
-#: ../../usage/calculation.rst:128
+#: ../../usage/calculation.rst:123
 msgid "Windowsで、実行時にファイアウォールの警告が表示される場合があります。これはMPIライブラリが受信の待ち受けを行うためです。「アクセスを許可する」か、または計算エンジンの実行ファイルをあらかじめファイアウォールの例外に追加しておくことで、警告が表示されなくなります。"
 msgstr ""
 "Firewall warnings may appear on Windows when running the calculation. "
@@ -1002,7 +1010,7 @@ msgstr ""
 msgid "fwd"
 msgstr ""
 
-#: ../../usage/explorer.rst:54 ../../usage/inputeditor.rst:53
+#: ../../usage/explorer.rst:54 ../../usage/inputeditor.rst:46
 msgid "up"
 msgstr ""
 
@@ -1142,60 +1150,60 @@ msgstr ""
 msgid "`Advance/NeuralMD メトロポリス法設定ファイル <metro_link_>`_"
 msgstr "`Advance/NeuralMD Metropolis method configuration file <metro_link_en_>`_"
 
-#: ../../usage/explorer.rst:116
+#: ../../usage/explorer.rst:117
 msgid "以下の各方法でファイルを開くことができます。"
 msgstr "You can open files by any of the following methods:"
 
-#: ../../usage/explorer.rst:118
+#: ../../usage/explorer.rst:119
 msgid "エクスプローラーでファイルのあるフォルダに移動し、ファイルをダブルクリックする"
 msgstr ""
 "in explorer, navigate to the folder containing the file and double-click "
 "the file"
 
-#: ../../usage/explorer.rst:119
+#: ../../usage/explorer.rst:120
 msgid "NanoLaboの画面上にファイルをドラッグ＆ドロップする"
 msgstr "drag & drop the file onto the NanoLabo window"
 
-#: ../../usage/explorer.rst:120
+#: ../../usage/explorer.rst:121
 msgid "NanoLaboの起動アイコンにファイルをドラッグ＆ドロップする"
 msgstr "drag & drop the file onto the NanoLabo launch icon"
 
-#: ../../usage/explorer.rst:121
+#: ../../usage/explorer.rst:122
 msgid "NanoLaboの実行ファイルに引数として渡し、実行する"
 msgstr "pass the file as an argument to the NanoLabo executable"
 
-#: ../../usage/explorer.rst:126
+#: ../../usage/explorer.rst:127
 msgid "項目の操作"
 msgstr "Items manipulation"
 
-#: ../../usage/explorer.rst:128
+#: ../../usage/explorer.rst:129
 msgid "表示領域のプロジェクトや構造情報ファイルは、右クリックメニューからコピー・リネーム等の操作ができます。"
 msgstr ""
 "You can perform various actions (copying, renaming etc.) on projects or "
 "structure configuration files in the display area by using the right-"
 "click menu."
 
-#: ../../usage/explorer.rst:141
+#: ../../usage/explorer.rst:142
 msgid "開く"
 msgstr "Open"
 
-#: ../../usage/explorer.rst:141
+#: ../../usage/explorer.rst:142
 msgid ":kbd:`Enter`"
 msgstr ""
 
-#: ../../usage/explorer.rst:149 ../../usage/grandproject.rst:124
+#: ../../usage/explorer.rst:150 ../../usage/grandproject.rst:124
 msgid "リネーム"
 msgstr "Rename"
 
-#: ../../usage/explorer.rst:155 ../../usage/grandproject.rst:120
+#: ../../usage/explorer.rst:156 ../../usage/grandproject.rst:120
 msgid "貼り付け"
 msgstr "Paste"
 
-#: ../../usage/explorer.rst:157
+#: ../../usage/explorer.rst:158
 msgid "インクリメンタル検索"
 msgstr "Incremental search"
 
-#: ../../usage/explorer.rst:157
+#: ../../usage/explorer.rst:158
 msgid "検索文字列"
 msgstr "search string"
 
@@ -2349,10 +2357,6 @@ msgstr ""
 msgid "set PYTHONHOME=(condaのインストール先)/envs/(仮想環境名)"
 msgstr "set PYTHONHOME=(conda installation destination)/envs/(environment name)"
 
-#: ../../usage/grandproject.rst:170
-msgid "メトロポリス法の使い方"
-msgstr "How to use Metropolis method"
-
 #: ../../usage/grandproject.rst:5
 msgid "グランドプロジェクト（NeuralMD連携）"
 msgstr "Grand-project (cooperation with NeuralMD)"
@@ -2611,7 +2615,7 @@ msgid "カラム上部の |remove| でも削除ができます。"
 msgstr "Alternstively, the column can be removed by |remove| at the top."
 
 #: ../../usage/grandproject.rst:135 ../../usage/inputeditorqe.rst:9
-#: ../../usage/modeler.rst:329 ../../usage/result.rst:76
+#: ../../usage/modeler.rst:329 ../../usage/result.rst:71
 #: ../../usage/sshserver.rst:81
 msgid "remove"
 msgstr ""
@@ -2745,17 +2749,21 @@ msgstr ""
 "configure the settings, and initiate the calculation by selecting "
 ":guilabel:`Run` from the lower left menu."
 
-#: ../../usage/grandproject.rst:175
+#: ../../usage/grandproject.rst:170
+msgid "メトロポリス法の使い方は\\ :doc:`metro`\\ を参照してください。"
+msgstr "For how to use the Metropolis method, see :doc:`metro`."
+
+#: ../../usage/grandproject.rst:172
 msgid ":guilabel:`Generate Geometries` をクリックすると、指定した設定でランダム構造を生成（抽出）します。"
 msgstr ""
 "Click on :guilabel:`Generate Geometries` to generate (or extract) random "
 "geometries using specified settings."
 
-#: ../../usage/grandproject.rst:177
+#: ../../usage/grandproject.rst:174
 msgid "Self-Learning Hybrid MC"
 msgstr ""
 
-#: ../../usage/grandproject.rst:178
+#: ../../usage/grandproject.rst:175
 msgid ""
 "自己学習ハイブリッドモンテカルロ法(SLHMC)を実行し、その過程で生成された構造を使います。 :guilabel:`Edit SLHMC "
 "Input` のボタンをクリックするとSLHMCの設定画面が開きます。設定を行ったらタブを閉じて戻り、 :guilabel:`Run` "
@@ -2768,7 +2776,7 @@ msgstr ""
 "screen. Then, start the calculation by clicking the :guilabel:`Run` "
 "button."
 
-#: ../../usage/grandproject.rst:180
+#: ../../usage/grandproject.rst:177
 msgid ""
 "`SLHMCの設定項目詳細（NeuralMDマニュアル） <https://neuralmd-"
 "doc.readthedocs.io/ja/latest/slhmc/prop.html>`_"
@@ -2776,40 +2784,40 @@ msgstr ""
 "`SLHMC setting details (NeuralMD manual) <https://neuralmd-"
 "doc.readthedocs.io/en/latest/slhmc/prop.html>`_"
 
-#: ../../usage/grandproject.rst:181
+#: ../../usage/grandproject.rst:178
 msgid "ここでのSLHMC設定画面のデフォルトパラメーターは構造生成を目的としたものであるため、力場生成時とは異なるものになっています。"
 msgstr ""
 "The default parameters on the SLHMC settings screen are intended for "
 "generating the structures, and thus, they differ from those used for "
 "generating the force field."
 
-#: ../../usage/grandproject.rst:182
+#: ../../usage/grandproject.rst:179
 msgid "SLHMCの過程でSCF計算が行われるため、別途Quantum ESPRESSOの計算実行は必要ありません。"
 msgstr ""
 "As SCF calculations are already performed in the SLHMC process, it is not"
 " necessary to conduct separate calculation using Quantum ESPRESSO."
 
-#: ../../usage/grandproject.rst:184
+#: ../../usage/grandproject.rst:181
 msgid "座標を固定した原子がある場合、ランダム構造生成時にもその座標は固定されたままになります。"
 msgstr ""
 "If there is fixed atom(s), the coordinates remain unchanged when "
 "generating random geometries."
 
-#: ../../usage/grandproject.rst:186
+#: ../../usage/grandproject.rst:183
 msgid "Calculation of Q.E."
 msgstr ""
 
-#: ../../usage/grandproject.rst:187
+#: ../../usage/grandproject.rst:184
 msgid "生成したランダム構造に対し、SCF計算を実行します。"
 msgstr "Execute SCF calculations for the generated random geometries."
 
-#: ../../usage/grandproject.rst:189
+#: ../../usage/grandproject.rst:186
 msgid "同一のグランドプロジェクト内であっても、設定ごとに別の計算サーバーで計算を実行することもできます。"
 msgstr ""
 "Calculations for different configurations within the same grand project "
 "can be performed on separate servers."
 
-#: ../../usage/grandproject.rst:191
+#: ../../usage/grandproject.rst:188
 msgid ""
 "Result画面では、計算の状況を確認できます。ダウンロードボタン |granddownload| "
 "をクリックすると計算サーバーから結果一式をダウンロードし、進捗を更新します（負荷を抑えるため、自動的には更新されません）。 "
@@ -2821,11 +2829,11 @@ msgstr ""
 "excessive load). The outcomes of completed calculations are summarized "
 "under :guilabel:`Energy` and :guilabel:`Force`\\ ."
 
-#: ../../usage/grandproject.rst:197
+#: ../../usage/grandproject.rst:194
 msgid "granddownload"
 msgstr ""
 
-#: ../../usage/grandproject.rst:193
+#: ../../usage/grandproject.rst:190
 msgid ""
 "ダウンロード抑止ボタン |grandavoiddownload| "
 "をクリックして有効にしておくと、教師データを集計するときに自動的にダウンロードを行わないようになります。"
@@ -2833,15 +2841,15 @@ msgstr ""
 "Click and activate the |grandavoiddownload| button to prevent automatic "
 "download when gathering training data."
 
-#: ../../usage/grandproject.rst:198
+#: ../../usage/grandproject.rst:195
 msgid "grandavoiddownload"
 msgstr ""
 
-#: ../../usage/grandproject.rst:203
+#: ../../usage/grandproject.rst:200
 msgid "ニューラルネットワークの学習・テスト"
 msgstr "Training / testing neural network"
 
-#: ../../usage/grandproject.rst:205
+#: ../../usage/grandproject.rst:202
 msgid ""
 "画面右側の :guilabel:`Training Neural Network Potential` にある :guilabel:`Start "
 "Training NNP` "
@@ -2852,13 +2860,13 @@ msgstr ""
 "calculations from the grand-project. This compiled data is then used as "
 "training data in the subsequent screen to train the neural network."
 
-#: ../../usage/grandproject.rst:207
+#: ../../usage/grandproject.rst:204
 msgid "計算サーバーで計算を実行した場合は、自動的に結果を取得し、集計します。"
 msgstr ""
 "If calculations are conducted on the server, the results are "
 "automatically retrieved and summarized."
 
-#: ../../usage/grandproject.rst:209
+#: ../../usage/grandproject.rst:206
 msgid ""
 "設定項目の詳細については、NeuralMDのドキュメントにある設定ファイルの説明 `sannp.prop <https://neuralmd-"
 "doc.readthedocs.io/ja/latest/usage/prop.html>`_ , `sannp.behler <https"
@@ -2872,7 +2880,7 @@ msgstr ""
 "doc.readthedocs.io/en/latest/usage/behler.html>`_ in the NeuralMD "
 "document."
 
-#: ../../usage/grandproject.rst:211 ../../usage/slhmc.rst:72
+#: ../../usage/grandproject.rst:208 ../../usage/slhmc.rst:72
 msgid ""
 ":guilabel:`Training w/o Force` をyesにすると、力の損失関数の係数 ``coefForce`` "
 "が0になり、エネルギーだけを使って学習します。"
@@ -2881,13 +2889,13 @@ msgstr ""
 "the loss function is set to 0, and only energy is utilized for the "
 "training."
 
-#: ../../usage/grandproject.rst:215
+#: ../../usage/grandproject.rst:212
 msgid "設定後、左下メニューの :guilabel:`Run` から学習（最適化）を実行します。"
 msgstr ""
 "After completing the settings, initiate the training (optimization) "
 "process by selecting :guilabel:`Run` in the lower left menu."
 
-#: ../../usage/grandproject.rst:217 ../../usage/slhmc.rst:85
+#: ../../usage/grandproject.rst:214 ../../usage/slhmc.rst:85
 msgid ""
 "Windows版NeuralMDは現在MPI並列に対応していないため、Windowsでローカル実行する場合は "
 ":guilabel:`#Processes` を1に設定してください。OpenMP並列は使用可能です。"
@@ -2896,13 +2904,13 @@ msgstr ""
 "Windows version of NeuralMD does not currently support MPI parallelism. "
 "OpenMP parallelism is available."
 
-#: ../../usage/grandproject.rst:221
+#: ../../usage/grandproject.rst:218
 msgid "Advance/NeuralMD Pro版をお使いの場合、GPUを使って計算を高速化することができます。"
 msgstr ""
 "You can enhance calculation speed by utilizing a GPU if you are using the"
 " Advance/NeuralMD Pro edition."
 
-#: ../../usage/grandproject.rst:223 ../../usage/inputeditorlammps.rst:50
+#: ../../usage/grandproject.rst:220 ../../usage/inputeditorlammps.rst:50
 #: ../../usage/slhmc.rst:91
 msgid ""
 "（Linuxのみ）ローカルで実行する場合、 :menuselection:`メインメニュー --> Properties --> "
@@ -2915,32 +2923,32 @@ msgstr ""
 "multiple GPUs are utilized, MPI parallel processes are evenly distributed"
 " across the GPUs."
 
-#: ../../usage/grandproject.rst:224 ../../usage/inputeditorlammps.rst:51
+#: ../../usage/grandproject.rst:221 ../../usage/inputeditorlammps.rst:51
 #: ../../usage/slhmc.rst:92
 msgid "リモートで実行する場合、\\ :doc:`SSHサーバーの設定<sshserver>`\\ で使用するキューのGPU設定を有効にしてください。"
 msgstr ""
 "To execute calculations remotely, enable the GPU setting in the queue of "
 "the :doc:`ssh server setting <sshserver>`\\ ."
 
-#: ../../usage/grandproject.rst:229 ../../usage/slhmc.rst:97
+#: ../../usage/grandproject.rst:226 ../../usage/slhmc.rst:97
 msgid "元素数が5以上の場合は、重み付き対称関数を使う（\\ :guilabel:`Element Weight`\\ をyesに設定する）必要があります。"
 msgstr ""
 "If the system contains five or more elements, the weighted symmetry "
 "function must be used (set :guilabel:`Element Weight` to yes)."
 
-#: ../../usage/grandproject.rst:231
+#: ../../usage/grandproject.rst:228
 msgid "実行後、タブに戻るとResult画面が表示され、計算の状況を確認できます。"
 msgstr ""
 "After executing the calculation, return to the tab to display the Result "
 "screen and check the status of the calculation."
 
-#: ../../usage/grandproject.rst:233
+#: ../../usage/grandproject.rst:230
 msgid ":guilabel:`RMSE` ボタンで収束の様子が確認できます。"
 msgstr ""
 "The status of convergence can be monitored by clicking the "
 ":guilabel:`RMSE` button. "
 
-#: ../../usage/grandproject.rst:234
+#: ../../usage/grandproject.rst:231
 msgid ""
 ":guilabel:`Classical Potential` （|Delta|-NNP法）を有効にした場合、 :guilabel:`LJ-"
 "like.pot` で古典力場の形状を確認できます。"
@@ -2949,13 +2957,13 @@ msgstr ""
 "you can view the form of the classical potential in the :guilabel:`LJ-"
 "like.pot`\\ ."
 
-#: ../../usage/grandproject.rst:236
+#: ../../usage/grandproject.rst:233
 msgid ":guilabel:`force-field` をクリックすると、学習したニューラルネットワークをLAMMPSの力場ファイルとして保存できます。"
 msgstr ""
 "Click :guilabel:`force-field` to save the trained neural network as a "
 "force field file compatible with LAMMPS."
 
-#: ../../usage/grandproject.rst:238 ../../usage/slhmc.rst:103
+#: ../../usage/grandproject.rst:235 ../../usage/slhmc.rst:103
 msgid ""
 "作成した力場ファイルを使って分子動力学計算を行うには、LAMMPSのプロジェクトの :guilabel:`Force-Field` 設定画面で "
 ":guilabel:`Type of Force Field` をNeuralMDまたはNeuralMD with Chargeに設定して、 "
@@ -2967,7 +2975,7 @@ msgstr ""
 " screen, and select the created force field file in :guilabel:`Potential "
 "File`\\ ."
 
-#: ../../usage/grandproject.rst:242
+#: ../../usage/grandproject.rst:239
 msgid ""
 "また、既にニューラルネットワークの学習を行ったグランドプロジェクトで :guilabel:`Testing Neural Network "
 "Potential` にある :guilabel:`Start Testing NNP` "
@@ -2980,11 +2988,11 @@ msgstr ""
 "Neural Network Potential`\\ . The results can be reviewed by clicking the"
 " :guilabel:`Tested` button on the Result screen."
 
-#: ../../usage/grandproject.rst:251
+#: ../../usage/grandproject.rst:248
 msgid "教師データ・テストデータのインポート"
 msgstr "Importing training data / testing data"
 
-#: ../../usage/grandproject.rst:253
+#: ../../usage/grandproject.rst:250
 msgid ""
 "既に計算済みの教師データ( :file:`sannp.train` )・テストデータ( :file:`sannp.test` "
 ")をグランドプロジェクトにインポートするには、画面右側の :guilabel:`Open Project of NNP` "
@@ -3000,11 +3008,11 @@ msgstr ""
 "appear, giving you the option to either replace the data in the grand-"
 "project or keep the existing data and append the new data to it."
 
-#: ../../usage/grandproject.rst:258
+#: ../../usage/grandproject.rst:255
 msgid "教師データの分割"
 msgstr "Splitting training data"
 
-#: ../../usage/grandproject.rst:260
+#: ../../usage/grandproject.rst:257
 msgid ""
 "グランドプロジェクトにある教師データを分割し、一部をテストデータにすることができます。NNPの設定画面で左下メニューの "
 ":guilabel:`Split TRAIN-data` "
@@ -3325,14 +3333,6 @@ msgstr "Close NanoLabo"
 msgid ":kbd:`Ctrl` + :kbd:`Q`"
 msgstr ""
 
-#: ../../usage/inputeditor.rst:33
-msgid "Quantum ESPRESSO"
-msgstr ""
-
-#: ../../usage/inputeditor.rst:33
-msgid "LAMMPS"
-msgstr ""
-
 #: ../../usage/inputeditor.rst:5
 msgid "入力ファイルエディター"
 msgstr "Input File Editor"
@@ -3348,7 +3348,7 @@ msgstr ""
 "in the lower right corner. Then, set the required values by referring to "
 "the calculation engine manual."
 
-#: ../../usage/inputeditor.rst:17 ../../usage/inputeditorlammps.rst:117
+#: ../../usage/inputeditor.rst:17 ../../usage/inputeditorlammps.rst:114
 #: ../../usage/inputeditorqe.rst:3 ../../usage/project.rst:24
 msgid "editormenuicon"
 msgstr ""
@@ -3410,17 +3410,14 @@ msgstr ""
 "domain` option in the menu to extend the range of values."
 
 #: ../../usage/inputeditor.rst:31
-msgid "いくつかの設定画面については補足説明がありますので、以下のリンクよりご覧ください。"
-msgstr ""
-"There are additional explanatory notes available for certain setting "
-"views. You can access these supplemental descriptions through the "
-"following links."
+msgid "計算エンジンごとの設定画面の補足説明や、事前の準備が必要な機能については、\\ :doc:`/engines`\\ をご覧ください。"
+msgstr "For supplementary explanations of the settings screens of each calculation engine, and features that require preparation in advance, see :doc:`/engines`."
 
-#: ../../usage/inputeditor.rst:43
+#: ../../usage/inputeditor.rst:36
 msgid "内蔵テキストエディタ―"
 msgstr "Built-in text editor"
 
-#: ../../usage/inputeditor.rst:45
+#: ../../usage/inputeditor.rst:38
 msgid ""
 "左下のメニュー |projectmenuicon| から :guilabel:`Input-file` "
 "を開くと、作成される入力ファイルの内容を内蔵テキストエディタ―で確認することができます。"
@@ -3428,17 +3425,17 @@ msgstr ""
 "Open the :guilabel:`Input-file` from the menu on the lower left to review"
 " the input file in text format that will created."
 
-#: ../../usage/inputeditor.rst:47
+#: ../../usage/inputeditor.rst:40
 msgid "画面右側のパネルで変更した設定項目は、再読み込みボタン |reloadac| をクリックすることでテキストエディタ―側に反映されます。"
 msgstr ""
 "Click the reload button |reloadac| to update the modified items from the "
 "right-side panel in the text editor."
 
-#: ../../usage/inputeditor.rst:52
+#: ../../usage/inputeditor.rst:45
 msgid "reloadac"
 msgstr ""
 
-#: ../../usage/inputeditor.rst:49
+#: ../../usage/inputeditor.rst:42
 msgid ""
 "また、テキストエディタ―で入力ファイルの内容を直接変更することもできます。変更した内容は、上矢印ボタン |up| "
 "をクリックすることで画面右側のパネルに反映されます。"
@@ -3447,7 +3444,7 @@ msgstr ""
 "text editor. Click the up arrow button |up| to apply the changes to the "
 "right-side panel."
 
-#: ../../usage/inputeditor.rst:56
+#: ../../usage/inputeditor.rst:49
 msgid ""
 "テキストエディターの内容は、実際の入力ファイルを開いているわけではなく、設定項目から生成された一時的なものです。 "
 "上矢印ボタンをクリックしてから保存をすることで、実際の入力ファイルに反映されます。 "
@@ -3459,17 +3456,17 @@ msgstr ""
 "If you don't click the up arrow button, the text will not be reflected in"
 " the actual input file, even if you save the project."
 
-#: ../../usage/inputeditor.rst:63
+#: ../../usage/inputeditor.rst:56
 msgid "原子の固定・可動設定"
 msgstr "Let atoms fixed / mobile"
 
-#: ../../usage/inputeditor.rst:65
+#: ../../usage/inputeditor.rst:58
 msgid "構造最適化や分子動力学計算を行う際に、指定した原子の座標を固定して計算を行うための設定を行います。"
 msgstr ""
 "In structure optimization or molecular dynamics calculations, it is "
 "possible to fix coordinates of specified atoms."
 
-#: ../../usage/inputeditor.rst:67
+#: ../../usage/inputeditor.rst:60
 msgid ""
 "画面左側のビューワーで、固定したい原子を右クリックします。複数の原子を変更したい場合は :kbd:`Ctrl` + ドラッグで選択（ "
 ":kbd:`Ctrl` + 右ドラッグで選択解除）します。対象の原子がワイヤーフレーム表示に変わりますので、メニューから "
@@ -3485,7 +3482,7 @@ msgstr ""
 "To make the fixed atoms mobile again, choose :guilabel:`Let selected "
 "atoms be MOBILE` from the menu."
 
-#: ../../usage/inputeditor.rst:69
+#: ../../usage/inputeditor.rst:62
 msgid ""
 "各方向ごとの固定・可動の設定を確認・変更するには、右下のメニュー |editormenuicon| から :guilabel:`Geometry`"
 " を開き、 :guilabel:`Atoms` 内の :guilabel:`Atomic Configuration` "
@@ -3497,10 +3494,6 @@ msgstr ""
 "The fixed coordinates of atoms are displayed in blue letters. You can set"
 " fixed / mobile along X/Y/Z direction using the right-click menu of the "
 "rows of atoms."
-
-#: ../../usage/inputeditorlammps.rst:90
-msgid "Python環境の設定方法"
-msgstr "Setting up the Python environment"
 
 #: ../../usage/inputeditorlammps.rst:5
 msgid "入力ファイルエディター（LAMMPS固有の設定）"
@@ -3674,7 +3667,7 @@ msgstr ""
 "there are some limitations to this approach. Click on |info| to view the "
 "detailed description."
 
-#: ../../usage/inputeditorlammps.rst:97
+#: ../../usage/inputeditorlammps.rst:94
 msgid "info"
 msgstr ""
 
@@ -3690,7 +3683,11 @@ msgstr ""
 "Some models cannot calculate virial stress, therefore they do not support"
 " calculations in the NPT and NPH ensembles, as well as cell optimization."
 
-#: ../../usage/inputeditorlammps.rst:95
+#: ../../usage/inputeditorlammps.rst:90
+msgid "Python環境の設定方法は\\ :doc:`gnnp`\\ を参照してください。"
+msgstr "For how to set up the Python environment, see :doc:`gnnp`."
+
+#: ../../usage/inputeditorlammps.rst:92
 msgid ""
 ":guilabel:`Model` には同梱されている学習済みモデルが表示されます。また、画面左上のアイコン |mainmenuicon| から "
 ":menuselection:`Import --> Import GNNP model` でモデルをインポートできます。"
@@ -3699,11 +3696,11 @@ msgstr ""
 "also import models by selecting :menuselection:`Import --> Import GNNP "
 "model` from the icon |mainmenuicon| in the upper left of the screen."
 
-#: ../../usage/inputeditorlammps.rst:100
+#: ../../usage/inputeditorlammps.rst:97
 msgid "SevenNet"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:102
+#: ../../usage/inputeditorlammps.rst:99
 msgid ""
 "`SevenNet <https://github.com/MDIL-SNU/SevenNet>`_ "
 "として公開されている、グラフニューラルネットワークに基づく学習済みの汎用力場を使います。"
@@ -3712,11 +3709,11 @@ msgstr ""
 "network, which is publicly available as `SevenNet <https://github.com"
 "/MDIL-SNU/SevenNet>`_."
 
-#: ../../usage/inputeditorlammps.rst:104
+#: ../../usage/inputeditorlammps.rst:101
 msgid "マルチGPUに対応しており、1GPUあたり1MPIプロセスでの実行が想定されています。"
 msgstr "It supports multi-GPU, and is designed to run with 1 MPI process per GPU."
 
-#: ../../usage/inputeditorlammps.rst:106
+#: ../../usage/inputeditorlammps.rst:103
 msgid ""
 "SevenNetに対応したLAMMPSの実行ファイルはNanoLaboに同梱されておりません。リポジトリの説明に従ってリモートサーバー上に実行環境を用意し、実行ファイルを"
 " :file:`lammps_sevennet` というファイル名で用意してください。必要に応じ、\\ :guilabel:`Job "
@@ -3728,7 +3725,7 @@ msgstr ""
 "name :file:`lammps_sevennet`. If necessary, set the :envvar:`PATH` "
 "environment variable in the :guilabel:`Job Script` settings screen."
 
-#: ../../usage/inputeditorlammps.rst:108
+#: ../../usage/inputeditorlammps.rst:105
 msgid ""
 ":guilabel:`Model` にはSevenNetに同梱されている学習済みモデルが表示されます。また、画面左上のアイコン "
 "|mainmenuicon| から :menuselection:`Import --> Import SevenNet model` "
@@ -3739,11 +3736,11 @@ msgstr ""
 "|mainmenuicon| by selecting :menuselection:`Import --> Import SevenNet "
 "model`."
 
-#: ../../usage/inputeditorlammps.rst:113
+#: ../../usage/inputeditorlammps.rst:110
 msgid "Scheme（計算過程）"
 msgstr "Scheme"
 
-#: ../../usage/inputeditorlammps.rst:115
+#: ../../usage/inputeditorlammps.rst:112
 msgid ""
 "入力ファイルエディターの :guilabel:`Scheme` で計算過程の設定を行います。画面右下のメニュー |editormenuicon| "
 "から :guilabel:`Scheme` をクリックしてください。"
@@ -3752,107 +3749,107 @@ msgstr ""
 "input file editor. Click on :guilabel:`Scheme` from the menu "
 "|editormenuicon| located at the lower right."
 
-#: ../../usage/inputeditorlammps.rst:119
+#: ../../usage/inputeditorlammps.rst:116
 msgid "画面右側の :guilabel:`Setting Scheme` で計算過程のパラメーターを設定します。"
 msgstr ""
 "Set the parameters for the calculation scheme from the :guilabel:`Setting"
 " Scheme` on the right side of the screen."
 
-#: ../../usage/inputeditorlammps.rst:121
+#: ../../usage/inputeditorlammps.rst:118
 msgid "Shape of Cell: NPH、NPTにおけるセル変形の拘束条件の設定"
 msgstr ""
 "Shape of Cell: Set the constraints on cell deformation for NPH and NPT "
 "ensembles."
 
-#: ../../usage/inputeditorlammps.rst:127 ../../usage/slhmc.rst:38
+#: ../../usage/inputeditorlammps.rst:124 ../../usage/slhmc.rst:38
 msgid "Isotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:127 ../../usage/slhmc.rst:38
+#: ../../usage/inputeditorlammps.rst:124 ../../usage/slhmc.rst:38
 msgid "等方的な変形を許す"
 msgstr "Allow isotropic deformation"
 
-#: ../../usage/inputeditorlammps.rst:129 ../../usage/slhmc.rst:40
+#: ../../usage/inputeditorlammps.rst:126 ../../usage/slhmc.rst:40
 msgid "Anisotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:129 ../../usage/slhmc.rst:40
+#: ../../usage/inputeditorlammps.rst:126 ../../usage/slhmc.rst:40
 msgid "x,y,z軸方向の伸縮を許す"
 msgstr "Allow stretching along x, y, z axes"
 
-#: ../../usage/inputeditorlammps.rst:131 ../../usage/slhmc.rst:42
+#: ../../usage/inputeditorlammps.rst:128 ../../usage/slhmc.rst:42
 msgid "Triclinic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:131 ../../usage/slhmc.rst:42
+#: ../../usage/inputeditorlammps.rst:128 ../../usage/slhmc.rst:42
 msgid "任意の変形を許す"
 msgstr "Allow arbitrary deformation"
 
-#: ../../usage/inputeditorlammps.rst:133 ../../usage/slhmc.rst:44
+#: ../../usage/inputeditorlammps.rst:130 ../../usage/slhmc.rst:44
 msgid "XY Isotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:134 ../../usage/slhmc.rst:45
+#: ../../usage/inputeditorlammps.rst:131 ../../usage/slhmc.rst:45
 msgid "YZ Isotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:135 ../../usage/slhmc.rst:46
+#: ../../usage/inputeditorlammps.rst:132 ../../usage/slhmc.rst:46
 msgid "XZ Isotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:133 ../../usage/slhmc.rst:44
+#: ../../usage/inputeditorlammps.rst:130 ../../usage/slhmc.rst:44
 msgid "2つの軸方向の同じ割合での伸縮を許す"
 msgstr "Allow stretching along the 2 axes at the same ratio"
 
-#: ../../usage/inputeditorlammps.rst:137 ../../usage/slhmc.rst:48
+#: ../../usage/inputeditorlammps.rst:134 ../../usage/slhmc.rst:48
 msgid "XY Anisotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:138 ../../usage/slhmc.rst:49
+#: ../../usage/inputeditorlammps.rst:135 ../../usage/slhmc.rst:49
 msgid "YZ Anisotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:139 ../../usage/slhmc.rst:50
+#: ../../usage/inputeditorlammps.rst:136 ../../usage/slhmc.rst:50
 msgid "XZ Anisotropic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:137 ../../usage/slhmc.rst:48
+#: ../../usage/inputeditorlammps.rst:134 ../../usage/slhmc.rst:48
 msgid "2つの軸方向の伸縮を許す"
 msgstr "Allow stretching along the 2 axes"
 
-#: ../../usage/inputeditorlammps.rst:141 ../../usage/slhmc.rst:52
+#: ../../usage/inputeditorlammps.rst:138 ../../usage/slhmc.rst:52
 msgid "XY Monoclinic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:142 ../../usage/slhmc.rst:53
+#: ../../usage/inputeditorlammps.rst:139 ../../usage/slhmc.rst:53
 msgid "YZ Monoclinic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:143 ../../usage/slhmc.rst:54
+#: ../../usage/inputeditorlammps.rst:140 ../../usage/slhmc.rst:54
 msgid "XZ Monoclinic"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:141 ../../usage/slhmc.rst:52
+#: ../../usage/inputeditorlammps.rst:138 ../../usage/slhmc.rst:52
 msgid "2つの軸を含む面内の任意の変形を許す"
 msgstr "Allow arbitrary deformations in a plane containing the 2 axes"
 
-#: ../../usage/inputeditorlammps.rst:145 ../../usage/slhmc.rst:56
+#: ../../usage/inputeditorlammps.rst:142 ../../usage/slhmc.rst:56
 msgid "X Mobile"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:146 ../../usage/slhmc.rst:57
+#: ../../usage/inputeditorlammps.rst:143 ../../usage/slhmc.rst:57
 msgid "Y Mobile"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:147 ../../usage/slhmc.rst:58
+#: ../../usage/inputeditorlammps.rst:144 ../../usage/slhmc.rst:58
 msgid "Z Mobile"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:145 ../../usage/slhmc.rst:56
+#: ../../usage/inputeditorlammps.rst:142 ../../usage/slhmc.rst:56
 msgid "1つの軸方向の伸縮を許す"
 msgstr "Allow stretching along 1 axis"
 
-#: ../../usage/inputeditorlammps.rst:150
+#: ../../usage/inputeditorlammps.rst:147
 msgid ""
 ":guilabel:`Add Scheme` の :guilabel:`Apply` "
 "をクリックすると、画面左側に設定内容がタイル状に表示されます。必要に応じ、設定 |rarr| :guilabel:`Apply` "
@@ -3863,7 +3860,7 @@ msgstr ""
 "configuring |rarr| :guilabel:`Apply` as many times as necessary to add "
 "multiple processes."
 
-#: ../../usage/inputeditorlammps.rst:156
+#: ../../usage/inputeditorlammps.rst:153
 msgid ""
 "タイルの左上の数字が過程の実行される順番です。前へボタン |lpback| 、後へボタン |lpfwd| で順番を入れ替えます。削除ボタン "
 "|lpdel| で削除します。"
@@ -3873,31 +3870,31 @@ msgstr ""
 "the forward button |lpfwd| to change the order. To delete a process, use "
 "the delete button |lpdel| ."
 
-#: ../../usage/inputeditorlammps.rst:158
+#: ../../usage/inputeditorlammps.rst:155
 msgid "lpback"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:159
+#: ../../usage/inputeditorlammps.rst:156
 msgid "lpfwd"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:160
+#: ../../usage/inputeditorlammps.rst:157
 msgid "lpdel"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:162
+#: ../../usage/inputeditorlammps.rst:159
 msgid "また、ショートカットキーによる操作ができます。"
 msgstr "Shortcut keys are also available for some operations."
 
-#: ../../usage/inputeditorlammps.rst:170
+#: ../../usage/inputeditorlammps.rst:167
 msgid "直前に追加したタイルを削除"
 msgstr "Remove the tile that was last added"
 
-#: ../../usage/inputeditorlammps.rst:170
+#: ../../usage/inputeditorlammps.rst:167
 msgid ":kbd:`Ctrl` + :kbd:`C` , :kbd:`Backspace` , :kbd:`Delete`"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:179
+#: ../../usage/inputeditorlammps.rst:176
 msgid ""
 "追加済みのタイルの設定を後から編集するには、タイルをダブルクリックしてください。 :guilabel:`Set the scheme` "
 "ウィンドウが表示され、設定を編集できます。"
@@ -3906,7 +3903,7 @@ msgstr ""
 "will deisplay the :guilabel:`Set the scheme` window, where you can modify"
 " the settings."
 
-#: ../../usage/inputeditorlammps.rst:181
+#: ../../usage/inputeditorlammps.rst:178
 msgid ""
 "また、 :guilabel:`Statistical Properties` の各項目を :guilabel:`yes` "
 "に設定することで、統計量（熱伝導率、粘性係数、拡散係数、動径分布関数(RDF)）が計算され、結果画面に表示されます。熱伝導率、粘性係数については、"
@@ -3919,11 +3916,11 @@ msgstr ""
 "result screen. Parameters for thermal conductivity and viscosity "
 "coefficient can be configured via the |dotsmenuicon| menu."
 
-#: ../../usage/inputeditorlammps.rst:188
+#: ../../usage/inputeditorlammps.rst:185
 msgid "dotsmenuicon"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:183
+#: ../../usage/inputeditorlammps.rst:180
 msgid ""
 "各熱力学量や原子構造は毎ステップではなく、間を空けて出力されます。 :guilabel:`Interval to Print Logs` "
 "で出力の間隔をステップ数で設定できます。"
@@ -3933,57 +3930,57 @@ msgstr ""
 "intervals in the :guilabel:`Interval to Print Logs` by specifying the "
 "number of steps."
 
-#: ../../usage/inputeditorlammps.rst:193
+#: ../../usage/inputeditorlammps.rst:190
 msgid "Option（追加操作）"
 msgstr "Option"
 
-#: ../../usage/inputeditorlammps.rst:195
+#: ../../usage/inputeditorlammps.rst:192
 msgid "入力ファイルエディターの :guilabel:`Option` で外場・外力等の設定を行います。"
 msgstr ""
 "Configure optional operations in the :guilabel:`Option` mode of the input"
 " file editor."
 
-#: ../../usage/inputeditorlammps.rst:197
+#: ../../usage/inputeditorlammps.rst:194
 msgid "E-Field"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:198
+#: ../../usage/inputeditorlammps.rst:195
 msgid "静電場を印加します。"
 msgstr "Apply a static electric field."
 
-#: ../../usage/inputeditorlammps.rst:200
+#: ../../usage/inputeditorlammps.rst:197
 msgid "Ext. Forces"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:201
+#: ../../usage/inputeditorlammps.rst:198
 msgid "外力を印加します。"
 msgstr "Apply external forces."
 
-#: ../../usage/inputeditorlammps.rst:203
+#: ../../usage/inputeditorlammps.rst:200
 msgid "Move Atoms"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:204
+#: ../../usage/inputeditorlammps.rst:201
 msgid "原子を一定の速度で（原子に働く力に依らず）動かします。"
 msgstr "Move atoms at a constant speed, regardless of the forces acting on them. "
 
-#: ../../usage/inputeditorlammps.rst:206
+#: ../../usage/inputeditorlammps.rst:203
 msgid "Deform Cell"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:207
+#: ../../usage/inputeditorlammps.rst:204
 msgid "セルを一定の速度で変形させます。対象とする原子はセルの変形に追随します。"
 msgstr ""
 "Deform the cell at a constant speed, with target atoms following the "
 "cell's deformation."
 
-#: ../../usage/inputeditorlammps.rst:209
+#: ../../usage/inputeditorlammps.rst:206
 msgid "各タブの :guilabel:`Target Group` で対象とする原子グループを選び、パラメーターを入力します。"
 msgstr ""
 "In each tab, select the target atom group using the :guilabel:`Target "
 "Group` , and then specify the relevant parameters."
 
-#: ../../usage/inputeditorlammps.rst:211
+#: ../../usage/inputeditorlammps.rst:208
 msgid ""
 "これらの設定は、 :guilabel:`Scheme` の過程ごとに独立しており、 :guilabel:`Target Scheme` "
 "で選択されている過程にのみ適用されます。"
@@ -3991,7 +3988,7 @@ msgstr ""
 "These settings are specific to each :guilabel:`Scheme` , and are only "
 "applied to the selected :guilabel:`Target Scheme` ."
 
-#: ../../usage/inputeditorlammps.rst:213
+#: ../../usage/inputeditorlammps.rst:210
 msgid ""
 "初速度を与えて原子を動かすにはこの画面ではなく、 :guilabel:`Geometry` の :guilabel:`Velocities` "
 "で設定します。"
@@ -4000,7 +3997,7 @@ msgstr ""
 "screen. Instead, go to :guilabel:`Velocities` section under "
 ":guilabel:`Geometry` ."
 
-#: ../../usage/inputeditorlammps.rst:215
+#: ../../usage/inputeditorlammps.rst:212
 msgid ""
 "また、 :guilabel:`Target Group` "
 "として最初はall（全ての原子）のみが選択できますが、:guilabel:`Groups` で原子グループを定義することができます。 |add| "
@@ -4015,35 +4012,35 @@ msgstr ""
 ":guilabel:`Atoms` to select atoms individually. To delete atom group, "
 "click :guilabel:`Delete` from the right-click menu of the row."
 
-#: ../../usage/inputeditorlammps.rst:217
+#: ../../usage/inputeditorlammps.rst:214
 msgid "LAMMPSの仕様により、原子グループ数の上限は32個（allを除いて、31個まで追加可能）となります。"
 msgstr ""
 "Due to LAMMPS specifications, the maximum number of atoms groups is "
 "limited to 32 (you can add up to 31, excluding \"all\")."
 
-#: ../../usage/inputeditorlammps.rst:226
+#: ../../usage/inputeditorlammps.rst:223
 msgid "User's（ユーザー定義）"
 msgstr "User's"
 
-#: ../../usage/inputeditorlammps.rst:228
+#: ../../usage/inputeditorlammps.rst:225
 msgid "入力ファイルエディターの :guilabel:`User's` で任意コマンド追加、任意変数出力・グラフ化の設定を行います。"
 msgstr "Configure additional user commands / variables for output and plotting."
 
-#: ../../usage/inputeditorlammps.rst:230 ../../usage/inputeditorlammps.rst:240
+#: ../../usage/inputeditorlammps.rst:227 ../../usage/inputeditorlammps.rst:237
 msgid "User's Additional Settings into Input-file"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:231
+#: ../../usage/inputeditorlammps.rst:228
 msgid "テキストボックスに任意のLAMMPSコマンドを追加すると、入力ファイルに挿入されます。"
 msgstr ""
 "Add any LAMMPS commands into the text box to insert them to the input "
 "file."
 
-#: ../../usage/inputeditorlammps.rst:233 ../../usage/inputeditorlammps.rst:250
+#: ../../usage/inputeditorlammps.rst:230 ../../usage/inputeditorlammps.rst:247
 msgid "User's Variables to Output and Plot"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:234
+#: ../../usage/inputeditorlammps.rst:231
 msgid "変数を追加すると、結果画面にボタンが追加され、時系列プロットとして表示することができます。また、CSVファイルにもカラムが追加されます。"
 msgstr ""
 "When you add a variable, a corresponding button will be added to the "
@@ -4051,7 +4048,7 @@ msgstr ""
 "Additionally, a corresponding column for this variable will be added to "
 "the CSV file."
 
-#: ../../usage/inputeditorlammps.rst:236
+#: ../../usage/inputeditorlammps.rst:233
 msgid ""
 "変数としてはあらかじめ定義されているもの（\\ `LAMMPSマニュアル参照 "
 "<https://docs.lammps.org/thermo_style.html>`_\\ "
@@ -4061,7 +4058,7 @@ msgstr ""
 "<https://docs.lammps.org/thermo_style.html>`_\\ ) or variables added via "
 "LAMMPS command."
 
-#: ../../usage/inputeditorlammps.rst:238
+#: ../../usage/inputeditorlammps.rst:235
 msgid ""
 "例として、bond・angleが定義されている計算（OPLS-"
 "AA力場）で、各時刻の結合距離・結合角の平均をプロットし、ヒストグラムをファイル出力する設定を示します。"
@@ -4071,7 +4068,7 @@ msgstr ""
 "length / angle, while also outputting the histgram to a file at each "
 "timestep."
 
-#: ../../usage/inputeditorlammps.rst:242
+#: ../../usage/inputeditorlammps.rst:239
 msgid ""
 "compute 1 all bond/local dist\n"
 "compute 2 all angle/local theta\n"
@@ -4080,11 +4077,11 @@ msgid ""
 "fix 2 all ave/histo 10 10 100 80 120 20 c_2 mode vector file theta.histo"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:252
+#: ../../usage/inputeditorlammps.rst:249
 msgid "c_3[*]"
 msgstr ""
 
-#: ../../usage/inputeditorlammps.rst:256
+#: ../../usage/inputeditorlammps.rst:253
 msgid ""
 "LAMMPSコマンドの使い方については\\ `LAMMPSのマニュアル "
 "<https://docs.lammps.org/Commands_category.html>`_\\ を参照してください。"
@@ -4621,11 +4618,17 @@ msgstr ""
 "A separate optional license distinct from NanoLabo itself is required to "
 "use this feature."
 
-#: ../../usage/jupyter.rst:16
+#: ../../usage/jupyter.rst:13
+msgid ""
+"PythonのスクリプトからNanoLabo自体を操作したい場合は、本機能ではなく\\ :doc:`/python`\\ "
+"を使用します。2つの機能の違いは\\ :doc:`/pyinterface`\\ を参照してください。"
+msgstr "To control NanoLabo itself from Python scripts, use :doc:`/python` instead of this feature. For the difference between the two features, see :doc:`/pyinterface`."
+
+#: ../../usage/jupyter.rst:18
 msgid "設定"
 msgstr "Setting"
 
-#: ../../usage/jupyter.rst:18
+#: ../../usage/jupyter.rst:20
 msgid ""
 "画面左上のアイコン |mainmenuicon| から :menuselection:`Properties --> Jupyter Lab` "
 "を開き、設定を行います。"
@@ -4633,11 +4636,11 @@ msgstr ""
 "Click on the icon |mainmenuicon| located in the upper left corner of the "
 "screen, and open :menuselection:`Properties --> Jupyter Lab`\\ ."
 
-#: ../../usage/jupyter.rst:20
+#: ../../usage/jupyter.rst:22
 msgid "Type of Jupyter Lab"
 msgstr ""
 
-#: ../../usage/jupyter.rst:21
+#: ../../usage/jupyter.rst:23
 msgid ""
 "Jupyter Interfaceのデフォルトの環境を設定します。Matlantis\\ |tm|\\ を使用する場合は\\ "
 ":guilabel:`Matlantis`\\ を、それ以外のオンプレミス等のJupyterLab環境を使用する場合は\\ "
@@ -4647,11 +4650,11 @@ msgstr ""
 ":guilabel:`Matlantis` to use Matlantis\\ |tm|\\ . For other JupyterLab "
 "environment, such as on-premises ones, set it to :guilabel:`On Premise`."
 
-#: ../../usage/jupyter.rst:23
+#: ../../usage/jupyter.rst:25
 msgid "Launching Behavior"
 msgstr ""
 
-#: ../../usage/jupyter.rst:24
+#: ../../usage/jupyter.rst:26
 msgid ""
 "Jupyter Interface起動時に環境を選択するダイアログを表示します。Matlantis\\ |tm|\\ "
 "とオンプレミス環境を切り替えてどちらも使用するという場合は\\ :guilabel:`Ask Type of Jupyter Lab`\\ "
@@ -4662,7 +4665,7 @@ msgstr ""
 "Matlantis\\ |tm|\\ and on-premises environments and plan to use both, set"
 " this option to :guilabel:`Ask Type of Jupyter Lab`."
 
-#: ../../usage/jupyter.rst:26
+#: ../../usage/jupyter.rst:28
 msgid ""
 "Matlantis\\ |tm|\\ を使用するには、最初にログインが必要です。\\ :guilabel:`Matlantis`\\ タブの\\ "
 ":guilabel:`Log-in`\\ のボタンからログインを行ってください。ログイン後、Jupyter NotebookのURLが\\ "
@@ -4673,7 +4676,7 @@ msgstr ""
 "tab for authentication. Once logged in, the Jupyter Notebook URL will be "
 "automatically populated in the :guilabel:`URL` field."
 
-#: ../../usage/jupyter.rst:28
+#: ../../usage/jupyter.rst:30
 msgid ""
 "オンプレミス環境の場合は、\\ :guilabel:`On Premise`\\ タブでJupyterLabに接続するための\\ "
 ":guilabel:`URL`\\ （例： ``http://localhost:8888/lab`` ）と\\ "
@@ -4683,51 +4686,51 @@ msgstr ""
 "setting the :guilabel:`URL` (e.g., ``http://localhost:8888/lab``) and the"
 " :guilabel:`Token` in the :guilabel:`On Premise` tab."
 
-#: ../../usage/jupyter.rst:30
+#: ../../usage/jupyter.rst:32
 msgid "以下は各タブ共通の設定です。"
 msgstr "The settings below apply to both tabs."
 
-#: ../../usage/jupyter.rst:32
+#: ../../usage/jupyter.rst:34
 msgid "Uploading Path"
 msgstr ""
 
-#: ../../usage/jupyter.rst:33
+#: ../../usage/jupyter.rst:35
 msgid "NanoLaboからJupyterLabに原子構造をアップロードする際の設定です。JupyterLabのルートディレクトリに対する相対パスを指定してください。"
 msgstr ""
 "Configure the path for uploading atomic structure from NanoLabo to "
 "JupyterLab. Specify a relative path to the root directory of Jupyterlab."
 
-#: ../../usage/jupyter.rst:35
+#: ../../usage/jupyter.rst:37
 msgid "Uploading File Type"
 msgstr ""
 
-#: ../../usage/jupyter.rst:36
+#: ../../usage/jupyter.rst:38
 msgid "原子座標の固定／可動の情報を含めてアップロードしたい場合は :file:`.POSCAR` 形式を指定してください。"
 msgstr ""
 "Specify :file:`.POSCAR` format to include information on whether atomic "
 "coordinates are fixed/mobile during the uproad."
 
-#: ../../usage/jupyter.rst:38
+#: ../../usage/jupyter.rst:40
 msgid "Using NGLView"
 msgstr ""
 
-#: ../../usage/jupyter.rst:39
+#: ../../usage/jupyter.rst:41
 msgid "ファイルをインポートする際のコードに、NGLViewを使って原子構造を可視化するコードを追加します。"
 msgstr ""
 "Include codes snippets for visualizing atomic structure with NGLView when"
 " importing files."
 
-#: ../../usage/jupyter.rst:41
+#: ../../usage/jupyter.rst:43
 msgid "Drag & Drop"
 msgstr ""
 
-#: ../../usage/jupyter.rst:42
+#: ../../usage/jupyter.rst:44
 msgid "画面にドロップしたファイルを直接JupyterLabに渡すか、NanoLaboで処理するかの設定です。"
 msgstr ""
 "Determine whether files dropped onto the screen are directly transferred "
 "to JupyterLab or processed by NanoLabo."
 
-#: ../../usage/jupyter.rst:44
+#: ../../usage/jupyter.rst:46
 msgid ""
 "設定が終わったら、画面右上のPythonアイコン |pythonicon| "
 "をクリックして、JupyterLabの画面が表示されることを確認してください。"
@@ -4736,15 +4739,15 @@ msgstr ""
 " in the upper right corner of the window to verify if the JupyterLab "
 "screen is displayed."
 
-#: ../../usage/jupyter.rst:47
+#: ../../usage/jupyter.rst:49
 msgid "pythonicon"
 msgstr ""
 
-#: ../../usage/jupyter.rst:52
+#: ../../usage/jupyter.rst:54
 msgid "NanoLabo |rarr| JupyterLab"
 msgstr ""
 
-#: ../../usage/jupyter.rst:54
+#: ../../usage/jupyter.rst:56
 msgid ""
 "プロジェクトの原子構造をJupyterLabにインポートするには、左下のメニュー |projectmenuicon| から "
 ":guilabel:`Jupyter Lab` をクリックします。"
@@ -4753,7 +4756,7 @@ msgstr ""
 " Lab` from the |projectmenuicon| located in the lower left corner of the "
 "screen."
 
-#: ../../usage/jupyter.rst:56
+#: ../../usage/jupyter.rst:58
 msgid "原子構造ファイルがJupyterLabにアップロードされるとともに、JupyterLabのタブが開いて、原子構造をインポートするためのPythonコードが表示されます。表示されたコードをコピーし、JupyterLab上で実行することで、ASEのAtomsオブジェクトが作成されます。"
 msgstr ""
 "The atomic sturecture file is uploaded to JupyterLab, and simultaneously,"
@@ -4761,50 +4764,50 @@ msgstr ""
 "the atomic structure. Copy this code and execute it in JupyterLab to "
 "create the Atoms object using the ASE."
 
-#: ../../usage/jupyter.rst:62
+#: ../../usage/jupyter.rst:64
 msgid "NGLViewは ``pip`` コマンドでインストールできます。"
 msgstr "You can install NGLView by ``pip`` command."
 
-#: ../../usage/jupyter.rst:64
+#: ../../usage/jupyter.rst:66
 msgid "$ pip install nglview"
 msgstr ""
 
-#: ../../usage/jupyter.rst:68
+#: ../../usage/jupyter.rst:70
 msgid "NGLViewによる可視化を実行しようとした時に"
 msgstr "If you see an error like"
 
-#: ../../usage/jupyter.rst:70
+#: ../../usage/jupyter.rst:72
 msgid "AttributeError: 'super' object has no attribute '_ipython_display_'"
 msgstr ""
 
-#: ../../usage/jupyter.rst:74
+#: ../../usage/jupyter.rst:76
 msgid "というエラーが表示される場合、 ``ipywidgets`` のバージョンを指定することで改善する場合があります。"
 msgstr ""
 "during the visualization by NGLView, it may be resolved by specifying the"
 " version of ``ipywidgets`` ."
 
-#: ../../usage/jupyter.rst:76
+#: ../../usage/jupyter.rst:78
 msgid "$ pip install 'ipywidgets>=7.6.0,<8'"
 msgstr ""
 
-#: ../../usage/jupyter.rst:80
+#: ../../usage/jupyter.rst:82
 msgid "プロジェクトメニューから以外にも、原子構造ビューワーやプロジェクトアイコンの右クリックメニューからJupyterLabにインポートすることができます。"
 msgstr ""
 "You can import not only from the project menu but also through the right-"
 "click menu of the atomic structure viewer or the project icon."
 
-#: ../../usage/jupyter.rst:86
+#: ../../usage/jupyter.rst:88
 msgid "例えば、分子描画機能を使って分子を作成した後、原子構造ビューワーの右クリックメニューからすぐにJupyterLabにアップロードすることができます。"
 msgstr ""
 "For instance, after creating a molecure using the Drawing Molecule "
 "feature, you can promptly upload it to JupyterLab from the right-click "
 "menu of the atomic structure viewer."
 
-#: ../../usage/jupyter.rst:93
+#: ../../usage/jupyter.rst:95
 msgid "JupyterLab |rarr| NanoLabo"
 msgstr ""
 
-#: ../../usage/jupyter.rst:95
+#: ../../usage/jupyter.rst:97
 msgid ""
 "JupyterLab上で原子構造をファイルに出力します。ファイル形式はNanoLaboが対応しているものにしてください。 "
 ":file:`.POSCAR` 形式で保存する例を示します。"
@@ -4813,13 +4816,13 @@ msgstr ""
 "file format compatible with NanoLabo. Here is an example of exporting to "
 "the :file:`.POSCAR` format."
 
-#: ../../usage/jupyter.rst:97
+#: ../../usage/jupyter.rst:99
 msgid ""
 "from ase.io import write\n"
 "write('export.POSCAR', myAtoms)"
 msgstr ""
 
-#: ../../usage/jupyter.rst:102
+#: ../../usage/jupyter.rst:104
 msgid ""
 "ファイルブラウザ上でファイルの右クリックメニューから :guilabel:`Download` "
 "をクリックすると、ファイルがNanoLaboにダウンロードされ、プレビューのダイアログが表示されます。 :guilabel:`Open` "
@@ -6096,10 +6099,6 @@ msgstr "Screenshot (save as image)"
 msgid ":kbd:`PrintScreen`"
 msgstr ""
 
-#: ../../usage/result.rst:43 ../../usage/resultpdos.rst:5
-msgid "PDOS電卓"
-msgstr "PDOS Calculator"
-
 #: ../../usage/result.rst:5
 msgid "結果表示"
 msgstr "Result"
@@ -6198,16 +6197,16 @@ msgstr ""
 "display and tweak their appearance."
 
 #: ../../usage/result.rst:41
-msgid "状態密度のプロットはPDOS電卓を使った詳細な設定が可能です。"
-msgstr "You can customize the density of states plot using the PDOS Calculator."
+msgid "状態密度のプロットは\\ :doc:`PDOS電卓<resultpdos>`\\ を使った詳細な設定が可能です。"
+msgstr "You can customize the density of states plot in detail using the :doc:`PDOS Calculator<resultpdos>`."
 
-#: ../../usage/result.rst:48
+#: ../../usage/result.rst:43
 msgid "計算実行中の場合、 :guilabel:`Reload` をクリックすると出力ファイルを読み込んで表示を更新します。"
 msgstr ""
 "If the calculation is running, click :guilabel:`Reload` to read the "
 "output file and update the display."
 
-#: ../../usage/result.rst:50
+#: ../../usage/result.rst:45
 msgid ""
 ":guilabel:`Screen-shot` をクリックしてプロットを画像ファイルに保存します。また、 :guilabel:`Export as"
 " CSV file` をクリックすると表示しているデータをCSVファイルとして保存します。"
@@ -6215,7 +6214,7 @@ msgstr ""
 "Click :guilabel:`Screen-shot` to save the plot as an image file. Click "
 ":guilabel:`Export as CSV file` to save the displayed data as a CSV file."
 
-#: ../../usage/result.rst:52
+#: ../../usage/result.rst:47
 msgid ""
 "LAMMPSの時系列プロットは、データ数が多い場合には表示速度向上のため一部のデータ点を省略して表示します。この設定は画面左上のアイコン "
 "|mainmenuicon| から :menuselection:`Properties --> LAMMPS` を開き、 "
@@ -6227,11 +6226,11 @@ msgstr ""
 "|mainmenuicon| in the upper left and toggle :guilabel:`Data to Plot "
 "Graphs` ."
 
-#: ../../usage/result.rst:65
+#: ../../usage/result.rst:60
 msgid "3D表示"
 msgstr "3D display"
 
-#: ../../usage/result.rst:67
+#: ../../usage/result.rst:62
 msgid ""
 ":guilabel:`3D` "
 "の各ボタンをクリックすると、SCF計算結果の電荷密度・ポテンシャル・（スピンを有効にしている場合）スピン偏極の空間分布・波動関数が3D表示できます。"
@@ -6240,7 +6239,7 @@ msgstr ""
 " charge density / potential / spin polarization (if spin is enabled) / "
 "wave function obtained from SCF calculation in 3D."
 
-#: ../../usage/result.rst:71
+#: ../../usage/result.rst:66
 msgid ""
 "等値面(Isosurface)、点の集合(Cloud)での可視化が可能です。右側パネルには可視化オブジェクトの一覧が表示され、 |eye| "
 "で表示／非表示の切り替え、 |edit| で表示の詳細設定を行います。 |add| と |remove| でオブジェクトの追加と削除を行います。"
@@ -6250,16 +6249,16 @@ msgstr ""
 "hidden using the |eye| , and you can adjust the display setting using "
 "|edit| . You can add or remove the object using the |add| or |remove| ."
 
-#: ../../usage/result.rst:73
+#: ../../usage/result.rst:68
 msgid "eye"
 msgstr ""
 
-#: ../../usage/result.rst:74 ../../usage/resultpdos.rst:36
+#: ../../usage/result.rst:69 ../../usage/resultpdos.rst:36
 #: ../../usage/sshserver.rst:158
 msgid "edit"
 msgstr ""
 
-#: ../../usage/result.rst:78
+#: ../../usage/result.rst:73
 msgid ""
 ":guilabel:`Referential Data` "
 "のボタンをクリックし、あらかじめ計算したデータ（プロジェクト／cubeファイル）を選択することで、差分の表示が可能です。データのメッシュ分割数は一致している必要があります。データを2つ設定すると、2つとも差し引いた値（元データ"
@@ -6270,11 +6269,11 @@ msgstr ""
 "The mesh division number must be the same. If you set two sets of data, "
 "the values from both are subtracted (current - #1 - #2) and displayed."
 
-#: ../../usage/result.rst:83
+#: ../../usage/result.rst:78
 msgid "動画"
 msgstr "Movie"
 
-#: ../../usage/result.rst:85
+#: ../../usage/result.rst:80
 msgid ""
 ":guilabel:`.movie` をクリックすると、原子構造の変化を動画として表示します。計算実行中の場合、 "
 ":guilabel:`Reload` をクリックすると出力ファイルを読み込み、増えたフレーム（コマ）を追加します。"
@@ -6283,13 +6282,13 @@ msgstr ""
 "animation. If the calculation is running, click :guilabel:`Reload` to "
 "read the output file and add updated frames."
 
-#: ../../usage/result.rst:87
+#: ../../usage/result.rst:82
 msgid "視点の操作は原子構造ビューワーと同様に行うことができます。再生中でも視点を変えられます。"
 msgstr ""
 "You can change the viewpoint in the same way as in the atomic structure "
 "viewer. You can also adjust the viewpoint even during playback."
 
-#: ../../usage/result.rst:89
+#: ../../usage/result.rst:84
 msgid ""
 ":guilabel:`Screen-shot` をクリックして表示中のフレーム（コマ）を画像ファイルに保存します。 :guilabel:`Save"
 " Movie` をクリックしてすべてのフレーム（コマ）を動画ファイルに保存します。"
@@ -6297,27 +6296,27 @@ msgstr ""
 "Click :guilabel:`Screen-shot` to save the current frame as an image file."
 " Click :guilabel:`Save Movie` to save all the frames as a movie file."
 
-#: ../../usage/result.rst:91
+#: ../../usage/result.rst:86
 msgid ":guilabel:`New Project` をクリックすると、表示中の原子構造を使って新しく別のプロジェクトを作成し、解析を行うことができます。"
 msgstr ""
 "Click :guilabel:`New Project` to create a new project using the current "
 "atomic structure and start the analysis."
 
-#: ../../usage/result.rst:98
+#: ../../usage/result.rst:93
 msgid "フォノンモード"
 msgstr "Phonon modes"
 
-#: ../../usage/result.rst:100
+#: ../../usage/result.rst:95
 msgid ":guilabel:`Phonon.mode` をクリックすると、各振動モードを矢印で可視化することができます。"
 msgstr ""
 "Click :guilabel:`Phonon.mode` to visualize each vibrational mode with "
 "arrows."
 
-#: ../../usage/result.rst:107
+#: ../../usage/result.rst:102
 msgid "テキスト"
 msgstr "Text"
 
-#: ../../usage/result.rst:109
+#: ../../usage/result.rst:104
 msgid ""
 ":guilabel:`IN` （入力ファイル）、 :guilabel:`LOG` （ログファイル）、 :guilabel:`ERR` "
 "（エラーログファイル）をクリックすると、テキストファイルの内容をそのまま表示します。ファイル内検索、ハイライト表示や抽出も可能です。"
@@ -6326,26 +6325,30 @@ msgstr ""
 ":guilabel:`ERR` (error log file) to display the contents of the file. You"
 " can utilize in-file search, highlighting and extracting features."
 
-#: ../../usage/result.rst:111
+#: ../../usage/result.rst:106
 msgid ":guilabel:`Text editor` をクリックすると、外部のテキストエディターでファイルを開きます。"
 msgstr ""
 "Click :guilabel:`Text editor` to open the file with an external text "
 "editor."
 
-#: ../../usage/result.rst:118
+#: ../../usage/result.rst:113
 msgid "原子構造の更新"
 msgstr "Update atomic configuration"
 
-#: ../../usage/result.rst:120
+#: ../../usage/result.rst:115
 msgid "原子構造の変化を伴う計算を行った後、更新 |updateatomconfig| をクリックすると、プロジェクトの原子構造を変化後のものに更新します。"
 msgstr ""
 "After performing a calculation involving changes in atomic configuration,"
 " click Update |updateatomconfig| to refresh the project's atomic "
 "configuration to the modified one."
 
-#: ../../usage/result.rst:122
+#: ../../usage/result.rst:117
 msgid "updateatomconfig"
 msgstr ""
+
+#: ../../usage/resultpdos.rst:5
+msgid "PDOS電卓"
+msgstr "PDOS Calculator"
 
 #: ../../usage/resultpdos.rst:7
 msgid "結果表示の状態密度(DOS)プロットには、デフォルトでは全状態密度と各元素ごとに集計された部分状態密度が表示されます。PDOS電卓を使うことで、系の中の任意の原子の組み合わせについて部分状態密度を描画することができます。軌道・スピンの指定も可能です。"
@@ -7131,4 +7134,26 @@ msgid "ウェブブラウザーでダウンロードしたファイルは、エ�
 msgstr ""
 "The files downloaded in the web browser are listed under "
 ":guilabel:`Downloads` in the explorer."
+
+#~ msgid "各機能の説明"
+#~ msgstr "Usage Description"
+
+#~ msgid "メトロポリス法の使い方"
+#~ msgstr "How to use Metropolis method"
+
+#~ msgid "Quantum ESPRESSO"
+#~ msgstr ""
+
+#~ msgid "LAMMPS"
+#~ msgstr ""
+
+#~ msgid "いくつかの設定画面については補足説明がありますので、以下のリンクよりご覧ください。"
+#~ msgstr ""
+#~ "There are additional explanatory notes "
+#~ "available for certain setting views. You"
+#~ " can access these supplemental descriptions"
+#~ " through the following links."
+
+#~ msgid "Python環境の設定方法"
+#~ msgstr "Setting up the Python environment"
 

@@ -28,14 +28,7 @@
 
 .. image:: /img/slider.png
 
-いくつかの設定画面については補足説明がありますので、以下のリンクよりご覧ください。
-
-.. toctree::
-   :maxdepth: 2
-
-   Quantum ESPRESSO<inputeditorqe>
-   LAMMPS<inputeditorlammps>
-   inputeditortb3
+計算エンジンごとの設定画面の補足説明や、事前の準備が必要な機能については、\ :doc:`/engines`\ をご覧ください。
 
 .. _texteditor:
 

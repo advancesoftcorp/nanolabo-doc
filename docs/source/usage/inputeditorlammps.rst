@@ -87,10 +87,7 @@ LAMMPSからPythonを呼び出して実行するため、事前にPython環境�
 - MPI並列には非対応です（OpenMP並列・GPUを使った計算が可能です）。
 - 一部のモデルでは、ビリアル応力が計算できないため、NPT・NPHアンサンブルでの計算、およびセルの最適化には非対応です。
 
-.. toctree::
-   :maxdepth: 1
-
-   Python環境の設定方法<gnnp>
+Python環境の設定方法は\ :doc:`gnnp`\ を参照してください。
 
 :guilabel:`Model` には同梱されている学習済みモデルが表示されます。また、画面左上のアイコン |mainmenuicon| から :menuselection:`Import --> Import GNNP model` でモデルをインポートできます。
 

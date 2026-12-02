@@ -6,6 +6,8 @@ Python API
 
 Advance/NanoLaboには外部のプログラムから操作するためのインターフェースが備わっています。同梱のモジュールをインポートすることで、PythonからNanoLaboを操作する関数が使えるようになります。
 
+.. seealso:: JupyterLab上でNanoLaboと原子構造をやり取りしたい場合は、本機能ではなく\ :doc:`usage/jupyter`\ を使用します。2つの機能の違いは\ :doc:`pyinterface`\ を参照してください。
+
 準備
 ===============================
 

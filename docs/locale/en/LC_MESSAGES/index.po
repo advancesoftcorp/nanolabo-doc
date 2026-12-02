@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 17:14+0900\n"
+"POT-Creation-Date: 2026-12-02 15:24+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,9 +18,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.17.0\n"
 
-#: ../../index.rst:32
-msgid "目次:"
-msgstr "Index:"
+#: ../../index.rst:35
+msgid "はじめに"
+msgstr "Getting Started"
+
+#: ../../index.rst:43
+msgid "機能の説明"
+msgstr "Feature Guide"
+
+#: ../../index.rst:51
+msgid "サポート"
+msgstr "Support"
 
 #: ../../index.rst:8
 msgid "ナノ材料解析統合GUI Advance/NanoLabo"
@@ -65,4 +73,7 @@ msgstr ""
 #: ../../index.rst:24
 msgid "|strong_link|_\\ はこちら。"
 msgstr "Click here for |strong_link_en|_\\ ."
+
+#~ msgid "目次:"
+#~ msgstr "Index:"
 

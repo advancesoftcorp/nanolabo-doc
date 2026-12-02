@@ -10,6 +10,8 @@ JupyterLab / Jupyter Notebookは、ブラウザベースのPython実行環境で
 
 .. note:: 本機能を利用するには、NanoLabo本体とは別にオプションのライセンスが必要です。
 
+.. seealso:: PythonのスクリプトからNanoLabo自体を操作したい場合は、本機能ではなく\ :doc:`/python`\ を使用します。2つの機能の違いは\ :doc:`/pyinterface`\ を参照してください。
+
 .. _jupyter_setting:
 
 設定

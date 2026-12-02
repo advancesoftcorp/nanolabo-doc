@@ -1,0 +1,97 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2020, AdvanceSoft Corporation
+# This file is distributed under the same license as the Advance/NanoLabo
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Advance/NanoLabo \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 15:24+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../pyinterface.rst:5
+msgid "Pythonとの連携"
+msgstr "Integration with Python"
+
+#: ../../pyinterface.rst:7
+msgid "NanoLaboには、Pythonに関連する機能として目的の異なる2つの機能があります。やりたいことに応じて、該当するページを参照してください。"
+msgstr "NanoLabo has two Python-related features that serve different purposes. Refer to the appropriate page depending on what you want to do."
+
+#: ../../pyinterface.rst:14
+msgid ":doc:`Jupyter Interface for NanoLabo <usage/jupyter>`"
+msgstr ":doc:`Jupyter Interface for NanoLabo <usage/jupyter>`"
+
+#: ../../pyinterface.rst:15
+msgid ":doc:`Python API <python>`"
+msgstr ":doc:`Python API <python>`"
+
+#: ../../pyinterface.rst:16
+msgid "概要"
+msgstr "Overview"
+
+#: ../../pyinterface.rst:17
+msgid "NanoLabo内でJupyterLabを開き、NanoLaboとJupyterLab（ASE）の間で原子構造をやり取りします。"
+msgstr "Opens JupyterLab within NanoLabo and exchanges atomic structures between NanoLabo and JupyterLab (ASE)."
+
+#: ../../pyinterface.rst:18
+msgid "Pythonのスクリプトから、起動中のNanoLabo自体を操作します。"
+msgstr "Controls a running NanoLabo itself from Python scripts."
+
+#: ../../pyinterface.rst:19
+msgid "主な用途"
+msgstr "Main uses"
+
+#: ../../pyinterface.rst:20
+msgid ""
+"NanoLaboで作成したモデルをPythonで解析・シミュレーションする、Pythonで作成した構造をNanoLaboで可視化する、Matlantis\\"
+" |tm|\\ と連携する。"
+msgstr "Analyzing and simulating models created in NanoLabo with Python, visualizing structures created in Python with NanoLabo, and working with Matlantis\\ |tm|."
+
+#: ../../pyinterface.rst:21
+msgid "プロジェクトの作成・保存・計算実行や、原子構造・計算条件の変更を自動化する。"
+msgstr "Automating the creation, saving and execution of projects, and changes of atomic structures and calculation conditions."
+
+#: ../../pyinterface.rst:22
+msgid "Pythonの実行場所"
+msgstr "Where Python runs"
+
+#: ../../pyinterface.rst:23
+msgid "JupyterLab（Matlantis\\ |tm|\\ またはオンプレミスのJupyterLab）"
+msgstr "JupyterLab (Matlantis\\ |tm| or on-premise JupyterLab)"
+
+#: ../../pyinterface.rst:24
+msgid ""
+"任意のPython実行環境（NanoLaboに同梱のモジュール :file:`nanolabo.py` "
+"をインポート）。操作するNanoLaboをあらかじめ起動しておく必要があります。"
+msgstr "Any Python environment (import the module :file:`nanolabo.py` bundled with NanoLabo). The NanoLabo to be controlled must be running beforehand."
+
+#: ../../pyinterface.rst:25
+msgid "ライセンス"
+msgstr "License"
+
+#: ../../pyinterface.rst:26
+msgid "NanoLabo本体とは別にオプションのライセンスが必要です。"
+msgstr "Requires an optional license separate from NanoLabo itself."
+
+#: ../../pyinterface.rst:27
+msgid "NanoLabo本体の機能として使用できます。"
+msgstr "Available as a feature of NanoLabo itself."
+
+#: ../../pyinterface.rst:31
+msgid ""
+"LAMMPSで汎用グラフニューラルネットワーク(GNN)力場を使うために :menuselection:`Properties --> "
+"Python` で設定するPython環境は、上記の2つの機能とは関係ありません。GNN力場の設定については\\ "
+":doc:`usage/gnnp`\\ を参照してください。"
+msgstr "The Python environment set in :menuselection:`Properties --> Python` for using general-purpose graph neural network (GNN) force fields in LAMMPS is unrelated to the two features above. For GNN force field settings, see :doc:`usage/gnnp`."
+
