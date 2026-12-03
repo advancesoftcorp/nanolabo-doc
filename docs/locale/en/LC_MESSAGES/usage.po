@@ -6175,7 +6175,7 @@ msgid ""
 "層状LiCoO\\ `2`:sub:\\ のスーパーセルを作り、CoをMnとNiに置換して(110)スラブを作った後、EC、DMC、Li\\ "
 "`+`:sup:\\ 、BF\\ `4`:sub:\\ `-`:sup:\\ を指定された割合でパッキングします。"
 msgstr ""
-"Create a supercell of layered LiCoO\\ 2:sub:\\, substitute Co with Mn and"
+"Create a supercell of layered LiCoO\\ `2`:sub:\\ , substitute Co with Mn and"
 " Ni and create a (110) slab, then pack EC, DMC, Li\\ `+`:sup:\\ , and "
 "BF\\ `4`:sub:\\ `-`:sup:\\ in the specified ratio."
 
@@ -6206,7 +6206,7 @@ msgstr "\"ZrO2(001)/Rh(111) + 2 x NO\\@hollow\""
 #: ../../usage/modeler.rst:71
 msgid "ZrO\\ `2`:sub:\\ (001)とRh(111)の界面モデルを作成して、その上に一酸化窒素分子をホローサイトに2つ吸着させます。"
 msgstr ""
-"Create an interface model of ZrO\\ 2:sub:\\ (001) and Rh(111), then "
+"Create an interface model of ZrO\\ `2`:sub:\\ (001) and Rh(111), then "
 "adsorb two nitric oxide molecules on hollow sites on top of it."
 
 #: ../../usage/modeler.rst:73
