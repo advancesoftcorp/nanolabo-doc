@@ -4,6 +4,8 @@
 モデラ―
 ===========================
 
+動画：:ref:`demo_modeling`
+
 原子構造の高度な編集を行います。左下のメニュー |projectmenuicon| から :guilabel:`Modeler` をクリックして、モデラ―画面を開いてください。
 
 画面右側のパネルから、各モデリング機能を使用します。複数の機能を続けて使うことも可能です。
@@ -71,6 +73,50 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
   ||2emdash| AIは化学式を使った曖昧な表現も理解します。                                                                                                                                            |
   +------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
+- デモ動画
+
+ |ytap1|
+
+ |ytap2|
+
+ |ytap3|
+
+.. |ytap1| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/_V5Ky-ANUYw?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
+.. |ytap1en| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/8i5Z_LtUJa8?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
+.. |ytap2| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/-n6i8ORPzSI?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
+.. |ytap2en| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/ALcRjXF0-hY?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
+.. |ytap3| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/ZuzlFOOZbKk?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
+.. |ytap3en| raw:: html
+
+   <div class="youtube">
+   <iframe src="https://www.youtube.com/embed/Yzp9IsB0-8I?rel=0" frameborder="0" allowfullscreen></iframe>
+   </div>
+
 命令文が解釈されると、それに対応するモデラーの操作手順が表示されます。\ :guilabel:`Run`\ をクリックすると実際に手順が実行されます。
 
 .. image:: /img/autopilot_procedure.png
@@ -116,6 +162,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 
 スーパーセル
 ================
+
+動画：:ref:`スーパーセルモデルの作成 <demo_supercell>`
 
 :guilabel:`Cell` タブの :guilabel:`Super Cell` で、単位格子を繰り返した構造のスーパーセルを作成します。 :guilabel:`Scaling` 欄の3つのテキストボックスに、a、b、c軸方向の繰り返し回数をそれぞれ入力し、 :guilabel:`Build` をクリックしてください。
 
@@ -171,6 +219,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 結晶格子の変換
 ================
 
+動画：:ref:`セル変換 <demo_conversion>`
+
 モデルの格子ベクトルを再定義し、結晶格子を変換します。
 
 :guilabel:`Crystal` タブの :guilabel:`Conversion of Cell Type` の各 :guilabel:`Build` ボタンをクリックすると、変換が行われます。
@@ -205,6 +255,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 元素置換
 ================
 
+動画：:ref:`元素置換 <demo_substitution>`
+
 モデル中の原子の一部を異なる種類に変更します。
 
 :guilabel:`Crystal` タブの :guilabel:`Element Substitution` にある :guilabel:`Start Modeling` をクリックすると、元素置換を行う画面が表示されます。
@@ -230,6 +282,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 
 スラブモデル
 ================
+
+動画：:ref:`スラブモデルの作成 <demo_slab>`
 
 表面などの非周期系を近似的に周期的境界条件で扱う、スラブ近似のためのモデルを作成します。
 
@@ -265,6 +319,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 分子吸着
 =================
 
+動画：:ref:`表面への小分子吸着 <demo_adsorption>`
+
 スラブモデルの表面に分子を吸着します。
 
 スラブモデルを用意し、:guilabel:`Slab` タブの :guilabel:`Molecular Adsorption onto Slab` にある :guilabel:`Start Modeling` をクリックしてください。分子吸着を行う画面が表示されます。
@@ -292,6 +348,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 界面モデル（Pro版のみ）
 =========================
 
+動画：:ref:`界面モデルの作成 <demo_interface>`、:ref:`界面ビルダーの作成 <demo_interfacebuilder>`
+
 格子定数の異なる2つの結晶モデルから、界面モデルを作成します。
 
 :guilabel:`Slab` タブの :guilabel:`Interface Model` にある :guilabel:`Start Modeling` をクリックしてください。界面モデル作成を行う画面が表示されます。
@@ -316,6 +374,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 分子エディタ―
 ================
 
+動画：:ref:`有機分子の作成 <demo_drawing>`
+
 分子エディタ―\ `JSME <https://jsme-editor.github.io/>`_\ を使用し、作図した構造をそのままモデルとして使用できます。
 
 :guilabel:`Molecule` タブの :guilabel:`Drawing a Molecule` にある :guilabel:`Start Modeling` をクリックすると、左側に分子エディタ―、右側に3Dモデルが表示されます。エディター上で作図した構造がリアルタイムで3Dモデルとして表示されます。
@@ -330,6 +390,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 
 分子充填
 ================
+
+動画：:ref:`溶媒分子充填 <demo_packing>`
 
 モデルの空いている領域に、小分子を充填します。
 
@@ -360,6 +422,8 @@ ChatGPTを活用し、自然言語による命令でモデルを作成する機�
 
 高分子モデラー（Pro版のみ）
 ===============================
+
+動画：:ref:`高分子モデラー <demo_polymer>`
 
 単量体（モノマー）のモデルから、高分子（ポリマー）のモデルを作成し、空間に充填します。
 

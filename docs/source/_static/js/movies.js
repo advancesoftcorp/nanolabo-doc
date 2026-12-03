@@ -5,8 +5,9 @@ $(function (){
     $('.youtube iframe').each(function(index, element) {
         var movie_src = $(this).attr('src');
         movies[index] = movie_src
-        images[index] = 'http://i.ytimg.com/vi' + movie_src.substring(movie_src.lastIndexOf("/")).replace(/\?[^\?]*$/, "") + '/maxresdefault.jpg'
-        $(this).after('<div class="youtube_play"><img src="' + images[index] + '"><div class="youtube_btn"></div></div>').remove();
+        images[index] = 'https://i.ytimg.com/vi' + movie_src.substring(movie_src.lastIndexOf("/")).replace(/\?[^\?]*$/, "") + '/maxresdefault.jpg'
+        // fall back to the standard thumbnail when no high-resolution one exists
+        $(this).after('<div class="youtube_play"><img src="' + images[index] + '" onload="if (this.naturalWidth <= 120 && this.src.indexOf(\'maxresdefault\') >= 0) this.src = this.src.replace(\'maxresdefault\', \'hqdefault\')"><div class="youtube_btn"></div></div>').remove();
     });
    
     $('.youtube_play').each(function(index, element) {

@@ -4,6 +4,8 @@
 SSHサーバーの設定
 =====================================
 
+動画：:ref:`計算サーバーでの計算 <demo_server>`
+
 画面左上のアイコン |mainmenuicon| から :menuselection:`Network --> SSH server` を開きます。
 
 .. |mainmenuicon| image:: /img/mainmenuicon.png

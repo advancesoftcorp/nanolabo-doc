@@ -41,6 +41,8 @@
 バンド計算の経路
 =================================
 
+動画：:ref:`バンド構造の表示 <demo_band>`
+
 画面右下のメニュー |editormenuicon| から :guilabel:`Band` または :guilabel:`Ph. Dispersion` を選ぶと、設定項目の中に :guilabel:`Path through B.Z.` （バンド計算の経路）があります。経路は、セル（ブラベー格子）に合わせて自動的に設定されます。ここでは、経路を変更する場合の設定方法を説明します。
 
 :guilabel:`Symbol` では、経由する点を指定します。リストボックス中に無い任意の点を指定したい場合は、 :guilabel:`Symbol` を空白にし、座標を :guilabel:`kx, ky, kz` （または :guilabel:`qx, qy, qz` ）に入力します。
@@ -62,6 +64,8 @@
 ESM法の設定
 =================================
 
+動画：:ref:`ESM法 <demo_esm>`
+
 画面右下のメニュー |editormenuicon| から :guilabel:`SCF` を選ぶと、設定項目の中にIsolated Systemがあります。Isolated Systemの中にあるIsolation MethodからEffective Screening Method（ESM法）を選びます。
 
 ESM法を有効にすると、計算の都合上、原子構造がスラブ面の法線方向にシフトすることがあります。
@@ -74,6 +78,8 @@ ESM法を有効にすると、計算の都合上、原子構造がスラブ面�
 
 NEB法の設定
 =================================
+
+動画：:ref:`NEB法 <demo_neb>`、:ref:`demo_nebcalc`
 
 画面右下のメニュー |editormenuicon| から :guilabel:`NEB` を選ぶと、設定項目の中にImagesがあります。ImagesではNEB法の計算に用いる初期イメージの編集を行います。この設定方法を説明します。
 
@@ -121,6 +127,8 @@ XAFSの設定
 TD-DFTの設定
 =================================
 
+動画：:ref:`TDDFT計算 <demo_tddft>`
+
 画面右下のメニュー |editormenuicon| から :guilabel:`TD-DFT` を選ぶと、線形応答の時間依存密度汎関数法(TD-DFT)による光吸収スペクトル・電子エネルギー損失スペクトル(EELS)の計算の設定画面が表示されます。計算には、Quantum ESPRESSOの ``turbo_lanczos`` （EELSの場合は ``turbo_eels`` ）と ``turbo_spectrum`` を使用します。
 
 計算を実行すると、まずSCF計算を行い、その結果を使ってTD-DFTの計算を行います。既に同じ条件でのSCF計算結果がある場合、SCF計算は省略されます。
@@ -167,6 +175,8 @@ NMRスペクトルの設定
 
 フォノン分散の設定
 ==================================
+
+動画：:ref:`フォノン計算 <demo_phonon>`
 
 画面右下のメニュー |editormenuicon| から :guilabel:`Ph. Dispersion` を選ぶと、フォノン分散の設定画面が表示されます。
 

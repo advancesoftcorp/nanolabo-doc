@@ -3,6 +3,8 @@
 計算方法
 =====================================================
 
+.. _demo_search:
+
 + 分子構造検索
 
  |yt01|
@@ -18,6 +20,8 @@
    <div class="youtube">
    <iframe src="https://www.youtube.com/embed/Dbx0anIMr-g?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
+
+.. _demo_input:
 
 + インプットファイル作成
 
@@ -35,6 +39,8 @@
    <iframe src="https://www.youtube.com/embed/4m8FnGPOhP8?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
 
+.. _demo_local:
+
 + ローカルマシンでの計算
 
  |yt03|
@@ -50,6 +56,8 @@
   <div class="youtube">
   <iframe src="https://www.youtube.com/embed/JaBFc6aaYR0?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
   </div>
+
+.. _demo_server:
 
 + 計算サーバーでの計算
 
@@ -67,6 +75,8 @@
   <iframe src="https://www.youtube.com/embed/e5oViwiJLx0?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
   </div>
 
+.. _demo_qemd:
+
 + Quantum ESPRESSOで分子動力学計算
 
  |yt05|
@@ -83,6 +93,8 @@
    <iframe src="https://www.youtube.com/embed/cKIgnmVCU9A?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
 
+
+.. _demo_lammpsmd:
 
 + LAMMPSで分子動力学計算
 

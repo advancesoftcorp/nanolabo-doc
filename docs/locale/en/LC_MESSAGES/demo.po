@@ -9,14 +9,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-12-06 17:29+0900\n"
+"POT-Creation-Date: 2026-12-03 16:16+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.8.0\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../../demo.rst:5
 msgid "デモ動画"
@@ -26,67 +26,67 @@ msgstr "Demo Movies"
 msgid "計算機能"
 msgstr "Calculation function"
 
-#: ../../demo/calcfunc.rst:6
+#: ../../demo/calcfunc.rst:8
 msgid "構造最適化計算"
 msgstr "Structural optimization calculation"
 
-#: ../../demo/calcfunc.rst:8
+#: ../../demo/calcfunc.rst:10
 msgid "|yt16|"
 msgstr "|yt16en|"
 
-#: ../../demo/calcfunc.rst:22
+#: ../../demo/calcfunc.rst:26
 msgid "SCF計算"
 msgstr "SCF calculation"
 
-#: ../../demo/calcfunc.rst:24
+#: ../../demo/calcfunc.rst:28
 msgid "|yt17|"
 msgstr "|yt17en|"
 
-#: ../../demo/calcfunc.rst:38
+#: ../../demo/calcfunc.rst:44
 msgid "状態密度の表示"
 msgstr "Display of density of states"
 
-#: ../../demo/calcfunc.rst:40
+#: ../../demo/calcfunc.rst:46
 msgid "|yt18|"
 msgstr "|yt18en|"
 
-#: ../../demo/calcfunc.rst:54
+#: ../../demo/calcfunc.rst:62
 msgid "バンド構造の表示"
 msgstr "Display of band structure"
 
-#: ../../demo/calcfunc.rst:56
+#: ../../demo/calcfunc.rst:64
 msgid "|yt19|"
 msgstr "|yt19en|"
 
-#: ../../demo/calcfunc.rst:70
+#: ../../demo/calcfunc.rst:80
 msgid "TDDFT計算"
 msgstr "TDDFT calculation"
 
-#: ../../demo/calcfunc.rst:72
+#: ../../demo/calcfunc.rst:82
 msgid "|yt20|"
 msgstr "|yt20en|"
 
-#: ../../demo/calcfunc.rst:86
+#: ../../demo/calcfunc.rst:98
 msgid "ESM法"
 msgstr "ESM method"
 
-#: ../../demo/calcfunc.rst:88
+#: ../../demo/calcfunc.rst:100
 msgid "|yt21|"
 msgstr "|yt21en|"
 
-#: ../../demo/calcfunc.rst:102
+#: ../../demo/calcfunc.rst:116
 msgid "NEB法"
 msgstr "NEB method"
 
-#: ../../demo/calcfunc.rst:104
+#: ../../demo/calcfunc.rst:118
 msgid "|yt22|"
 msgstr "|yt22en|"
 
-#: ../../demo/calcfunc.rst:118
+#: ../../demo/calcfunc.rst:134
 msgid "フォノン計算"
 msgstr "Phonon calculation"
 
-#: ../../demo/calcfunc.rst:120
+#: ../../demo/calcfunc.rst:136
 msgid "|yt23|"
 msgstr "|yt23en|"
 
@@ -94,51 +94,51 @@ msgstr "|yt23en|"
 msgid "計算方法"
 msgstr "Method of calculation"
 
-#: ../../demo/calcmethod.rst:6
+#: ../../demo/calcmethod.rst:8
 msgid "分子構造検索"
 msgstr "Molecular structural search"
 
-#: ../../demo/calcmethod.rst:8
+#: ../../demo/calcmethod.rst:10
 msgid "|yt01|"
 msgstr "|yt01en|"
 
-#: ../../demo/calcmethod.rst:22
+#: ../../demo/calcmethod.rst:26
 msgid "インプットファイル作成"
 msgstr "Making input file"
 
-#: ../../demo/calcmethod.rst:24
+#: ../../demo/calcmethod.rst:28
 msgid "|yt02|"
 msgstr "|yt02en|"
 
-#: ../../demo/calcmethod.rst:38
+#: ../../demo/calcmethod.rst:44
 msgid "ローカルマシンでの計算"
 msgstr "Calculation on the local machine"
 
-#: ../../demo/calcmethod.rst:40
+#: ../../demo/calcmethod.rst:46
 msgid "|yt03|"
 msgstr "|yt03en|"
 
-#: ../../demo/calcmethod.rst:54
+#: ../../demo/calcmethod.rst:62
 msgid "計算サーバーでの計算"
 msgstr "Calculation on servers"
 
-#: ../../demo/calcmethod.rst:56
+#: ../../demo/calcmethod.rst:64
 msgid "|yt04|"
 msgstr "|yt04en|"
 
-#: ../../demo/calcmethod.rst:70
+#: ../../demo/calcmethod.rst:80
 msgid "Quantum ESPRESSOで分子動力学計算"
 msgstr "Molecular dynamics calculation with Quantum ESPRESSO"
 
-#: ../../demo/calcmethod.rst:72
+#: ../../demo/calcmethod.rst:82
 msgid "|yt05|"
 msgstr "|yt05en|"
 
-#: ../../demo/calcmethod.rst:87
+#: ../../demo/calcmethod.rst:99
 msgid "LAMMPSで分子動力学計算"
 msgstr "Molecular dynamics calculation with LAMMPS"
 
-#: ../../demo/calcmethod.rst:89
+#: ../../demo/calcmethod.rst:101
 msgid "|yt06|"
 msgstr "|yt06en|"
 
@@ -146,11 +146,11 @@ msgstr "|yt06en|"
 msgid "デザイン"
 msgstr "Changing display design"
 
-#: ../../demo/design.rst:6
+#: ../../demo/design.rst:8
 msgid "分子の表示デザインの変更"
 msgstr "Change the displayed molecular design"
 
-#: ../../demo/design.rst:8
+#: ../../demo/design.rst:10
 msgid "|yt24|"
 msgstr "|yt24en|"
 
@@ -158,83 +158,161 @@ msgstr "|yt24en|"
 msgid "モデリング機能"
 msgstr "Modeling function"
 
-#: ../../demo/modelingfunc.rst:6
+#: ../../demo/modelingfunc.rst:8
 msgid "セル変換"
 msgstr "Cell conversion"
 
-#: ../../demo/modelingfunc.rst:8
+#: ../../demo/modelingfunc.rst:10
 msgid "|yt07|"
 msgstr "|yt07en|"
 
-#: ../../demo/modelingfunc.rst:22
+#: ../../demo/modelingfunc.rst:26
 msgid "元素置換"
 msgstr "Element substitution"
 
-#: ../../demo/modelingfunc.rst:24
+#: ../../demo/modelingfunc.rst:28
 msgid "|yt08|"
 msgstr "|yt08en|"
 
-#: ../../demo/modelingfunc.rst:38
+#: ../../demo/modelingfunc.rst:44
 msgid "スーパーセルモデルの作成"
 msgstr "Making of the super cell model"
 
-#: ../../demo/modelingfunc.rst:40
+#: ../../demo/modelingfunc.rst:46
 msgid "|yt09|"
 msgstr "|yt09en|"
 
-#: ../../demo/modelingfunc.rst:54
+#: ../../demo/modelingfunc.rst:62
 msgid "スラブモデルの作成"
 msgstr "Making of the slab model"
 
-#: ../../demo/modelingfunc.rst:56
+#: ../../demo/modelingfunc.rst:64
 msgid "|yt10|"
 msgstr "|yt10en|"
 
-#: ../../demo/modelingfunc.rst:70
+#: ../../demo/modelingfunc.rst:80
 msgid "表面への小分子吸着"
 msgstr "Small molecule adsorption on the surface"
 
-#: ../../demo/modelingfunc.rst:72
+#: ../../demo/modelingfunc.rst:82
 msgid "|yt11|"
 msgstr "|yt11en|"
 
-#: ../../demo/modelingfunc.rst:86
+#: ../../demo/modelingfunc.rst:98
 msgid "界面モデルの作成"
 msgstr "Making of the interface model"
 
-#: ../../demo/modelingfunc.rst:88
+#: ../../demo/modelingfunc.rst:100
 msgid "|yt12|"
 msgstr "|yt12en|"
 
-#: ../../demo/modelingfunc.rst:102
+#: ../../demo/modelingfunc.rst:116
 msgid "界面ビルダーの作成"
 msgstr "Making of the interface builder"
 
-#: ../../demo/modelingfunc.rst:104
+#: ../../demo/modelingfunc.rst:118
 msgid "|yt13|"
 msgstr "|yt13en|"
 
-#: ../../demo/modelingfunc.rst:118
+#: ../../demo/modelingfunc.rst:134
 msgid "溶媒分子充填"
 msgstr "Solvent molecule packing"
 
-#: ../../demo/modelingfunc.rst:120
+#: ../../demo/modelingfunc.rst:136
 msgid "|yt14|"
 msgstr "|yt14en|"
 
-#: ../../demo/modelingfunc.rst:134
+#: ../../demo/modelingfunc.rst:152
 msgid "有機分子の作成"
 msgstr "Making of the organic molecule"
 
-#: ../../demo/modelingfunc.rst:136
+#: ../../demo/modelingfunc.rst:154
 msgid "|yt15|"
 msgstr "|yt15en|"
 
-#: ../../demo/modelingfunc.rst:150
+#: ../../demo/modelingfunc.rst:170
 msgid "高分子モデラー"
 msgstr "Polymer modeler"
 
-#: ../../demo/modelingfunc.rst:152
+#: ../../demo/modelingfunc.rst:172
 msgid "|yt25|"
 msgstr "|yt25en|"
+
+#: ../../demo/walkthrough.rst:4
+msgid "通しのデモ"
+msgstr "Walkthrough Demos"
+
+#: ../../demo/walkthrough.rst:6
+msgid "計算の準備から結果の確認までを、通して操作するデモンストレーション動画です。各動画は、イントロダクションとNanoLaboの特徴の紹介から始まります。デモの部分から見る場合は、動画の下のリンクから再生してください。"
+msgstr "These demonstration videos walk through the whole process, from preparing a calculation to reviewing the results. Each video starts with an introduction and an overview of the features of NanoLabo. To jump to the demonstration, use the links below each video."
+
+#: ../../demo/walkthrough.rst:11
+msgid "第一原理計算と古典分子動力学計算"
+msgstr "DFT and MD calculations"
+
+#: ../../demo/walkthrough.rst:13
+msgid "|ytw01|"
+msgstr "|ytw01en|"
+
+#: ../../demo/walkthrough.rst:15
+msgid ""
+"`デモ①：Si単結晶の第一原理計算（04:34～） "
+"<https://www.youtube.com/watch?v=XkbBsYOw9Q8&t=274s>`__"
+msgstr "`Demo 1: DFT calculation of Si single crystal (from 04:00) <https://www.youtube.com/watch?v=CVWXCMgO4Q4&t=240s>`__"
+
+#: ../../demo/walkthrough.rst:16
+msgid ""
+"`デモ②：Cu単結晶の分子動力学計算（15:50～） "
+"<https://www.youtube.com/watch?v=XkbBsYOw9Q8&t=950s>`__"
+msgstr "`Demo 2: Molecular dynamics of Cu single crystal (from 14:39) <https://www.youtube.com/watch?v=CVWXCMgO4Q4&t=879s>`__"
+
+#: ../../demo/walkthrough.rst:33
+msgid "結晶・スラブ・分子のモデリング"
+msgstr "Modeling of crystals, slabs, and molecules"
+
+#: ../../demo/walkthrough.rst:35
+msgid "|ytw02|"
+msgstr "|ytw02en|"
+
+#: ../../demo/walkthrough.rst:37
+msgid ""
+"`デモ①：結晶構造のモデリング（04:35～） "
+"<https://www.youtube.com/watch?v=Ha2Tri9CLlg&t=275s>`__"
+msgstr "`Demo 1: Modeling of the crystal structure (from 04:00) <https://www.youtube.com/watch?v=hc3_1irWtf0&t=240s>`__"
+
+#: ../../demo/walkthrough.rst:38
+msgid ""
+"`デモ②：スラブのモデリング（12:06～） "
+"<https://www.youtube.com/watch?v=Ha2Tri9CLlg&t=726s>`__"
+msgstr "`Demo 2: Modeling of the slab (from 11:18) <https://www.youtube.com/watch?v=hc3_1irWtf0&t=678s>`__"
+
+#: ../../demo/walkthrough.rst:39
+msgid ""
+"`デモ③：分子のモデリング（20:00～） "
+"<https://www.youtube.com/watch?v=Ha2Tri9CLlg&t=1200s>`__"
+msgstr "`Demo 3: Modeling of the molecule (from 18:59) <https://www.youtube.com/watch?v=hc3_1irWtf0&t=1139s>`__"
+
+#: ../../demo/walkthrough.rst:56
+msgid "NEB計算"
+msgstr "NEB calculation"
+
+#: ../../demo/walkthrough.rst:58
+msgid "|ytw03|"
+msgstr "|ytw03en|"
+
+#: ../../demo/walkthrough.rst:60
+msgid "`NEB計算のデモ（04:20～） <https://www.youtube.com/watch?v=mWOFDDlnnko&t=260s>`__"
+msgstr "`Demonstration of NEB calculation (from 03:48) <https://www.youtube.com/watch?v=4zWuMtNwaVU&t=228s>`__"
+
+#: ../../demo/walkthrough.rst:77
+msgid "ヤング率計算"
+msgstr "Young's modulus calculation"
+
+#: ../../demo/walkthrough.rst:79
+msgid "|ytw04|"
+msgstr "|ytw04en|"
+
+#: ../../demo/walkthrough.rst:81
+msgid "`ヤング率計算のデモ（04:12～） <https://www.youtube.com/watch?v=qKYwxxsHvvA&t=252s>`__"
+msgstr "`Demonstration of Young's modulus calculation (from 03:48) <https://www.youtube.com/watch?v=4AEqql8uwsU&t=228s>`__"
 

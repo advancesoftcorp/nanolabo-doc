@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 18:45+0900\n"
+"POT-Creation-Date: 2026-12-03 16:16+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -74,8 +74,12 @@ msgid "分子の構造をデータベースから探す"
 msgstr "Find a molecular structure in a database"
 
 #: ../../howto.rst:25
-msgid "同じ検索欄から、PubChemを検索できます（\\ :ref:`materialsfinder`\\ ）。"
-msgstr "You can search PubChem from the same search box (:ref:`materialsfinder`)."
+msgid ""
+"同じ検索欄から、PubChemを検索できます（\\ :ref:`materialsfinder`\\ ）。（動画：\\ :ref:`分子構造検索 "
+"<demo_search>`\\ ）"
+msgstr ""
+"You can search PubChem from the same search box (:ref:`materialsfinder`)."
+" (Video: :ref:`Molecular structural search <demo_search>`)"
 
 #: ../../howto.rst:26
 msgid "手元の構造ファイル（CIF・POSCAR・XYZ等）を開く"
@@ -106,10 +110,13 @@ msgid "有機分子を描いて作る"
 msgstr "Draw an organic molecule"
 
 #: ../../howto.rst:31
-msgid "分子エディター（JSME）で作図します（\\ :ref:`createmolecule`\\ 、\\ :ref:`drawing`\\ ）。"
+msgid ""
+"分子エディター（JSME）で作図します（\\ :ref:`createmolecule`\\ 、\\ :ref:`drawing`\\ "
+"）。（動画：\\ :ref:`有機分子の作成 <demo_drawing>`\\ ）"
 msgstr ""
 "Draw it with the molecule editor (JSME) (:ref:`createmolecule`, "
-":ref:`drawing`)."
+":ref:`drawing`). (Video: :ref:`Making of the organic molecule "
+"<demo_drawing>`)"
 
 #: ../../howto.rst:32
 msgid "言葉で指示してモデルを作る"
@@ -130,26 +137,34 @@ msgstr "Create a supercell"
 #: ../../howto.rst:47
 msgid ""
 "モデラーの :guilabel:`Cell` タブを使います（\\ :ref:`supercell`\\ 、\\ "
-":ref:`nondiagsupercell`\\ ）。"
+":ref:`nondiagsupercell`\\ ）。（動画：\\ :ref:`スーパーセルモデルの作成 <demo_supercell>`\\"
+" ）"
 msgstr ""
 "Use the :guilabel:`Cell` tab of the modeler (:ref:`supercell`, "
-":ref:`nondiagsupercell`)."
+":ref:`nondiagsupercell`). (Video: :ref:`Making of the super cell model "
+"<demo_supercell>`)"
 
 #: ../../howto.rst:48
 msgid "基本単位胞（Primitive Cell）・標準単位胞（Standard Cell）に変換する"
 msgstr "Convert to a primitive cell or standard cell"
 
 #: ../../howto.rst:49
-msgid "モデラーの :guilabel:`Crystal` タブを使います（\\ :ref:`conversion`\\ ）。"
-msgstr "Use the :guilabel:`Crystal` tab of the modeler (:ref:`conversion`)."
+msgid ""
+"モデラーの :guilabel:`Crystal` タブを使います（\\ :ref:`conversion`\\ ）。（動画：\\ "
+":ref:`セル変換 <demo_conversion>`\\ ）"
+msgstr ""
+"Use the :guilabel:`Crystal` tab of the modeler (:ref:`conversion`). "
+"(Video: :ref:`Cell conversion <demo_conversion>`)"
 
 #: ../../howto.rst:50
 msgid "元素を置換する（不純物・ドープ）"
 msgstr "Substitute elements (impurities, doping)"
 
 #: ../../howto.rst:51
-msgid ":ref:`substitution`"
+msgid ":ref:`substitution`\\ （動画：\\ :ref:`元素置換 <demo_substitution>`\\ ）"
 msgstr ""
+":ref:`substitution` (Video: :ref:`Element substitution "
+"<demo_substitution>`)"
 
 #: ../../howto.rst:52
 msgid "空孔（点欠陥）を作る"
@@ -164,42 +179,58 @@ msgid "表面（スラブ）モデルを作る"
 msgstr "Create a surface (slab) model"
 
 #: ../../howto.rst:55
-msgid "結晶面をミラー指数で指定し、スラブと真空層の厚さを調整して作成します（\\ :ref:`slab`\\ ）。"
+msgid ""
+"結晶面をミラー指数で指定し、スラブと真空層の厚さを調整して作成します（\\ :ref:`slab`\\ ）。（動画：\\ "
+":ref:`スラブモデルの作成 <demo_slab>`\\ ）"
 msgstr ""
 "Specify the crystal plane by Miller indices, then adjust the thickness of"
-" the slab and the vacuum layer (:ref:`slab`)."
+" the slab and the vacuum layer (:ref:`slab`). (Video: :ref:`Making of the"
+" slab model <demo_slab>`)"
 
 #: ../../howto.rst:56
 msgid "表面に分子を吸着させる"
 msgstr "Adsorb molecules on a surface"
 
 #: ../../howto.rst:57
-msgid ":ref:`adsorption`"
+msgid ":ref:`adsorption`\\ （動画：\\ :ref:`表面への小分子吸着 <demo_adsorption>`\\ ）"
 msgstr ""
+":ref:`adsorption` (Video: :ref:`Small molecule adsorption on the surface "
+"<demo_adsorption>`)"
 
 #: ../../howto.rst:58
 msgid "2つの結晶の界面モデルを作る"
 msgstr "Create an interface model of two crystals"
 
 #: ../../howto.rst:59
-msgid ":guilabel:`[Pro版]` :ref:`interface`"
-msgstr ":guilabel:`[Pro]` :ref:`interface`"
+msgid ""
+":guilabel:`[Pro版]` :ref:`interface`\\ （動画：\\ :ref:`界面モデルの作成 "
+"<demo_interface>`、:ref:`界面ビルダーの作成 <demo_interfacebuilder>`\\ ）"
+msgstr ""
+":guilabel:`[Pro]` :ref:`interface` (Videos: :ref:`Making of the interface"
+" model <demo_interface>`, :ref:`Making of the interface builder "
+"<demo_interfacebuilder>`)"
 
 #: ../../howto.rst:60
 msgid "液体・溶媒分子を詰めたモデルを作る"
 msgstr "Create a model filled with liquid or solvent molecules"
 
 #: ../../howto.rst:61
-msgid "分子充填を使います（\\ :ref:`packing`\\ ）。"
-msgstr "Use molecule packing (:ref:`packing`)."
+msgid "分子充填を使います（\\ :ref:`packing`\\ ）。（動画：\\ :ref:`溶媒分子充填 <demo_packing>`\\ ）"
+msgstr ""
+"Use molecule packing (:ref:`packing`). (Video: :ref:`Solvent molecule "
+"packing <demo_packing>`)"
 
 #: ../../howto.rst:62
 msgid "高分子を詰めたモデルを作る"
 msgstr "Create a model filled with polymers"
 
 #: ../../howto.rst:63
-msgid ":guilabel:`[Pro版]` :ref:`polymer`"
-msgstr ":guilabel:`[Pro]` :ref:`polymer`"
+msgid ""
+":guilabel:`[Pro版]` :ref:`polymer`\\ （動画：\\ :ref:`高分子モデラー "
+"<demo_polymer>`\\ ）"
+msgstr ""
+":guilabel:`[Pro]` :ref:`polymer` (Video: :ref:`Polymer modeler "
+"<demo_polymer>`)"
 
 #: ../../howto.rst:64
 msgid "格子ベクトル・原子位置を数値で調整する"
@@ -274,11 +305,12 @@ msgstr "Obtain the total energy"
 #: ../../howto.rst:103
 msgid ""
 ":guilabel:`SCF` で計算します（\\ :ref:`engine`\\ ）。結果の :guilabel:`SCF.ene` "
-"で収束の様子を確認できます（\\ :ref:`resulttypes_qe`\\ ）。"
+"で収束の様子を確認できます（\\ :ref:`resulttypes_qe`\\ ）。（動画：\\ :ref:`SCF計算 "
+"<demo_scf>`\\ ）"
 msgstr ""
 "Calculate with :guilabel:`SCF` (:ref:`engine`). You can check the "
 "convergence with :guilabel:`SCF.ene` in the results "
-"(:ref:`resulttypes_qe`)."
+"(:ref:`resulttypes_qe`). (Video: :ref:`SCF calculation <demo_scf>`)"
 
 #: ../../howto.rst:104
 msgid "構造を最適化する"
@@ -287,10 +319,11 @@ msgstr "Optimize a structure"
 #: ../../howto.rst:105
 msgid ""
 ":guilabel:`Optimize` で計算します（\\ :ref:`engine`\\ ）。 :guilabel:`Cell's "
-"Optimization` を設定すると、格子定数も最適化できます。"
+"Optimization` を設定すると、格子定数も最適化できます。（動画：\\ :ref:`構造最適化計算 <demo_opt>`\\ ）"
 msgstr ""
 "Calculate with :guilabel:`Optimize` (:ref:`engine`). Lattice constants "
-"can also be optimized by setting :guilabel:`Cell's Optimization`."
+"can also be optimized by setting :guilabel:`Cell's Optimization`. (Video:"
+" :ref:`Structural optimization calculation <demo_opt>`)"
 
 #: ../../howto.rst:106
 msgid "バンド構造を描く"
@@ -299,11 +332,12 @@ msgstr "Plot a band structure"
 #: ../../howto.rst:107
 msgid ""
 ":guilabel:`Band` で計算します。バンドの経路はセルに合わせて自動設定されます（\\ :ref:`kpointpath`\\ "
-"）。手順は\\ :ref:`tutorial`\\ を参照してください。"
+"）。手順は\\ :ref:`tutorial`\\ を参照してください。（動画：\\ :ref:`バンド構造の表示 <demo_band>`\\ "
+"）"
 msgstr ""
 "Calculate with :guilabel:`Band`. The band path is set automatically "
 "according to the cell (:ref:`kpointpath`). For the procedure, see "
-":ref:`tutorial`."
+":ref:`tutorial`. (Video: :ref:`Display of band structure <demo_band>`)"
 
 #: ../../howto.rst:108
 msgid "バンドギャップを調べる"
@@ -324,10 +358,11 @@ msgstr "Plot the density of states (DOS) and projected DOS (PDOS)"
 #: ../../howto.rst:111
 msgid ""
 ":guilabel:`DOS` で計算します。PDOSは元素・軌道を選んで表示できます（\\ :doc:`usage/resultpdos`\\ "
-"）。"
+"）。（動画：\\ :ref:`状態密度の表示 <demo_dos>`\\ ）"
 msgstr ""
 "Calculate with :guilabel:`DOS`. PDOS can be displayed by selecting "
-"elements and orbitals (:doc:`usage/resultpdos`)."
+"elements and orbitals (:doc:`usage/resultpdos`). (Video: :ref:`Display of"
+" density of states <demo_dos>`)"
 
 #: ../../howto.rst:112
 msgid "電荷密度・ポテンシャル・波動関数を3Dで見る"
@@ -441,8 +476,8 @@ msgstr ""
 "interfaces"
 
 #: ../../howto.rst:131
-msgid "ESM法を使います（\\ :ref:`esm`\\ ）。"
-msgstr "Use the ESM method (:ref:`esm`)."
+msgid "ESM法を使います（\\ :ref:`esm`\\ ）。（動画：\\ :ref:`ESM法 <demo_esm>`\\ ）"
+msgstr "Use the ESM method (:ref:`esm`). (Video: :ref:`ESM method <demo_esm>`)"
 
 #: ../../howto.rst:132
 msgid "擬ポテンシャルを選ぶ・追加する"
@@ -469,8 +504,12 @@ msgid "光吸収スペクトル（UV-可視）・誘電関数を求める"
 msgstr "Obtain optical absorption spectra (UV-visible) and dielectric functions"
 
 #: ../../howto.rst:149
-msgid ":guilabel:`TD-DFT` で計算します（\\ :ref:`tddft`\\ ）。"
-msgstr "Calculate with :guilabel:`TD-DFT` (:ref:`tddft`)."
+msgid ""
+":guilabel:`TD-DFT` で計算します（\\ :ref:`tddft`\\ ）。（動画：\\ :ref:`TDDFT計算 "
+"<demo_tddft>`\\ ）"
+msgstr ""
+"Calculate with :guilabel:`TD-DFT` (:ref:`tddft`). (Video: :ref:`TDDFT "
+"calculation <demo_tddft>`)"
 
 #: ../../howto.rst:150
 msgid "電子エネルギー損失スペクトル（EELS）を求める"
@@ -501,8 +540,12 @@ msgid "フォノン分散・フォノン状態密度を求める"
 msgstr "Obtain phonon dispersion and phonon density of states"
 
 #: ../../howto.rst:157
-msgid ":guilabel:`Ph. Dispersion` で設定します（\\ :ref:`phdisp`\\ ）。"
-msgstr "Set them up with :guilabel:`Ph. Dispersion` (:ref:`phdisp`)."
+msgid ""
+":guilabel:`Ph. Dispersion` で設定します（\\ :ref:`phdisp`\\ ）。（動画：\\ "
+":ref:`フォノン計算 <demo_phonon>`\\ ）"
+msgstr ""
+"Set them up with :guilabel:`Ph. Dispersion` (:ref:`phdisp`). (Video: "
+":ref:`Phonon calculation <demo_phonon>`)"
 
 #: ../../howto.rst:158
 msgid "赤外（IR）スペクトル・振動モードを見る"
@@ -527,11 +570,9 @@ msgstr "Obtain the path and energy barrier of a reaction or diffusion"
 #: ../../howto.rst:173
 msgid ""
 "NEB法を使います（\\ :ref:`neb`\\ ）。結果の :guilabel:`NEB.ene` でエネルギー障壁を、 "
-":guilabel:`NEB.movie` で経路を確認できます。"
-msgstr ""
-"Use the NEB method (:ref:`neb`). You can check the energy barrier with "
-":guilabel:`NEB.ene` and the path with :guilabel:`NEB.movie` in the "
-"results."
+":guilabel:`NEB.movie` で経路を確認できます。（動画：\\ :ref:`NEB法 "
+"<demo_neb>`、:ref:`demo_nebcalc`\\ ）"
+msgstr "Use the NEB method (:ref:`neb`). You can check the energy barrier with :guilabel:`NEB.ene` and the path with :guilabel:`NEB.movie` in the results. (Videos: :ref:`NEB method <demo_neb>`, :ref:`demo_nebcalc`)"
 
 #: ../../howto.rst:178
 msgid "分子動力学計算を行う"
@@ -544,10 +585,11 @@ msgstr "Perform first-principles molecular dynamics"
 #: ../../howto.rst:187
 msgid ""
 "Quantum ESPRESSOの :guilabel:`MD` で計算します。Car-Parrinello法も使えます（\\ "
-":ref:`cpmd`\\ ）。"
+":ref:`cpmd`\\ ）。（動画：\\ :ref:`Quantum ESPRESSOで分子動力学計算 <demo_qemd>`\\ ）"
 msgstr ""
 "Calculate with :guilabel:`MD` of Quantum ESPRESSO. The Car-Parrinello "
-"method is also available (:ref:`cpmd`)."
+"method is also available (:ref:`cpmd`). (Video: :ref:`Molecular dynamics "
+"calculation with Quantum ESPRESSO <demo_qemd>`)"
 
 #: ../../howto.rst:188
 msgid "古典分子動力学計算を行う"
@@ -557,11 +599,9 @@ msgstr "Perform classical molecular dynamics"
 msgid ""
 "LAMMPSを使い、力場（\\ :ref:`forcefield`\\ ）と計算過程（\\ :ref:`scheme`\\ ）を設定します。 "
 ":guilabel:`Scheme` の :guilabel:`Type of Calculation` は "
-":guilabel:`Molecular Dynamics` にします。"
-msgstr ""
-"Use LAMMPS and set the force field (:ref:`forcefield`) and the "
-"calculation scheme (:ref:`scheme`). Set :guilabel:`Type of Calculation` "
-"in :guilabel:`Scheme` to :guilabel:`Molecular Dynamics`."
+":guilabel:`Molecular Dynamics` にします。（動画：\\ :ref:`LAMMPSで分子動力学計算 "
+"<demo_lammpsmd>`、:ref:`demo_dftmd`\\ ）"
+msgstr "Use LAMMPS and set the force field (:ref:`forcefield`) and the calculation scheme (:ref:`scheme`). Set :guilabel:`Type of Calculation` in :guilabel:`Scheme` to :guilabel:`Molecular Dynamics`. (Videos: :ref:`Molecular dynamics calculation with LAMMPS <demo_lammpsmd>`, :ref:`demo_dftmd`)"
 
 #: ../../howto.rst:190
 msgid "力場を使って構造を最適化する"
@@ -618,8 +658,10 @@ msgid "電場・外力をかける、セルを変形させる"
 msgstr "Apply electric fields or external forces, or deform the cell"
 
 #: ../../howto.rst:199
-msgid "LAMMPSの :guilabel:`Option` で設定します（\\ :ref:`option`\\ ）。"
-msgstr "Set them in :guilabel:`Option` of LAMMPS (:ref:`option`)."
+msgid ""
+"LAMMPSの :guilabel:`Option` で設定します（\\ :ref:`option`\\ ）。（動画：\\ "
+":ref:`demo_young`\\ ）"
+msgstr "Set them in :guilabel:`Option` of LAMMPS (:ref:`option`). (Video: :ref:`demo_young`)"
 
 #: ../../howto.rst:200
 msgid "拡散係数・平均二乗変位（MSD）を求める"
@@ -748,8 +790,10 @@ msgid "自分のパソコンで計算を実行する"
 msgstr "Run calculations on your own computer"
 
 #: ../../howto.rst:249
-msgid ":doc:`usage/calculation`"
+msgid ":doc:`usage/calculation`\\ （動画：\\ :ref:`ローカルマシンでの計算 <demo_local>`\\ ）"
 msgstr ""
+":doc:`usage/calculation` (Video: :ref:`Calculation on the local machine "
+"<demo_local>`)"
 
 #: ../../howto.rst:250
 msgid "ローカルのジョブ管理システムで計算を実行する"
@@ -764,8 +808,12 @@ msgid "計算サーバー・スパコンで計算を実行する"
 msgstr "Run calculations on a calculation server or supercomputer"
 
 #: ../../howto.rst:253
-msgid "SSHサーバーを設定します（\\ :doc:`usage/sshserver`\\ ）。"
-msgstr "Configure an SSH server (:doc:`usage/sshserver`)."
+msgid ""
+"SSHサーバーを設定します（\\ :doc:`usage/sshserver`\\ ）。（動画：\\ :ref:`計算サーバーでの計算 "
+"<demo_server>`\\ ）"
+msgstr ""
+"Configure an SSH server (:doc:`usage/sshserver`). (Video: "
+":ref:`Calculation on servers <demo_server>`)"
 
 #: ../../howto.rst:254
 msgid "SSHで接続できない計算機で計算を実行する"
@@ -821,7 +869,9 @@ msgstr "Investigate the cause of errors"
 msgid ""
 "ログファイル・エラー出力を確認します（\\ :ref:`text`\\ 、\\ :ref:`error`\\ ）。リモート実行の場合は\\ "
 ":doc:`usage/jobtrouble`\\ も参照してください。"
-msgstr "Check the log files and error output (:ref:`text`, :ref:`error`). For remote execution, also see :doc:`usage/jobtrouble`."
+msgstr ""
+"Check the log files and error output (:ref:`text`, :ref:`error`). For "
+"remote execution, also see :doc:`usage/jobtrouble`."
 
 #: ../../howto.rst:266
 msgid "グラフ・画像を保存する"
@@ -909,5 +959,17 @@ msgstr ""
 #~ msgstr "Calculate using GPUs"
 
 #~ msgid ":ref:`localgpu`"
+#~ msgstr ""
+
+#~ msgid ":ref:`substitution`"
+#~ msgstr ""
+
+#~ msgid ":ref:`adsorption`"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`[Pro版]` :ref:`interface`"
+#~ msgstr ":guilabel:`[Pro]` :ref:`interface`"
+
+#~ msgid ":doc:`usage/calculation`"
 #~ msgstr ""
 

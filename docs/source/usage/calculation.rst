@@ -4,6 +4,8 @@
 計算実行
 =====================
 
+動画：:ref:`ローカルマシンでの計算 <demo_local>`
+
 プロジェクト画面左下のメニュー |projectmenuicon| から :guilabel:`Run` をクリックすると、計算ジョブの設定を行う :guilabel:`Run a job` ウィンドウが表示されます。
 
 .. |projectmenuicon| image:: /img/projectmenuicon.png

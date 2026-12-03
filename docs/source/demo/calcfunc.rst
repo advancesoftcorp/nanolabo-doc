@@ -3,6 +3,8 @@
 計算機能
 =========================================
 
+.. _demo_opt:
+
 + 構造最適化計算
 
  |yt16|
@@ -18,6 +20,8 @@
    <div class="youtube">
    <iframe src="https://www.youtube.com/embed/lPijeQt04L4?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
+
+.. _demo_scf:
 
 + SCF計算
 
@@ -35,6 +39,8 @@
    <iframe src="https://www.youtube.com/embed/RfwtdREkOrY?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
 
+.. _demo_dos:
+
 + 状態密度の表示
 
  |yt18|
@@ -50,6 +56,8 @@
    <div class="youtube">
    <iframe src="https://www.youtube.com/embed/ja8QANYIrVU?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
+
+.. _demo_band:
 
 + バンド構造の表示
 
@@ -67,6 +75,8 @@
    <iframe src="https://www.youtube.com/embed/f339M581I8c?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
    </div>
 
+.. _demo_tddft:
+
 + TDDFT計算
 
  |yt20|
@@ -82,6 +92,8 @@
   <div class="youtube">
   <iframe src="https://www.youtube.com/embed/v2-ImbQUsHQ?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
   </div>
+
+.. _demo_esm:
 
 + ESM法
 
@@ -99,6 +111,8 @@
   <iframe src="https://www.youtube.com/embed/y2T-cDtkss0?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
   </div>
 
+.. _demo_neb:
+
 + NEB法
 
  |yt22|
@@ -114,6 +128,8 @@
   <div class="youtube">
   <iframe src="https://www.youtube.com/embed/uCuZVuLmiAc?rel=0&hl=en" frameborder="0" allowfullscreen></iframe>
   </div>
+
+.. _demo_phonon:
 
 + フォノン計算
 

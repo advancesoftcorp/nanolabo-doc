@@ -111,6 +111,8 @@ SevenNetに対応したLAMMPSの実行ファイルはNanoLaboに同梱されて�
 Scheme（計算過程）
 ==============================
 
+動画：:ref:`LAMMPSで分子動力学計算 <demo_lammpsmd>`、:ref:`demo_dftmd`
+
 入力ファイルエディターの :guilabel:`Scheme` で計算過程の設定を行います。画面右下のメニュー |editormenuicon| から :guilabel:`Scheme` をクリックしてください。
 
 .. |editormenuicon| image:: /img/editormenuicon.png

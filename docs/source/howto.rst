@@ -22,13 +22,13 @@
    * - 結晶構造をデータベースから探す
      - 画面右上の検索欄に物質名・化学式を入力し、Materials Projectを検索します（\ :ref:`materialsfinder`\ ）。APIキーの設定が必要です。
    * - 分子の構造をデータベースから探す
-     - 同じ検索欄から、PubChemを検索できます（\ :ref:`materialsfinder`\ ）。
+     - 同じ検索欄から、PubChemを検索できます（\ :ref:`materialsfinder`\ ）。（動画：\ :ref:`分子構造検索 <demo_search>`\ ）
    * - 手元の構造ファイル（CIF・POSCAR・XYZ等）を開く
      - NanoLaboの画面にファイルをドラッグ＆ドロップするか、エクスプローラーからファイルを開きます。対応形式は\ :ref:`filetype`\ を参照してください。
    * - ウェブサイトから構造ファイルをダウンロードして使う
      - 内蔵のウェブブラウザーでダウンロードしたファイルは、エクスプローラーの :guilabel:`Downloads` から開けます（\ :ref:`download`\ ）。
    * - 有機分子を描いて作る
-     - 分子エディター（JSME）で作図します（\ :ref:`createmolecule`\ 、\ :ref:`drawing`\ ）。
+     - 分子エディター（JSME）で作図します（\ :ref:`createmolecule`\ 、\ :ref:`drawing`\ ）。（動画：\ :ref:`有機分子の作成 <demo_drawing>`\ ）
    * - 言葉で指示してモデルを作る
      - Autopilot機能を使います（\ :ref:`autopilot`\ ）。
 
@@ -44,23 +44,23 @@
    * - やりたいこと
      - 方法
    * - スーパーセルを作る
-     - モデラーの :guilabel:`Cell` タブを使います（\ :ref:`supercell`\ 、\ :ref:`nondiagsupercell`\ ）。
+     - モデラーの :guilabel:`Cell` タブを使います（\ :ref:`supercell`\ 、\ :ref:`nondiagsupercell`\ ）。（動画：\ :ref:`スーパーセルモデルの作成 <demo_supercell>`\ ）
    * - 基本単位胞（Primitive Cell）・標準単位胞（Standard Cell）に変換する
-     - モデラーの :guilabel:`Crystal` タブを使います（\ :ref:`conversion`\ ）。
+     - モデラーの :guilabel:`Crystal` タブを使います（\ :ref:`conversion`\ ）。（動画：\ :ref:`セル変換 <demo_conversion>`\ ）
    * - 元素を置換する（不純物・ドープ）
-     - :ref:`substitution`
+     - :ref:`substitution`\ （動画：\ :ref:`元素置換 <demo_substitution>`\ ）
    * - 空孔（点欠陥）を作る
      - :ref:`defect`
    * - 表面（スラブ）モデルを作る
-     - 結晶面をミラー指数で指定し、スラブと真空層の厚さを調整して作成します（\ :ref:`slab`\ ）。
+     - 結晶面をミラー指数で指定し、スラブと真空層の厚さを調整して作成します（\ :ref:`slab`\ ）。（動画：\ :ref:`スラブモデルの作成 <demo_slab>`\ ）
    * - 表面に分子を吸着させる
-     - :ref:`adsorption`
+     - :ref:`adsorption`\ （動画：\ :ref:`表面への小分子吸着 <demo_adsorption>`\ ）
    * - 2つの結晶の界面モデルを作る
-     - :guilabel:`[Pro版]` :ref:`interface`
+     - :guilabel:`[Pro版]` :ref:`interface`\ （動画：\ :ref:`界面モデルの作成 <demo_interface>`、:ref:`界面ビルダーの作成 <demo_interfacebuilder>`\ ）
    * - 液体・溶媒分子を詰めたモデルを作る
-     - 分子充填を使います（\ :ref:`packing`\ ）。
+     - 分子充填を使います（\ :ref:`packing`\ ）。（動画：\ :ref:`溶媒分子充填 <demo_packing>`\ ）
    * - 高分子を詰めたモデルを作る
-     - :guilabel:`[Pro版]` :ref:`polymer`
+     - :guilabel:`[Pro版]` :ref:`polymer`\ （動画：\ :ref:`高分子モデラー <demo_polymer>`\ ）
    * - 格子ベクトル・原子位置を数値で調整する
      - :ref:`latticevector`\ 、\ :ref:`atompositions`\ 、\ :ref:`translation`
    * - 原子を追加・削除・移動する
@@ -100,15 +100,15 @@
    * - やりたいこと
      - 方法
    * - 全エネルギーを求める
-     - :guilabel:`SCF` で計算します（\ :ref:`engine`\ ）。結果の :guilabel:`SCF.ene` で収束の様子を確認できます（\ :ref:`resulttypes_qe`\ ）。
+     - :guilabel:`SCF` で計算します（\ :ref:`engine`\ ）。結果の :guilabel:`SCF.ene` で収束の様子を確認できます（\ :ref:`resulttypes_qe`\ ）。（動画：\ :ref:`SCF計算 <demo_scf>`\ ）
    * - 構造を最適化する
-     - :guilabel:`Optimize` で計算します（\ :ref:`engine`\ ）。 :guilabel:`Cell's Optimization` を設定すると、格子定数も最適化できます。
+     - :guilabel:`Optimize` で計算します（\ :ref:`engine`\ ）。 :guilabel:`Cell's Optimization` を設定すると、格子定数も最適化できます。（動画：\ :ref:`構造最適化計算 <demo_opt>`\ ）
    * - バンド構造を描く
-     - :guilabel:`Band` で計算します。バンドの経路はセルに合わせて自動設定されます（\ :ref:`kpointpath`\ ）。手順は\ :ref:`tutorial`\ を参照してください。
+     - :guilabel:`Band` で計算します。バンドの経路はセルに合わせて自動設定されます（\ :ref:`kpointpath`\ ）。手順は\ :ref:`tutorial`\ を参照してください。（動画：\ :ref:`バンド構造の表示 <demo_band>`\ ）
    * - バンドギャップを調べる
      - :guilabel:`BAND` ・ :guilabel:`DOS` のプロットに、バンドギャップの値が表示されます（\ :ref:`plot`\ ）。
    * - 状態密度（DOS）・部分状態密度（PDOS）を描く
-     - :guilabel:`DOS` で計算します。PDOSは元素・軌道を選んで表示できます（\ :doc:`usage/resultpdos`\ ）。
+     - :guilabel:`DOS` で計算します。PDOSは元素・軌道を選んで表示できます（\ :doc:`usage/resultpdos`\ ）。（動画：\ :ref:`状態密度の表示 <demo_dos>`\ ）
    * - 電荷密度・ポテンシャル・波動関数を3Dで見る
      - :guilabel:`SCF` の :guilabel:`Standard Setting` にある :guilabel:`3D Volumes` で出力する量を選び、結果の :guilabel:`3D` で表示します（\ :ref:`viewer3d`\ ）。差分の表示もできます。
    * - 吸着エネルギーを求める
@@ -128,7 +128,7 @@
    * - イオン・荷電状態を計算する
      - :guilabel:`SCF` の :guilabel:`Charge` で、系の全電荷を設定します。
    * - 表面・界面に電場をかける、電極界面を扱う
-     - ESM法を使います（\ :ref:`esm`\ ）。
+     - ESM法を使います（\ :ref:`esm`\ ）。（動画：\ :ref:`ESM法 <demo_esm>`\ ）
    * - 擬ポテンシャルを選ぶ・追加する
      - :ref:`pseudopotential`
    * - 計算が収束しない
@@ -146,7 +146,7 @@
    * - やりたいこと
      - 方法
    * - 光吸収スペクトル（UV-可視）・誘電関数を求める
-     - :guilabel:`TD-DFT` で計算します（\ :ref:`tddft`\ ）。
+     - :guilabel:`TD-DFT` で計算します（\ :ref:`tddft`\ ）。（動画：\ :ref:`TDDFT計算 <demo_tddft>`\ ）
    * - 電子エネルギー損失スペクトル（EELS）を求める
      - :guilabel:`TD-DFT` でEELSを選びます（\ :ref:`tddft`\ ）。
    * - X線吸収スペクトル（XAFS）を求める
@@ -154,7 +154,7 @@
    * - NMRスペクトルを求める
      - :guilabel:`[Pro版]` :ref:`gipaw`
    * - フォノン分散・フォノン状態密度を求める
-     - :guilabel:`Ph. Dispersion` で設定します（\ :ref:`phdisp`\ ）。
+     - :guilabel:`Ph. Dispersion` で設定します（\ :ref:`phdisp`\ ）。（動画：\ :ref:`フォノン計算 <demo_phonon>`\ ）
    * - 赤外（IR）スペクトル・振動モードを見る
      - :guilabel:`Phonon` の結果の :guilabel:`Phonon.IR` ・ :guilabel:`Phonon.mode` で確認します（\ :ref:`phononmode`\ ）。
 
@@ -170,7 +170,7 @@
    * - やりたいこと
      - 方法
    * - 反応・拡散の経路とエネルギー障壁を求める
-     - NEB法を使います（\ :ref:`neb`\ ）。結果の :guilabel:`NEB.ene` でエネルギー障壁を、 :guilabel:`NEB.movie` で経路を確認できます。
+     - NEB法を使います（\ :ref:`neb`\ ）。結果の :guilabel:`NEB.ene` でエネルギー障壁を、 :guilabel:`NEB.movie` で経路を確認できます。（動画：\ :ref:`NEB法 <demo_neb>`、:ref:`demo_nebcalc`\ ）
 
 .. _howto_md:
 
@@ -184,9 +184,9 @@
    * - やりたいこと
      - 方法
    * - 第一原理分子動力学計算を行う
-     - Quantum ESPRESSOの :guilabel:`MD` で計算します。Car-Parrinello法も使えます（\ :ref:`cpmd`\ ）。
+     - Quantum ESPRESSOの :guilabel:`MD` で計算します。Car-Parrinello法も使えます（\ :ref:`cpmd`\ ）。（動画：\ :ref:`Quantum ESPRESSOで分子動力学計算 <demo_qemd>`\ ）
    * - 古典分子動力学計算を行う
-     - LAMMPSを使い、力場（\ :ref:`forcefield`\ ）と計算過程（\ :ref:`scheme`\ ）を設定します。 :guilabel:`Scheme` の :guilabel:`Type of Calculation` は :guilabel:`Molecular Dynamics` にします。
+     - LAMMPSを使い、力場（\ :ref:`forcefield`\ ）と計算過程（\ :ref:`scheme`\ ）を設定します。 :guilabel:`Scheme` の :guilabel:`Type of Calculation` は :guilabel:`Molecular Dynamics` にします。（動画：\ :ref:`LAMMPSで分子動力学計算 <demo_lammpsmd>`、:ref:`demo_dftmd`\ ）
    * - 力場を使って構造を最適化する
      - LAMMPSの :guilabel:`Scheme` で、 :guilabel:`Type of Calculation` を :guilabel:`Optimization` （原子座標のみ）または :guilabel:`Optimization with Cell` （セルと原子座標）に設定します（\ :ref:`scheme`\ ）。
    * - 有機分子・高分子の力場を割り当てる
@@ -196,7 +196,7 @@
    * - 温度・圧力を制御する（NVT・NPT等）
      - LAMMPSの :guilabel:`Scheme` で設定します（\ :ref:`scheme`\ ）。
    * - 電場・外力をかける、セルを変形させる
-     - LAMMPSの :guilabel:`Option` で設定します（\ :ref:`option`\ ）。
+     - LAMMPSの :guilabel:`Option` で設定します（\ :ref:`option`\ ）。（動画：\ :ref:`demo_young`\ ）
    * - 拡散係数・平均二乗変位（MSD）を求める
      - LAMMPSの :guilabel:`Scheme` の :guilabel:`Statistical Properties` で設定します（\ :ref:`scheme`\ 、\ :ref:`resulttypes_lammps`\ ）。
    * - 動径分布関数（RDF）を求める
@@ -246,11 +246,11 @@
    * - やりたいこと
      - 方法
    * - 自分のパソコンで計算を実行する
-     - :doc:`usage/calculation`
+     - :doc:`usage/calculation`\ （動画：\ :ref:`ローカルマシンでの計算 <demo_local>`\ ）
    * - ローカルのジョブ管理システムで計算を実行する
      - ローカルジョブマネージャーで、PBS・SLURM・PJMを設定します（\ :ref:`localjobmanager`\ ）。
    * - 計算サーバー・スパコンで計算を実行する
-     - SSHサーバーを設定します（\ :doc:`usage/sshserver`\ ）。
+     - SSHサーバーを設定します（\ :doc:`usage/sshserver`\ ）。（動画：\ :ref:`計算サーバーでの計算 <demo_server>`\ ）
    * - SSHで接続できない計算機で計算を実行する
      - :ref:`lambdaserver`
    * - Advance/NeuralMDの力場の学習・分子動力学計算でGPUを使う

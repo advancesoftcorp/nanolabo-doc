@@ -7,6 +7,7 @@
 .. toctree::
    :maxdepth: 2
 
+   demo/walkthrough
    demo/calcmethod
    demo/modelingfunc
    demo/calcfunc
