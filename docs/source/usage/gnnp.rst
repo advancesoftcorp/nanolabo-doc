@@ -232,6 +232,10 @@ NanoLaboへの設定
 
       export LD_LIBRARY_PATH=(condaのインストール先)/envs/(仮想環境名)/lib:$LD_LIBRARY_PATH
 
+     GNN力場の計算はMPI並列に対応していません。ジョブスクリプトでMPIのプロセス数を1にし、OpenMPのスレッド数（ :envvar:`OMP_NUM_THREADS` ）で並列数を指定してください。例えばSLURMの場合は、 ``--ntasks-per-node=1`` とし、 ``--cpus-per-task`` にスレッド数を指定します。
+
+     また、計算サーバーがインターネットに接続できない場合、学習済みモデルの自動ダウンロードができません。事前にモデルデータを計算サーバー上に用意してください（\ :ref:`gnnperror`\ ）。
+
 .. |mainmenuicon| image:: /img/mainmenuicon.png
 .. |gearicon| image:: /img/gear.png
 

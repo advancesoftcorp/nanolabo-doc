@@ -98,6 +98,8 @@ LinuxマシンでGPUが搭載されている場合、Advance/NeuralMD関連の�
 
 計算が正常に実行できなかった場合、 :guilabel:`Error` ウィンドウが表示されます。エラーの内容を確認するには、プロジェクト画面を開き、 :guilabel:`CRASH` や :guilabel:`ERR` をクリックして、エラーログを表示してください。（結果画面が表示されていない場合は、まず左下のメニュー |projectmenuicon| から :guilabel:`Result` をクリックしてください。）
 
+リモート実行でジョブの投入や実行に失敗する場合は、\ :doc:`jobtrouble`\ を参照してください。
+
 .. _frequent_mistake:
 
 よくある設定ミス

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 18:14+0900\n"
+"POT-Creation-Date: 2026-12-02 18:45+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -677,7 +677,7 @@ msgstr ""
 ":menuselection:`Properties --> LAMMPS` from the top left icon "
 "|mainmenuicon| and toggle the :guilabel:`Input File Editor` setting."
 
-#: ../../usage/calculation.rst:43 ../../usage/gnnp.rst:235
+#: ../../usage/calculation.rst:43 ../../usage/gnnp.rst:239
 #: ../../usage/initial.rst:67 ../../usage/inputeditorlammps.rst:201
 #: ../../usage/inputeditorqe.rst:36 ../../usage/inputeditortb3.rst:52
 #: ../../usage/jupyter.rst:48 ../../usage/modeler.rst:284
@@ -859,15 +859,19 @@ msgstr ""
 "shown, first click :guilabel:`Result` on the menu |projectmenuicon| in "
 "the lower left.)"
 
-#: ../../usage/calculation.rst:104
+#: ../../usage/calculation.rst:101
+msgid "リモート実行でジョブの投入や実行に失敗する場合は、\\ :doc:`jobtrouble`\\ を参照してください。"
+msgstr "If submitting or running a job fails in remote execution, see :doc:`jobtrouble`."
+
+#: ../../usage/calculation.rst:106
 msgid "よくある設定ミス"
 msgstr "Common configuration mistakes"
 
-#: ../../usage/calculation.rst:106
+#: ../../usage/calculation.rst:108
 msgid "過剰なプロセス数"
 msgstr "Excessive number of processes"
 
-#: ../../usage/calculation.rst:108
+#: ../../usage/calculation.rst:110
 msgid "計算の種類により、MPI並列（プロセス並列）数には上限があります。一般に計算対象のモデルサイズが小さいほど並列化の上限は小さくなり、並列数を大きく設定しすぎるとエラー終了するなどの問題が生じます。"
 msgstr ""
 "The number of MPI parallels (process parallels) that can be utilized is "
@@ -876,7 +880,7 @@ msgstr ""
 "the limit for parallelization is set. Setting the parallel number too "
 "high may result in errors and other operational issues."
 
-#: ../../usage/calculation.rst:110
+#: ../../usage/calculation.rst:112
 msgid ""
 "プロセス数は、ローカル実行時は :guilabel:`#Processes` 、リモート実行時は ``mpirun`` "
 "コマンドの引数等で設定します。"
@@ -885,11 +889,11 @@ msgstr ""
 ":guilabel:`#Processes` . For remote execution, it is through the "
 "arguments provided to the ``mpirun`` command or similar commands."
 
-#: ../../usage/calculation.rst:112
+#: ../../usage/calculation.rst:114
 msgid "過剰なスレッド数"
 msgstr "Excessive number of threads"
 
-#: ../../usage/calculation.rst:114
+#: ../../usage/calculation.rst:116
 msgid "スレッド数は通常、1プロセスあたりの数で指定します。MPI並列（プロセス並列）とOpenMP並列（スレッド並列）を併用する場合、スレッドの総数はプロセス並列数×スレッド並列数となり、この数がCPUコア数を超えると、計算が著しく遅くなったり、エラー終了するなどの問題が生じます。"
 msgstr ""
 "The number of threads is typically specified per process. When using MPI "
@@ -900,7 +904,7 @@ msgstr ""
 "computational slowdowns or even errors, due to overloading the system's "
 "processing capabilities."
 
-#: ../../usage/calculation.rst:116
+#: ../../usage/calculation.rst:118
 msgid ""
 "スレッド数は、ローカル実行時は :guilabel:`#Threads` 、リモート実行時は環境変数 "
 ":envvar:`OMP_NUM_THREADS` "
@@ -914,11 +918,11 @@ msgstr ""
 "values, which might unintentionally result in an excessive number of "
 "threads being used."
 
-#: ../../usage/calculation.rst:121
+#: ../../usage/calculation.rst:123
 msgid "ファイアウォールの設定"
 msgstr "Firewall configuration"
 
-#: ../../usage/calculation.rst:123
+#: ../../usage/calculation.rst:125
 msgid "Windowsで、実行時にファイアウォールの警告が表示される場合があります。これはMPIライブラリが受信の待ち受けを行うためです。「アクセスを許可する」か、または計算エンジンの実行ファイルをあらかじめファイアウォールの例外に追加しておくことで、警告が表示されなくなります。"
 msgstr ""
 "Firewall warnings may appear on Windows when running the calculation. "
@@ -1672,7 +1676,7 @@ msgstr ""
 "Python` from the |mainmenuicon| located in the upper left corner of the "
 "screen(or |gearicon| button in the Force Field setting screen)."
 
-#: ../../usage/gnnp.rst:236 ../../usage/inputeditor.rst:20
+#: ../../usage/gnnp.rst:240 ../../usage/inputeditor.rst:20
 msgid "gearicon"
 msgstr ""
 
@@ -1759,11 +1763,24 @@ msgstr ""
 "export LD_LIBRARY_PATH=(conda installation destination)/envs/(environment"
 " name)/lib:$LD_LIBRARY_PATH"
 
-#: ../../usage/gnnp.rst:241
+#: ../../usage/gnnp.rst:235
+msgid ""
+"GNN力場の計算はMPI並列に対応していません。ジョブスクリプトでMPIのプロセス数を1にし、OpenMPのスレッド数（ "
+":envvar:`OMP_NUM_THREADS` ）で並列数を指定してください。例えばSLURMの場合は、 ``--ntasks-per-"
+"node=1`` とし、 ``--cpus-per-task`` にスレッド数を指定します。"
+msgstr "GNN force field calculations do not support MPI parallelization. In the job script, set the number of MPI processes to 1 and specify the degree of parallelism with the number of OpenMP threads (:envvar:`OMP_NUM_THREADS`). For example, with SLURM, set ``--ntasks-per-node=1`` and specify the number of threads with ``--cpus-per-task``."
+
+#: ../../usage/gnnp.rst:237
+msgid ""
+"また、計算サーバーがインターネットに接続できない場合、学習済みモデルの自動ダウンロードができません。事前にモデルデータを計算サーバー上に用意してください（\\"
+" :ref:`gnnperror`\\ ）。"
+msgstr "Also, if the calculation server cannot connect to the internet, pre-trained models cannot be downloaded automatically. Prepare the model data on the calculation server in advance (:ref:`gnnperror`)."
+
+#: ../../usage/gnnp.rst:245
 msgid "モデルファイルのインポート"
 msgstr "Importing model files"
 
-#: ../../usage/gnnp.rst:243
+#: ../../usage/gnnp.rst:247
 msgid ""
 "ファインチューニングしたモデルや第三者の配布モデルを使う場合など、 :guilabel:`Model` "
 "リストボックスにないモデルを使いたい場合は、画面左上のアイコン |mainmenuicon| から :menuselection:`Import "
@@ -1779,21 +1796,21 @@ msgstr ""
 "MACE model`). The imported model will be added to the :guilabel:`Model` "
 "list box and will be available for selection."
 
-#: ../../usage/gnnp.rst:248 ../../usage/inputeditortb3.rst:57
+#: ../../usage/gnnp.rst:252 ../../usage/inputeditortb3.rst:57
 msgid "実行時のエラー"
 msgstr "Troubleshooting"
 
-#: ../../usage/gnnp.rst:250
+#: ../../usage/gnnp.rst:254
 msgid "MatGLで、実行時に次のようなエラーが出る場合があります。"
 msgstr "With MatGL, the following error may occur at runtime."
 
-#: ../../usage/gnnp.rst:252
+#: ../../usage/gnnp.rst:256
 msgid ""
 "ValueError: No valid model found in pre-trained_models at "
 "https://github.com/materialsvirtuallab/matgl/raw/main/pretrained_models/."
 msgstr ""
 
-#: ../../usage/gnnp.rst:256
+#: ../../usage/gnnp.rst:260
 msgid "これは実行に必要な学習済みのモデルデータが存在しないというメッセージです。m3gnetパッケージにはモデルデータが含まれていないため、初回実行時にダウンロードを試みますが、インターネット接続に問題があると実行できません。"
 msgstr ""
 "This message suggests that the required pretrained model data for "
@@ -1802,7 +1819,7 @@ msgstr ""
 "if there is a problem with the internet connection, the download cannot "
 "proceed."
 
-#: ../../usage/gnnp.rst:258
+#: ../../usage/gnnp.rst:262
 msgid ""
 "代替として、モデルデータを手動でダウンロードすることもできます。\\ `matglのリポジトリ "
 "<https://github.com/materialsvirtuallab/matgl/tree/main/pretrained_models>`_\\"
@@ -1816,17 +1833,17 @@ msgstr ""
 "model you want to use and save them in :file:`(home "
 "directory)/.cache/matgl/(model name)`\\ ."
 
-#: ../../usage/gnnp.rst:260
+#: ../../usage/gnnp.rst:264
 msgid "Windowsで、実行時に次のようなエラーが出る場合があります。"
 msgstr "On Windows, you may encounter the following error during runtime."
 
-#: ../../usage/gnnp.rst:262
+#: ../../usage/gnnp.rst:266
 msgid ""
 "OMP: Error #15: Initializing libiomp5md.dll, but found libiomp5md.dll "
 "already initialized."
 msgstr ""
 
-#: ../../usage/gnnp.rst:266
+#: ../../usage/gnnp.rst:270
 msgid ""
 "この場合、 :file:`(condaのインストール先)\\\\Library\\\\bin\\\\libiomp5md.dll` "
 "をリネーム（例： :file:`libiomp5md.dll_` ）してください。"
@@ -1835,40 +1852,40 @@ msgstr ""
 "path)\\\\Library\\\\bin\\\\libiomp5md.dll` to :file:`libiomp5md.dll_` for"
 " example."
 
-#: ../../usage/gnnp.rst:268
+#: ../../usage/gnnp.rst:272
 msgid "DFT-D3を有効にして実行した時に次のようなエラーが出る場合があります。"
 msgstr "The following error may occur during runtime when DFT-D3 is enabled."
 
-#: ../../usage/gnnp.rst:270
+#: ../../usage/gnnp.rst:274
 msgid "version `GOMP_5.0' not found"
 msgstr ""
 
-#: ../../usage/gnnp.rst:274
+#: ../../usage/gnnp.rst:278
 msgid "この場合、次の環境変数を設定してください。"
 msgstr "If you encounter this issue, set the following environment variable."
 
-#: ../../usage/gnnp.rst:276
+#: ../../usage/gnnp.rst:280
 msgid "export LD_PRELOAD=(condaのインストール先)/lib/libgomp.so"
 msgstr "export LD_PRELOAD=(conda installation destination)/lib/libgomp.so"
 
-#: ../../usage/gnnp.rst:280
+#: ../../usage/gnnp.rst:284
 msgid "WindowsでGPUを使った場合、次のようなエラーで実行できない場合があります。"
 msgstr ""
 "When using a GPU on Windows, you may encounter certain errors that can "
 "prevent execution."
 
-#: ../../usage/gnnp.rst:282
+#: ../../usage/gnnp.rst:286
 msgid ""
 "FileNotFoundError: Could not find module 'C:\\Program Files\\NVIDIA "
 "Corporation\\NVSMI\\nvml.dll' (or one of its dependencies). Try using the"
 " full path with constructor syntax."
 msgstr ""
 
-#: ../../usage/gnnp.rst:286
+#: ../../usage/gnnp.rst:290
 msgid "pynvml.NVMLError_LibraryNotFound: NVML Shared Library Not Found"
 msgstr ""
 
-#: ../../usage/gnnp.rst:290
+#: ../../usage/gnnp.rst:294
 msgid ""
 "この場合、 :file:`C:\\\\Windows\\\\System32\\\\nvml.dll` を "
 ":file:`C:\\\\Program Files\\\\NVIDIA Corporation\\\\NVSMI\\\\nvml.dll` "
@@ -1879,37 +1896,37 @@ msgstr ""
 "Files\\\\NVIDIA Corporation\\\\NVSMI\\\\nvml.dll` (if the folder doesn't "
 "exist, create it first) and then execute the process again."
 
-#: ../../usage/gnnp.rst:292
+#: ../../usage/gnnp.rst:296
 msgid "pymatgen 2024.8.9以降で、実行時に次のようなエラーが出る場合があります。"
 msgstr "With pymatgen 2024.8.9 or later, the following error may occur at runtime."
 
-#: ../../usage/gnnp.rst:294
+#: ../../usage/gnnp.rst:298
 msgid "ValueError: Buffer dtype mismatch, expected 'const int64_t' but got 'long'"
 msgstr ""
 
-#: ../../usage/gnnp.rst:298
+#: ../../usage/gnnp.rst:302
 msgid ""
 "ValueError: Buffer dtype mismatch, expected 'const long' but got 'long "
 "long'"
 msgstr ""
 
-#: ../../usage/gnnp.rst:302
+#: ../../usage/gnnp.rst:306
 msgid "この場合、pymatgenのバージョンを下げることで改善する可能性があります。"
 msgstr "In this case, downgrading the pymatgen version may resolve the issue."
 
-#: ../../usage/gnnp.rst:304
+#: ../../usage/gnnp.rst:308
 msgid "pip install -U pymatgen==2024.7.18"
 msgstr ""
 
-#: ../../usage/gnnp.rst:308
+#: ../../usage/gnnp.rst:312
 msgid "実行時に次のようなエラーが出る場合があります。"
 msgstr "The following error may occur at runtime."
 
-#: ../../usage/gnnp.rst:310
+#: ../../usage/gnnp.rst:314
 msgid "torch._dynamo.exc.BackendCompilerFailed"
 msgstr ""
 
-#: ../../usage/gnnp.rst:314
+#: ../../usage/gnnp.rst:318
 msgid ""
 "これはPyTorchのモデルを実行時に最適化するtorch.compile()のエラーです。エラーメッセージを元にコンパイラー等をインストール・設定して実行できるようにする方法もありますが、環境変数"
 " :envvar:`TORCH_COMPILE_DISABLE=1` を設定することで回避することも可能です。"
@@ -1919,32 +1936,32 @@ msgstr ""
 "based on the error message, it is also possible to work around it by "
 "setting the environment variable :envvar:`TORCH_COMPILE_DISABLE=1` ."
 
-#: ../../usage/gnnp.rst:319
+#: ../../usage/gnnp.rst:323
 msgid "LAMMPSを直接実行する場合"
 msgstr "Using LAMMPS directly"
 
-#: ../../usage/gnnp.rst:321
+#: ../../usage/gnnp.rst:325
 msgid "NanoLaboを使わず、LAMMPS単体で実行する場合の説明です。"
 msgstr ""
 "This guidance is for running LAMMPS in a standalone mode, not through "
 "NanoLabo."
 
-#: ../../usage/gnnp.rst:323
+#: ../../usage/gnnp.rst:327
 msgid "NanoLabo Tool同梱の実行ファイル :file:`lammps_gnnp` を使用します。"
 msgstr "Use the executable :file:`lammps_gnnp` included with NanoLabo Tool."
 
-#: ../../usage/gnnp.rst:325
+#: ../../usage/gnnp.rst:329
 msgid "MPI並列計算には非対応です。力場によっては、ビリアル応力の計算（NPT・NPHアンサンブル、セル最適化）に非対応のものがあります。"
 msgstr ""
 "MPI parallel computation is not supported. Some force fields do not "
 "support virial stress calculations (NPT/NPH ensembles, cell "
 "optimization)."
 
-#: ../../usage/gnnp.rst:330
+#: ../../usage/gnnp.rst:334
 msgid "環境変数の設定"
 msgstr "Setting Environment Variables"
 
-#: ../../usage/gnnp.rst:332
+#: ../../usage/gnnp.rst:336
 msgid ""
 "実行時にPythonの動的ライブラリを使用しますので、Linux・macOSでは環境変数 :envvar:`LD_LIBRARY_PATH` "
 "、Windowsでは環境変数 :envvar:`PATH` を設定してください。"
@@ -1953,17 +1970,17 @@ msgstr ""
 "variable :envvar:`LD_LIBRARY_PATH` on Linux/macOS, or the environment "
 "variable :envvar:`PATH` on Windows."
 
-#: ../../usage/gnnp.rst:334
+#: ../../usage/gnnp.rst:338
 msgid "LinuxではOpenMPIの動的ライブラリが必要ですので、こちらも :envvar:`LD_LIBRARY_PATH` に設定してください。"
 msgstr ""
 "On Linux, OpenMPI dynamic libraries are required, so add their path to "
 ":envvar:`LD_LIBRARY_PATH` as well."
 
-#: ../../usage/gnnp.rst:336 ../../usage/gnnp.rst:355
+#: ../../usage/gnnp.rst:340 ../../usage/gnnp.rst:359
 msgid "Linuxの例"
 msgstr "Linux example"
 
-#: ../../usage/gnnp.rst:336
+#: ../../usage/gnnp.rst:340
 msgid ""
 "$ export LD_LIBRARY_PATH=(condaのインストール先)/envs/(仮想環境名)/lib:(NanoLabo "
 "Toolのインストール先)/exec.LINUX/mpi/lib:$LD_LIBRARY_PATH"
@@ -1972,29 +1989,29 @@ msgstr ""
 "destination)/envs/(environment name)/lib:(NanoLabo Tool installation "
 "destination)/exec.LINUX/mpi/lib:$LD_LIBRARY_PATH"
 
-#: ../../usage/gnnp.rst:341 ../../usage/gnnp.rst:488
+#: ../../usage/gnnp.rst:345 ../../usage/gnnp.rst:492
 msgid "Windowsの例"
 msgstr "Windows example"
 
-#: ../../usage/gnnp.rst:341
+#: ../../usage/gnnp.rst:345
 msgid "> set PATH=(condaのインストール先)/envs/(仮想環境名);%PATH%"
 msgstr "> set PATH=(conda installation destination)/envs/(environment name);%PATH%"
 
-#: ../../usage/gnnp.rst:346
+#: ../../usage/gnnp.rst:350
 msgid "また、Linuxでは環境変数 :envvar:`OPAL_PREFIX` を設定してください。"
 msgstr ""
 "Additionally, on Linux, you should set the environment variable "
 ":envvar:`OPAL_PREFIX` ."
 
-#: ../../usage/gnnp.rst:348
+#: ../../usage/gnnp.rst:352
 msgid "デフォルトの場所にインストールした場合の例"
 msgstr "if installed in the default location"
 
-#: ../../usage/gnnp.rst:348
+#: ../../usage/gnnp.rst:352
 msgid "$ export OPAL_PREFIX=/opt/AdvanceSoft/NanoLabo/exec.LINUX/mpi"
 msgstr ""
 
-#: ../../usage/gnnp.rst:353
+#: ../../usage/gnnp.rst:357
 msgid ""
 "LAMMPSから :file:`gnnp_driver.py` を呼び出すことで動作しますので、NanoLabo Toolインストール先の "
 ":file:`gnnp` フォルダをPythonのモジュール検索パスに追加してください。例えば、環境変数 :envvar:`PYTHONPATH`"
@@ -2005,33 +2022,33 @@ msgstr ""
 " directory, to Python's module search path. You can do this by adding it "
 "to the :envvar:`PYTHONPATH` environment variable."
 
-#: ../../usage/gnnp.rst:355
+#: ../../usage/gnnp.rst:359
 msgid "$ export PYTHONPATH=(NanoLabo Toolのインストール先)/gnnp:$PYTHONPATH"
 msgstr ""
 "$ export PYTHONPATH=(NanoLabo Tool installation "
 "destination)/gnnp:$PYTHONPATH"
 
-#: ../../usage/gnnp.rst:363
+#: ../../usage/gnnp.rst:367
 msgid "入力ファイルの設定"
 msgstr "Setting Input File"
 
-#: ../../usage/gnnp.rst:365
+#: ../../usage/gnnp.rst:369
 msgid "単位系は ``units metal`` を設定してください。"
 msgstr "Set the unit system to ``units metal``\\ ."
 
-#: ../../usage/gnnp.rst:367
+#: ../../usage/gnnp.rst:371
 msgid "X, Y, Z方向とも周期境界条件にしてください。"
 msgstr "Set periodic boundary conditions in the X, Y, and Z directions."
 
-#: ../../usage/gnnp.rst:369
+#: ../../usage/gnnp.rst:373
 msgid "以下のように\\ ``pair_style``\\ を設定します。"
 msgstr "Set the ``pair_style`` as follows."
 
-#: ../../usage/gnnp.rst:371
+#: ../../usage/gnnp.rst:375
 msgid "GNN力場"
 msgstr "GNN force field"
 
-#: ../../usage/gnnp.rst:371
+#: ../../usage/gnnp.rst:375
 msgid ""
 "pair_style gnnp\n"
 "pair_coeff * * <gnnptype> <modelname> <元素名1 元素名2 ...>        # モデル名を指定する例"
@@ -2040,11 +2057,11 @@ msgstr ""
 "pair_coeff * * <gnnptype> <modelname> <element1 element2 ...>       # "
 "Example specifying model name"
 
-#: ../../usage/gnnp.rst:377
+#: ../../usage/gnnp.rst:381
 msgid "GNN力場 + DFT-D3による補正"
 msgstr "GNN force field + DFT-D3 correction"
 
-#: ../../usage/gnnp.rst:377
+#: ../../usage/gnnp.rst:381
 msgid ""
 "pair_style gnnp/d3\n"
 "pair_coeff * * <gnnptype> path <modelfile> <元素名1 元素名2 ...>   # "
@@ -2054,11 +2071,11 @@ msgstr ""
 "pair_coeff * * <gnnptype> path <modelfile> <element1 element2 ...>  # "
 "Example specifying model file"
 
-#: ../../usage/gnnp.rst:383
+#: ../../usage/gnnp.rst:387
 msgid "GNN力場、GPU使用"
 msgstr "GNN force field, use GPU"
 
-#: ../../usage/gnnp.rst:383
+#: ../../usage/gnnp.rst:387
 msgid ""
 "pair_style gnnp/gpu\n"
 "pair_coeff * * <gnnptype> <modelname> <元素名1 元素名2 ...>"
@@ -2066,11 +2083,11 @@ msgstr ""
 "pair_style gnnp/gpu\n"
 "pair_coeff * * <gnnptype> <modelname> <element1 element2 ...>"
 
-#: ../../usage/gnnp.rst:389
+#: ../../usage/gnnp.rst:393
 msgid "GNN力場 + DFT-D3による補正、GPU使用"
 msgstr "GNN force field + DFT-D3 correction, use GPU"
 
-#: ../../usage/gnnp.rst:389
+#: ../../usage/gnnp.rst:393
 msgid ""
 "pair_style gnnp/d3/gpu\n"
 "pair_coeff * * <gnnptype> <modelname> <元素名1 元素名2 ...>"
@@ -2078,297 +2095,297 @@ msgstr ""
 "pair_style gnnp/d3/gpu\n"
 "pair_coeff * * <gnnptype> <modelname> <element1 element2 ...>"
 
-#: ../../usage/gnnp.rst:395
+#: ../../usage/gnnp.rst:399
 msgid "パラメーター"
 msgstr "Parameter"
 
-#: ../../usage/gnnp.rst:401
+#: ../../usage/gnnp.rst:405
 msgid "gnnptype"
 msgstr ""
 
-#: ../../usage/gnnp.rst:401
+#: ../../usage/gnnp.rst:405
 msgid "使用するGNN力場の種類"
 msgstr "Type of GNN force field to use"
 
-#: ../../usage/gnnp.rst:402
+#: ../../usage/gnnp.rst:406
 msgid "matgl, chgnet, mace, mace-off, orb, mattersim, fairchem"
 msgstr ""
 
-#: ../../usage/gnnp.rst:405
+#: ../../usage/gnnp.rst:409
 msgid "modelname"
 msgstr ""
 
-#: ../../usage/gnnp.rst:406
+#: ../../usage/gnnp.rst:410
 msgid "modelfile"
 msgstr ""
 
-#: ../../usage/gnnp.rst:404
+#: ../../usage/gnnp.rst:408
 msgid "使用するモデル"
 msgstr "Model to use"
 
-#: ../../usage/gnnp.rst:405
+#: ../../usage/gnnp.rst:409
 msgid "各力場で用意されている、使用可能な学習済みモデルの名前を指定"
 msgstr ""
 "Specify the name of the available pre-trained model provided by each "
 "force field"
 
-#: ../../usage/gnnp.rst:406
+#: ../../usage/gnnp.rst:410
 msgid "pathに続けてファイルパスを指定すると、ファイルに保存されたモデルを使用"
 msgstr "To use a custom model saved in a file,　specify a file path after \"path\" "
 
-#: ../../usage/gnnp.rst:408
+#: ../../usage/gnnp.rst:412
 msgid "元素名"
 msgstr "element"
 
-#: ../../usage/gnnp.rst:408
+#: ../../usage/gnnp.rst:412
 msgid "LAMMPSのatom type毎に、対応する元素名を列挙"
 msgstr "list the element names in the same order as the atom types used in LAMMPS"
 
-#: ../../usage/gnnp.rst:411
+#: ../../usage/gnnp.rst:415
 msgid "使用可能な学習済みモデルの名前"
 msgstr "Name of the available pre-trained model"
 
-#: ../../usage/gnnp.rst:413
+#: ../../usage/gnnp.rst:417
 msgid "各力場の更新により、使用可能なモデルが追加・削除される場合があります。最新のリストは各力場のドキュメント・GitHubリポジトリをご確認ください。"
 msgstr ""
 "Available models may be added or removed due to updates of each force "
 "field. Please check the documentation or GitHub repository of each force "
 "field for the latest list."
 
-#: ../../usage/gnnp.rst:419
+#: ../../usage/gnnp.rst:423
 msgid "matgl"
 msgstr ""
 
-#: ../../usage/gnnp.rst:419
+#: ../../usage/gnnp.rst:423
 msgid "M3GNet-MP-2021.2.8-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:420
+#: ../../usage/gnnp.rst:424
 msgid "M3GNet-MP-2021.2.8-DIRECT-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:421
+#: ../../usage/gnnp.rst:425
 msgid "M3GNet-MatPES-PBE-v2025.1-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:422
+#: ../../usage/gnnp.rst:426
 msgid "M3GNet-MatPES-r2SCAN-v2025.1-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:423
+#: ../../usage/gnnp.rst:427
 msgid "CHGNet-MPtrj-2023.12.1-2.7M-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:424
+#: ../../usage/gnnp.rst:428
 msgid "CHGNet-MPtrj-2024.2.13-11M-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:425
+#: ../../usage/gnnp.rst:429
 msgid "CHGNet-MatPES-PBE-2025.2.10-2.7M-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:426
+#: ../../usage/gnnp.rst:430
 msgid "CHGNet-MatPES-r2SCAN-2025.2.10-2.7M-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:427
+#: ../../usage/gnnp.rst:431
 msgid "TensorNet-MatPES-PBE-v2025.1-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:428
+#: ../../usage/gnnp.rst:432
 msgid "TensorNet-MatPES-r2SCAN-v2025.1-PES"
 msgstr ""
 
-#: ../../usage/gnnp.rst:430
+#: ../../usage/gnnp.rst:434
 msgid "chgnet"
 msgstr ""
 
-#: ../../usage/gnnp.rst:430
+#: ../../usage/gnnp.rst:434
 msgid "0.3.0, 0.2.0"
 msgstr ""
 
-#: ../../usage/gnnp.rst:432
+#: ../../usage/gnnp.rst:436
 msgid "mace"
 msgstr ""
 
-#: ../../usage/gnnp.rst:432 ../../usage/gnnp.rst:440
+#: ../../usage/gnnp.rst:436 ../../usage/gnnp.rst:444
 msgid "small, medium, large"
 msgstr ""
 
-#: ../../usage/gnnp.rst:433
+#: ../../usage/gnnp.rst:437
 msgid "small-0b, medium-0b"
 msgstr ""
 
-#: ../../usage/gnnp.rst:434
+#: ../../usage/gnnp.rst:438
 msgid "small-0b2, medium-0b2, large-0b2"
 msgstr ""
 
-#: ../../usage/gnnp.rst:435
+#: ../../usage/gnnp.rst:439
 msgid "medium-0b3"
 msgstr ""
 
-#: ../../usage/gnnp.rst:436
+#: ../../usage/gnnp.rst:440
 msgid "medium-mpa-0"
 msgstr ""
 
-#: ../../usage/gnnp.rst:437
+#: ../../usage/gnnp.rst:441
 msgid "medium-omat-0"
 msgstr ""
 
-#: ../../usage/gnnp.rst:438
+#: ../../usage/gnnp.rst:442
 msgid ""
 "mace-osaka24-small\\ :sup:`*`, mace-osaka24-medium\\ :sup:`*`, mace-"
 "osaka24-large\\ :sup:`*`"
 msgstr ""
 
-#: ../../usage/gnnp.rst:440
+#: ../../usage/gnnp.rst:444
 msgid "mace-off"
 msgstr ""
 
-#: ../../usage/gnnp.rst:442
+#: ../../usage/gnnp.rst:446
 msgid "orb"
 msgstr ""
 
-#: ../../usage/gnnp.rst:442
+#: ../../usage/gnnp.rst:446
 msgid "orb-v2, orb-d3-v2, orb-d3-sm-v2, orb-d3-xs-v2, orb-mptraj-only-v2"
 msgstr ""
 
-#: ../../usage/gnnp.rst:444
+#: ../../usage/gnnp.rst:448
 msgid "mattersim"
 msgstr ""
 
-#: ../../usage/gnnp.rst:444
+#: ../../usage/gnnp.rst:448
 msgid "MatterSim-v1.0.0-1M, MatterSim-v1.0.0-5M"
 msgstr ""
 
-#: ../../usage/gnnp.rst:446
+#: ../../usage/gnnp.rst:450
 msgid "fairchem"
 msgstr ""
 
-#: ../../usage/gnnp.rst:446
+#: ../../usage/gnnp.rst:450
 msgid ""
 "CGCNN-S2EF-OC20-200k, CGCNN-S2EF-OC20-2M, CGCNN-S2EF-OC20-20M, CGCNN-"
 "S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:447
+#: ../../usage/gnnp.rst:451
 msgid "DimeNet-S2EF-OC20-200k, DimeNet-S2EF-OC20-2M"
 msgstr ""
 
-#: ../../usage/gnnp.rst:448
+#: ../../usage/gnnp.rst:452
 msgid ""
 "SchNet-S2EF-OC20-200k, SchNet-S2EF-OC20-2M, SchNet-S2EF-OC20-20M, SchNet-"
 "S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:449
+#: ../../usage/gnnp.rst:453
 msgid ""
 "DimeNet++-S2EF-OC20-200k, DimeNet++-S2EF-OC20-2M, DimeNet++-S2EF-"
 "OC20-20M, DimeNet++-S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:450
+#: ../../usage/gnnp.rst:454
 msgid "SpinConv-S2EF-OC20-2M, SpinConv-S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:451
+#: ../../usage/gnnp.rst:455
 msgid "GemNet-dT-S2EF-OC20-2M, GemNet-dT-S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:452
+#: ../../usage/gnnp.rst:456
 msgid "PaiNN-S2EF-OC20-All"
 msgstr ""
 
-#: ../../usage/gnnp.rst:453
+#: ../../usage/gnnp.rst:457
 msgid ""
 "GemNet-OC-S2EF-OC20-2M, GemNet-OC-S2EF-OC20-All, GemNet-OC-S2EF-"
 "OC20-All+MD, GemNet-OC-Large-S2EF-OC20-All+MD"
 msgstr ""
 
-#: ../../usage/gnnp.rst:454
+#: ../../usage/gnnp.rst:458
 msgid "SCN-S2EF-OC20-2M, SCN-t4-b2-S2EF-OC20-2M, SCN-S2EF-OC20-All+MD"
 msgstr ""
 
-#: ../../usage/gnnp.rst:455
+#: ../../usage/gnnp.rst:459
 msgid "eSCN-L4-M2-Lay12-S2EF-OC20-2M"
 msgstr ""
 
-#: ../../usage/gnnp.rst:456
+#: ../../usage/gnnp.rst:460
 msgid ""
 "eSCN-L6-M2-Lay12-S2EF-OC20-2M, eSCN-L6-M2-Lay12-S2EF-OC20-All+MD, "
 "eSCN-L6-M3-Lay20-S2EF-OC20-All+MD"
 msgstr ""
 
-#: ../../usage/gnnp.rst:457
+#: ../../usage/gnnp.rst:461
 msgid ""
 "EquiformerV2-83M-S2EF-OC20-2M, EquiformerV2-31M-S2EF-OC20-All+MD, "
 "EquiformerV2-153M-S2EF-OC20-All+MD"
 msgstr ""
 
-#: ../../usage/gnnp.rst:458
+#: ../../usage/gnnp.rst:462
 msgid "GemNet-dT-S2EFS-OC22"
 msgstr ""
 
-#: ../../usage/gnnp.rst:459
+#: ../../usage/gnnp.rst:463
 msgid ""
 "GemNet-OC-S2EFS-OC22, GemNet-OC-S2EFS-OC20+OC22, GemNet-OC-S2EFS-nsn-"
 "OC20+OC22, GemNet-OC-S2EFS-OC20->OC22"
 msgstr ""
 
-#: ../../usage/gnnp.rst:460
+#: ../../usage/gnnp.rst:464
 msgid "EquiformerV2-lE4-lF100-S2EFS-OC22"
 msgstr ""
 
-#: ../../usage/gnnp.rst:461
+#: ../../usage/gnnp.rst:465
 msgid "SchNet-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:462
+#: ../../usage/gnnp.rst:466
 msgid "DimeNet++-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:463
+#: ../../usage/gnnp.rst:467
 msgid "PaiNN-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:464
+#: ../../usage/gnnp.rst:468
 msgid "GemNet-OC-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:465
+#: ../../usage/gnnp.rst:469
 msgid "eSCN-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:466
+#: ../../usage/gnnp.rst:470
 msgid "EquiformerV2-S2EF-ODAC, EquiformerV2-Large-S2EF-ODAC"
 msgstr ""
 
-#: ../../usage/gnnp.rst:467
+#: ../../usage/gnnp.rst:471
 msgid ""
 "EquiformerV2-31M-OMAT24\\ :sup:`**`, EquiformerV2-86M-OMAT24\\ :sup:`**`,"
 " EquiformerV2-153M-OMAT24\\ :sup:`**`"
 msgstr ""
 
-#: ../../usage/gnnp.rst:468
+#: ../../usage/gnnp.rst:472
 msgid ""
 "EquiformerV2-31M-OMAT24-MP-sAlex\\ :sup:`**`, EquiformerV2-86M-OMAT24-MP-"
 "sAlex\\ :sup:`**`, EquiformerV2-153M-OMAT24-MP-sAlex\\ :sup:`**`"
 msgstr ""
 
-#: ../../usage/gnnp.rst:469
+#: ../../usage/gnnp.rst:473
 msgid ""
 "EquiformerV2-31M-MP\\ :sup:`**`, EquiformerV2-DeNS-31M-MP\\ :sup:`**`, "
 "EquiformerV2-DeNS-86M-MP\\ :sup:`**`, EquiformerV2-DeNS-153M-MP\\ "
 ":sup:`**`"
 msgstr ""
 
-#: ../../usage/gnnp.rst:472
+#: ../../usage/gnnp.rst:476
 msgid "`*`:sup: :file:`gnnp_driver.pyのあるフォルダ/mace-osaka24` にあるモデルファイルを読み込みます。"
 msgstr ""
 "`*`:sup: Reads the model file located in :file:`(folder where "
 "gnn_driver.py is)/mace-osaka24`\\ ."
 
-#: ../../usage/gnnp.rst:474
+#: ../../usage/gnnp.rst:478
 msgid ""
 "`**`:sup: :file:`gnnp_driver.pyのあるフォルダ/fairchem-omat24` "
 "にあるモデルファイルを読み込みます。ファイルの入手にはHugging Faceのアカウント作成と使用条件への同意が必要です。\\ "
@@ -2379,11 +2396,11 @@ msgstr ""
 "creating a Hugging Face account and agreeing to the terms of use. See "
 "`fairchem/OMAT24 <https://huggingface.co/fairchem/OMAT24>`__\\ ."
 
-#: ../../usage/gnnp.rst:478
+#: ../../usage/gnnp.rst:482
 msgid "次のようなエラーで実行できない場合があります。"
 msgstr "The following error may appear at runtime."
 
-#: ../../usage/gnnp.rst:480
+#: ../../usage/gnnp.rst:484
 msgid ""
 "Fatal Python error: init_fs_encoding: failed to get the Python codec of "
 "the filesystem encoding\n"
@@ -2391,13 +2408,13 @@ msgid ""
 "ModuleNotFoundError: No module named 'encodings'"
 msgstr ""
 
-#: ../../usage/gnnp.rst:486
+#: ../../usage/gnnp.rst:490
 msgid "この場合、環境変数 :envvar:`PYTHONHOME` が正しく設定されているかご確認ください。"
 msgstr ""
 "In this case, ensure that the environment variable :envvar:`PYTHONHOME` "
 "is set correctly."
 
-#: ../../usage/gnnp.rst:488
+#: ../../usage/gnnp.rst:492
 msgid "set PYTHONHOME=(condaのインストール先)/envs/(仮想環境名)"
 msgstr "set PYTHONHOME=(conda installation destination)/envs/(environment name)"
 
@@ -3808,7 +3825,9 @@ msgstr ""
 
 #: ../../usage/inputeditorlammps.rst:118
 msgid "デフォルトでは :guilabel:`Optimization` のタイルだけが設定されており、構造最適化のみを行います。"
-msgstr "By default, only the :guilabel:`Optimization` tile is set, so only structure optimization is performed."
+msgstr ""
+"By default, only the :guilabel:`Optimization` tile is set, so only "
+"structure optimization is performed."
 
 #: ../../usage/inputeditorlammps.rst:120
 msgid "画面右側の :guilabel:`Setting Scheme` で計算過程のパラメーターを設定します。"
@@ -4770,6 +4789,557 @@ msgid ""
 "using Pkg\n"
 "Pkg.add(PackageSpec(name=\"XML2_jll\", version=\"2.11.5\"))"
 msgstr ""
+
+#: ../../usage/jobtrouble.rst:5
+msgid "リモート実行のトラブルシューティング"
+msgstr "Troubleshooting remote execution"
+
+#: ../../usage/jobtrouble.rst:7
+msgid ""
+"計算サーバーやスパコンへのジョブ投入（リモート実行）がうまくいかない場合の、症状ごとの主な原因と対処方法を説明します。サーバーの設定方法は\\ "
+":doc:`sshserver`\\ 、計算実行の操作は\\ :doc:`calculation`\\ を参照してください。"
+msgstr "This page describes the main causes and solutions, by symptom, when submitting jobs to calculation servers or supercomputers (remote execution) does not work. For how to configure servers, see :doc:`sshserver`; for how to run calculations, see :doc:`calculation`."
+
+#: ../../usage/jobtrouble.rst:9
+msgid "ジョブ管理システムの使い方や、サーバー固有の設定（キュー名、使用できるノード数、ジョブスクリプトの書き方など）は、お使いのサーバーのマニュアルを参照するか、サーバーの管理者にお問い合わせください。"
+msgstr "For how to use the job management system and server-specific settings (queue names, the number of available nodes, how to write job scripts, etc.), refer to the manual of your server or contact the server administrator."
+
+#: ../../usage/jobtrouble.rst:14
+msgid "まず確認すること"
+msgstr "First things to check"
+
+#: ../../usage/jobtrouble.rst:16 ../../usage/sshserver.rst:141
+msgid "接続テスト"
+msgstr "Connection test"
+
+#: ../../usage/jobtrouble.rst:17
+msgid ""
+":menuselection:`Network --> SSH server` の :guilabel:`Test` "
+"タブで接続テストを行い、接続設定に問題がないか確認します（\\ :ref:`ssh_testtab`\\ ）。"
+msgstr "Run a connection test on the :guilabel:`Test` tab of :menuselection:`Network --> SSH server` to check the connection settings (:ref:`ssh_testtab`)."
+
+#: ../../usage/jobtrouble.rst:19
+msgid "実行されるジョブスクリプト"
+msgstr "The job script to be executed"
+
+#: ../../usage/jobtrouble.rst:20
+msgid "リモート実行時には、ジョブ投入の直前に、実際に実行されるジョブスクリプトの確認画面が表示されます。ジョブ管理システムの指定やコマンドの内容、NanoLaboが自動で追加した行（後述）を確認できます。"
+msgstr "In remote execution, a window showing the job script that will actually be executed appears just before the job is submitted. You can check the job management system directives, the commands, and the lines added automatically by NanoLabo (described below)."
+
+#: ../../usage/jobtrouble.rst:22
+msgid "NanoLaboのログ"
+msgstr "NanoLabo logs"
+
+#: ../../usage/jobtrouble.rst:23
+msgid ""
+"NanoLabo自体のログは、 :file:`(ホームディレクトリ)/.nanolabo/.system` 内に "
+":file:`_logOut.*.txt` 、 :file:`_logErr.*.txt` "
+"として出力されます。サーバーで実行したコマンドとその出力（ ``[SSH]`` で始まる行）が記録されています。"
+msgstr "NanoLabo's own logs are output to :file:`_logOut.*.txt` and :file:`_logErr.*.txt` in :file:`(home directory)/.nanolabo/.system`. They record the commands executed on the server and their output (lines starting with ``[SSH]``)."
+
+#: ../../usage/jobtrouble.rst:25
+msgid "サーバー上のファイル"
+msgstr "Files on the server"
+
+#: ../../usage/jobtrouble.rst:26
+msgid "リモート実行時、計算に使うファイルはサーバー上の次の場所に転送されます。ジョブ管理システムの出力やエラーメッセージは、ここで確認できます。"
+msgstr "In remote execution, the files used for the calculation are transferred to the following locations on the server. You can check the output and error messages of the job management system here."
+
+#: ../../usage/jobtrouble.rst:32
+msgid "場所"
+msgstr "Location"
+
+#: ../../usage/jobtrouble.rst:33 ../../usage/result.rst:51
+#: ../../usage/result.rst:87 ../../usage/settings.rst:23
+#: ../../usage/settings.rst:62 ../../usage/settings.rst:84
+msgid "内容"
+msgstr "Description"
+
+#: ../../usage/jobtrouble.rst:34
+msgid ":file:`(Work Directory)/.nanolabo/(プロジェクトのフォルダー)/qe` 等"
+msgstr ":file:`(Work Directory)/.nanolabo/(project folder)/qe`, etc."
+
+#: ../../usage/jobtrouble.rst:35
+msgid ""
+"入力ファイル、ジョブスクリプト :file:`nanolabo.sh` 、計算エンジンの出力・エラー出力、ジョブ管理システムの出力（ "
+":file:`nanolabo.out` ・ :file:`nanolabo.err` ）"
+msgstr "Input files, the job script :file:`nanolabo.sh`, the output and error output of the calculation engine, and the output of the job management system (:file:`nanolabo.out` and :file:`nanolabo.err`)"
+
+#: ../../usage/jobtrouble.rst:36
+msgid ":file:`(Work Directory)/.nanobin(バージョン番号)`"
+msgstr ":file:`(Work Directory)/.nanobin(version number)`"
+
+#: ../../usage/jobtrouble.rst:37
+msgid "NanoLaboが自動で転送した計算エンジンの実行ファイルとMPIライブラリ"
+msgstr "Executables of the calculation engines and MPI libraries transferred automatically by NanoLabo"
+
+#: ../../usage/jobtrouble.rst:39
+msgid ""
+"(プロジェクトのフォルダー)は、通常はローカルのプロジェクトのフォルダーと同じ名前です。プロジェクトが "
+":file:`(ホームディレクトリ)/.nanolabo` の外にある場合などは、ランダムな名前（UUID）のフォルダーになります。"
+msgstr "The (project folder) usually has the same name as the local project folder. If the project is outside :file:`(home directory)/.nanolabo`, for example, a folder with a random name (UUID) is used."
+
+#: ../../usage/jobtrouble.rst:44
+msgid "接続テストが失敗する"
+msgstr "The connection test fails"
+
+#: ../../usage/jobtrouble.rst:46
+msgid "秘密鍵が読み込めない"
+msgstr "The private key cannot be read"
+
+#: ../../usage/jobtrouble.rst:47
+msgid ""
+"PuTTY形式の秘密鍵ファイル（拡張子 :file:`.ppk` "
+"）はそのままでは使えません。PuTTYgen等でOpenSSH形式に変換してください。"
+msgstr "Private key files in PuTTY format (extension :file:`.ppk`) cannot be used as they are. Convert them to OpenSSH format with PuTTYgen or a similar tool."
+
+#: ../../usage/jobtrouble.rst:49
+msgid ""
+"OpenSSH形式の鍵（ ``-----BEGIN OPENSSH PRIVATE KEY-----`` "
+"で始まるファイル）で接続できない場合は、PEM形式に変換すると接続できることがあります。次のコマンドは鍵ファイルを上書きするので、事前にコピーを取ってから実行してください。"
+msgstr "If you cannot connect with a key in OpenSSH format (a file starting with ``-----BEGIN OPENSSH PRIVATE KEY-----``), converting it to PEM format may allow you to connect. The following command overwrites the key file, so make a copy before running it."
+
+#: ../../usage/jobtrouble.rst:51
+msgid "ssh-keygen -p -m pem -f (秘密鍵ファイル)"
+msgstr "ssh-keygen -p -m pem -f (private key file)"
+
+#: ../../usage/jobtrouble.rst:55
+msgid "また、秘密鍵ファイルのパスに日本語などの全角文字を含めないでください。"
+msgstr "Also, do not include Japanese or other full-width characters in the path of the private key file."
+
+#: ../../usage/jobtrouble.rst:57
+msgid "パスフレーズ"
+msgstr "Passphrase"
+
+#: ../../usage/jobtrouble.rst:58
+msgid "秘密鍵にパスフレーズを設定している場合は、 :guilabel:`Password` 欄にパスフレーズを入力してください。"
+msgstr "If a passphrase is set for the private key, enter it in the :guilabel:`Password` field."
+
+#: ../../usage/jobtrouble.rst:60
+msgid "ログイン時のメッセージ"
+msgstr "Messages at login"
+
+#: ../../usage/jobtrouble.rst:61
+msgid ""
+"接続テストでは、サーバーで実行したコマンドが標準エラー出力に何か出力すると、コマンド自体は成功していても失敗と判定されます。シェルの初期化ファイル（"
+" :file:`.bashrc` 等）の ``echo`` や ``module load`` "
+"などが標準エラー出力にメッセージを出していないか確認してください。テスト結果の画面で、実行したコマンドとその出力を確認できます。"
+msgstr "In the connection test, if a command executed on the server outputs anything to the standard error output, it is judged as a failure even if the command itself succeeded. Check whether ``echo``, ``module load``, etc. in shell initialization files (:file:`.bashrc`, etc.) output messages to the standard error output. You can check the executed commands and their output on the test result screen."
+
+#: ../../usage/jobtrouble.rst:63
+msgid "初期化ファイルのメッセージだけが原因で、その他のコマンドやファイルの転送に問題がない場合は、そのままジョブを投入できることもあります。"
+msgstr "If the messages from the initialization files are the only cause and other commands and file transfers have no problems, you may still be able to submit jobs."
+
+#: ../../usage/jobtrouble.rst:65
+msgid "ログインサーバーと計算サーバーが別になっている（踏み台サーバー）"
+msgstr "The login server and the calculation server are different (bastion server)"
+
+#: ../../usage/jobtrouble.rst:66
+msgid ""
+"NanoLaboは、 :guilabel:`Host Name` "
+"で指定したサーバーに直接SSH接続し、そこでジョブ投入コマンドを実行します。踏み台サーバーを経由する多段SSH接続には対応していません。"
+msgstr "NanoLabo connects via SSH directly to the server specified in :guilabel:`Host Name` and executes job submission commands there. Multi-hop SSH connections via a bastion server are not supported."
+
+#: ../../usage/jobtrouble.rst:68
+msgid "この場合、SSHのポート転送（トンネル）を使うと接続できます。例えば、ターミナル（Windowsの場合はコマンドプロンプト等）で次のコマンドを実行してトンネルを作成し、接続したままにしておきます。"
+msgstr "In this case, you can connect by using SSH port forwarding (a tunnel). For example, run the following command in a terminal (Command Prompt, etc. on Windows) to create a tunnel, and keep it connected."
+
+#: ../../usage/jobtrouble.rst:70
+msgid "ssh -L 10022:(ジョブを投入するサーバー):22 (ユーザー名)@(踏み台サーバー)"
+msgstr "ssh -L 10022:(server to submit jobs to):22 (user name)@(bastion server)"
+
+#: ../../usage/jobtrouble.rst:74
+msgid ""
+"NanoLaboの設定では、 :guilabel:`Host Name` を ``127.0.0.1`` 、 :guilabel:`Port` を"
+" ``10022`` にします。Tera Termなどのポート転送機能を使っても構いません。"
+msgstr "In the NanoLabo settings, set :guilabel:`Host Name` to ``127.0.0.1`` and :guilabel:`Port` to ``10022``. You can also use the port forwarding function of Tera Term or similar software."
+
+#: ../../usage/jobtrouble.rst:76
+msgid ""
+"VPN等で直接接続できる環境が用意されている場合は、それを使って :guilabel:`Host Name` "
+"にジョブを投入するサーバーを直接指定することもできます。"
+msgstr "If an environment for direct connection, such as a VPN, is provided, you can use it and specify the server to submit jobs to directly in :guilabel:`Host Name`."
+
+#: ../../usage/jobtrouble.rst:78
+msgid "プロキシ"
+msgstr "Proxy"
+
+#: ../../usage/jobtrouble.rst:79
+msgid ""
+"インターネットへの接続にプロキシが必要な環境では、 :menuselection:`Network --> Proxy server` "
+"でプロキシを設定し、SSHサーバー設定の :guilabel:`Proxy Type` を選択してください（\\ "
+":ref:`ssh_servertab`\\ ）。"
+msgstr "In environments where a proxy is required to connect to the internet, set the proxy in :menuselection:`Network --> Proxy server` and select :guilabel:`Proxy Type` in the SSH server settings (:ref:`ssh_servertab`)."
+
+#: ../../usage/jobtrouble.rst:81
+msgid "接続が切断される・タイムアウトする"
+msgstr "The connection is dropped or times out"
+
+#: ../../usage/jobtrouble.rst:82
+msgid ""
+"サーバーによっては、短時間に多数の接続やコマンド実行があると、接続を拒否する場合があります。SSHサーバー設定の "
+":guilabel:`Speed` タブで、スライダーを :guilabel:`Slow` 側に動かしてアクセス頻度を下げてください（\\ "
+":ref:`ssh_speedtab`\\ ）。"
+msgstr "Some servers refuse connections when there are many connections or command executions in a short time. On the :guilabel:`Speed` tab of the SSH server settings, move the sliders toward :guilabel:`Slow` to reduce the access frequency (:ref:`ssh_speedtab`)."
+
+#: ../../usage/jobtrouble.rst:84
+msgid "また、サーバーのディスク容量（またはユーザーごとの容量制限）が不足していると、ファイルの転送に失敗します。"
+msgstr "Also, if the disk space on the server (or the per-user quota) is insufficient, file transfers will fail."
+
+#: ../../usage/jobtrouble.rst:89
+msgid "ジョブ投入直後に「Cannot post a job」「Calculation was canceled.」と表示される"
+msgstr "\"Cannot post a job\" or \"Calculation was canceled.\" is shown right after submitting a job"
+
+#: ../../usage/jobtrouble.rst:91
+msgid "接続テストは成功するのにジョブ投入に失敗する場合は、ジョブ投入コマンドの実行に問題があることがほとんどです。"
+msgstr "If the connection test succeeds but job submission fails, the problem is almost always in executing the job submission command."
+
+#: ../../usage/jobtrouble.rst:93
+msgid "ジョブ投入コマンドが見つからない"
+msgstr "The job submission command is not found"
+
+#: ../../usage/jobtrouble.rst:94
+msgid ""
+"NanoLaboは、対話的でないSSHセッションでジョブ投入コマンド（ ``qsub`` 、 ``sbatch`` "
+"等）を実行します。この場合、ターミナルからログインしたときとは異なり、シェルの初期化ファイルの一部が読み込まれず、ジョブ管理システムのコマンドにPATHが通っていないことがあります。"
+msgstr "NanoLabo executes job submission commands (``qsub``, ``sbatch``, etc.) in a non-interactive SSH session. In this case, unlike when logging in from a terminal, some shell initialization files are not read, and the commands of the job management system may not be in PATH."
+
+#: ../../usage/jobtrouble.rst:96
+#, python-brace-format
+msgid ""
+"サーバーにログインして ``which sbatch`` 等でコマンドの場所を調べ、 :guilabel:`Job Posting "
+"Command` をフルパス（例： ``/opt/slurm/bin/sbatch ${SCRIPT}`` "
+"）にしてください。ジョブの状態確認に使うコマンド（ ``qstat`` 、 ``squeue`` 等）も同じ場所にある場合は、 "
+":file:`.bashrc` 等の初期化ファイルの先頭（対話的でない場合に処理を終了する行よりも前）にPATHの設定を追加してください。"
+msgstr "Log in to the server, find the location of the command with ``which sbatch`` or similar, and set :guilabel:`Job Posting Command` to the full path (e.g., ``/opt/slurm/bin/sbatch ${SCRIPT}``). If the commands used to check job status (``qstat``, ``squeue``, etc.) are in the same location, add the PATH setting at the beginning of an initialization file such as :file:`.bashrc` (before any line that exits when the shell is non-interactive)."
+
+#: ../../usage/jobtrouble.rst:98
+msgid "キュー名が正しくない"
+msgstr "The queue name is incorrect"
+
+#: ../../usage/jobtrouble.rst:99
+msgid ""
+"ジョブスクリプトのキュー指定（ ``#PBS -q`` 、 ``#SBATCH -p`` "
+"等）には、NanoLaboで設定したキューの名前が入ります。サーバーに存在しないキュー名だとジョブ投入に失敗しますので、サーバーで使えるキュー名に合わせるか、ジョブスクリプトにキュー名を直接書いてください。"
+msgstr "The queue name set in NanoLabo is inserted into the queue directive of the job script (``#PBS -q``, ``#SBATCH -p``, etc.). If the queue name does not exist on the server, job submission fails. Match the queue name to one available on the server, or write the queue name directly in the job script."
+
+#: ../../usage/jobtrouble.rst:101
+msgid "Job Managerとジョブスクリプトが合っていない"
+msgstr "The Job Manager and the job script do not match"
+
+#: ../../usage/jobtrouble.rst:102
+msgid ""
+":guilabel:`Job Manager` の選択（PBS、SLURM、PJM）と、ジョブスクリプトの書き方・ :guilabel:`Job "
+"Posting Command` が対応しているか確認してください。キューを追加した後で :guilabel:`Job Manager` "
+"を変更した場合、ジョブスクリプトは自動では書き換わりません。"
+msgstr "Check that the :guilabel:`Job Manager` selection (PBS, SLURM, or PJM) matches the way the job script and :guilabel:`Job Posting Command` are written. If you change :guilabel:`Job Manager` after adding queues, the job scripts are not rewritten automatically."
+
+#: ../../usage/jobtrouble.rst:104
+msgid "また、ログインシェルがcshなどでbashが使えないサーバーでは、ジョブスクリプトをそのシェルの書き方に合わせてください。"
+msgstr "Also, on servers where the login shell is csh or similar and bash cannot be used, write the job script in the syntax of that shell."
+
+#: ../../usage/jobtrouble.rst:106
+msgid "ジョブIDが取得できない"
+msgstr "The job ID cannot be obtained"
+
+#: ../../usage/jobtrouble.rst:107
+msgid ""
+"NanoLaboは、ジョブ投入コマンドの標準出力の1行目からジョブIDを読み取り、そのジョブIDでジョブの状態を確認します。ジョブ投入時に1行目に別のメッセージが出力されるとジョブIDを読み取れず、投入に失敗したり、ジョブがすぐに終了扱いになったりします。この場合、"
+" :guilabel:`Job Posting Command` で出力を加工して、1行目にジョブIDが来るようにしてください。"
+msgstr "NanoLabo reads the job ID from the first line of the standard output of the job submission command and checks the job status with that job ID. If another message is output on the first line when the job is submitted, the job ID cannot be read, and submission may fail or the job may be treated as finished immediately. In this case, process the output in :guilabel:`Job Posting Command` so that the job ID comes on the first line."
+
+#: ../../usage/jobtrouble.rst:109
+msgid "原因の調べ方"
+msgstr "How to investigate the cause"
+
+#: ../../usage/jobtrouble.rst:110
+msgid ""
+":guilabel:`Job Posting Command` "
+"を一時的に次のように変更してジョブを投入すると、ジョブ投入コマンドの出力がサーバー上のファイルに保存されます。サーバー上のファイルの場所（\\ "
+":ref:`jobtrouble_check`\\ ）で内容を確認してください。"
+msgstr "If you temporarily change :guilabel:`Job Posting Command` as follows and submit a job, the output of the job submission command is saved to files on the server. Check their contents in the location of the files on the server (:ref:`jobtrouble_check`)."
+
+#: ../../usage/jobtrouble.rst:112
+msgid "SLURMの場合"
+msgstr "For SLURM"
+
+#: ../../usage/jobtrouble.rst:112
+#, python-brace-format
+msgid "sbatch ${SCRIPT} 1> sbatch.out 2> sbatch.err"
+msgstr ""
+
+#: ../../usage/jobtrouble.rst:117
+msgid "PBSの場合"
+msgstr "For PBS"
+
+#: ../../usage/jobtrouble.rst:117
+#, python-brace-format
+msgid "qsub ${SCRIPT} 1> qsub.out 2> qsub.err"
+msgstr ""
+
+#: ../../usage/jobtrouble.rst:122
+msgid "この状態では、NanoLaboはジョブIDを取得できないため、確認が終わったら元に戻してください。"
+msgstr "In this state, NanoLabo cannot obtain the job ID, so restore the setting when you have finished checking."
+
+#: ../../usage/jobtrouble.rst:124
+msgid ""
+"また、サーバーにログインし、そのフォルダーで ``chmod +x nanolabo.sh`` と ``sbatch nanolabo.sh`` "
+"（PBSの場合は ``qsub nanolabo.sh`` ）を手動で実行して、エラーメッセージを確認することもできます。"
+msgstr "You can also log in to the server and manually run ``chmod +x nanolabo.sh`` and ``sbatch nanolabo.sh`` (``qsub nanolabo.sh`` for PBS) in that folder to check the error messages."
+
+#: ../../usage/jobtrouble.rst:129
+msgid "ジョブは実行されるがエラーで終了する"
+msgstr "The job runs but ends with an error"
+
+#: ../../usage/jobtrouble.rst:131
+msgid ""
+"計算エンジンのエラー出力（結果画面の :guilabel:`ERR` 等）や、サーバー上のファイル（\\ "
+":ref:`jobtrouble_check`\\ ）で、エラーメッセージを確認してください。"
+msgstr "Check the error messages in the error output of the calculation engine (:guilabel:`ERR`, etc. on the result screen) or in the files on the server (:ref:`jobtrouble_check`)."
+
+#: ../../usage/jobtrouble.rst:136
+msgid "実行ファイルとPATHの自動設定"
+msgstr "Automatic setup of executables and PATH"
+
+#: ../../usage/jobtrouble.rst:138
+msgid ""
+"NanoLaboは、計算エンジン（Quantum ESPRESSO、LAMMPS等）の実行ファイルとMPIライブラリ（Open "
+"MPI）を自動でサーバーに転送し、ジョブスクリプトに環境変数（ :envvar:`PATH` 、 "
+":envvar:`LD_LIBRARY_PATH` 、 :envvar:`OPAL_PREFIX` "
+"）の設定を追加してから実行します。サーバーに計算エンジンをインストールする必要はありません。"
+msgstr "NanoLabo automatically transfers the executables of the calculation engines (Quantum ESPRESSO, LAMMPS, etc.) and the MPI library (Open MPI) to the server, and adds environment variable settings (:envvar:`PATH`, :envvar:`LD_LIBRARY_PATH`, and :envvar:`OPAL_PREFIX`) to the job script before running it. You do not need to install the calculation engines on the server."
+
+#: ../../usage/jobtrouble.rst:140
+msgid ""
+"ただし、ジョブスクリプトの ``mpirun`` "
+"等の行よりも前に、次のいずれかの行がある場合は、ユーザーが環境を設定するものとみなし、実行ファイルの転送と環境変数の追加を行いません。"
+msgstr "However, if any of the following lines appear before the ``mpirun`` line (or similar) in the job script, NanoLabo assumes that the user sets up the environment, and does not transfer the executables or add the environment variables."
+
+#: ../../usage/jobtrouble.rst:142
+msgid "``export PATH`` （cshの場合は ``setenv PATH`` 、 ``set path=`` ）"
+msgstr "``export PATH`` (``setenv PATH`` or ``set path=`` for csh)"
+
+#: ../../usage/jobtrouble.rst:143
+msgid "``module`` （ ``module load`` 等）"
+msgstr "``module`` (``module load``, etc.)"
+
+#: ../../usage/jobtrouble.rst:144
+msgid "``source`` 、 ``.`` （他のファイルの読み込み）"
+msgstr "``source`` or ``.`` (reading another file)"
+
+#: ../../usage/jobtrouble.rst:146
+msgid ""
+"このため、サーバーのジョブスクリプトの例をそのまま使うと、計算エンジンの実行ファイルが見つからなかったり（ ``command not "
+"found`` "
+"）、サーバーにインストールされている別のMPIライブラリと組み合わさってエラーになったりすることがあります。NanoLabo同梱の実行ファイルを使う場合は、これらの行を削除してください。自動で追加された行は、ジョブ投入前のジョブスクリプトの確認画面で確認できます。"
+msgstr "Therefore, if you use an example job script of the server as it is, the executables of the calculation engine may not be found (``command not found``), or errors may occur because they are combined with a different MPI library installed on the server. To use the executables bundled with NanoLabo, delete these lines. You can check the lines added automatically in the job script confirmation window before submission."
+
+#: ../../usage/jobtrouble.rst:149
+msgid "MPIの起動に関するエラー"
+msgstr "Errors when starting MPI"
+
+#: ../../usage/jobtrouble.rst:151
+#, python-brace-format
+msgid "``mpirun -n ${PBS_NP}`` のプロセス数の変数が空になる場合"
+msgstr "When the process count variable in ``mpirun -n ${PBS_NP}`` is empty"
+
+#: ../../usage/jobtrouble.rst:153
+msgid ""
+"PBSの種類や設定によっては、 :envvar:`PBS_NP` が定義されません。プロセス数が空になると、 ``mpirun`` "
+"の引数が正しく解釈されず、 ``unknown option`` "
+"のようなエラーになります。プロセス数を数値で直接指定するか、次のようにノードファイルから求めてください。"
+msgstr "Depending on the type and settings of PBS, :envvar:`PBS_NP` may not be defined. If the number of processes is empty, the arguments of ``mpirun`` are not interpreted correctly, resulting in an error such as ``unknown option``. Specify the number of processes directly as a number, or obtain it from the node file as follows."
+
+#: ../../usage/jobtrouble.rst:155
+#, python-brace-format
+msgid ""
+"NP=$(wc -l < ${PBS_NODEFILE})\n"
+"mpirun -n ${NP} ${COMMAND} 1> ${OUT_FILE} 2> ${ERR_FILE}"
+msgstr ""
+
+#: ../../usage/jobtrouble.rst:160
+msgid "OpenPBS・PBS Proで、 ``ras_tm_module.c`` 等のエラーが出る場合"
+msgstr "When errors such as ``ras_tm_module.c`` occur with OpenPBS or PBS Pro"
+
+#: ../../usage/jobtrouble.rst:162
+msgid ""
+"Open MPIのPBS連携機能（tm）の初期化に失敗しています。 ``mpirun`` "
+"に次のオプションを追加してtmを使わないようにし、ノードファイルを使って実行してください。"
+msgstr "Initialization of the PBS integration (tm) of Open MPI has failed. Add the following options to ``mpirun`` so that tm is not used, and run using the node file."
+
+#: ../../usage/jobtrouble.rst:164
+#, python-brace-format
+msgid ""
+"mpirun --mca ras ^tm --mca plm ^tm -hostfile ${PBS_NODEFILE} -n ${NP} "
+"${COMMAND} 1> ${OUT_FILE} 2> ${ERR_FILE}"
+msgstr ""
+
+#: ../../usage/jobtrouble.rst:168
+msgid "InfiniBand（openib）に関する警告が出る場合"
+msgstr "When warnings about InfiniBand (openib) are shown"
+
+#: ../../usage/jobtrouble.rst:170
+msgid ""
+"エラー出力にメッセージがあると、計算が正常に終わっていてもエラーとして扱われることがあります。 ``mpirun`` に ``--mca btl "
+"^openib`` を追加してください。複数ノードで実行する場合は、 ``-hostfile`` でノードファイルを指定してください。"
+msgstr "If there are messages in the error output, the calculation may be treated as an error even if it finished normally. Add ``--mca btl ^openib`` to ``mpirun``. When running on multiple nodes, specify the node file with ``-hostfile``."
+
+#: ../../usage/jobtrouble.rst:172
+msgid "計算が極端に遅い、または異常終了する場合"
+msgstr "When the calculation is extremely slow or terminates abnormally"
+
+#: ../../usage/jobtrouble.rst:174
+msgid ""
+"プロセス数とスレッド数（ :envvar:`OMP_NUM_THREADS` ）の積が、確保したCPUコア数を超えていないか確認してください（\\"
+" :ref:`frequent_mistake`\\ ）。"
+msgstr "Check that the product of the number of processes and the number of threads (:envvar:`OMP_NUM_THREADS`) does not exceed the number of allocated CPU cores (:ref:`frequent_mistake`)."
+
+#: ../../usage/jobtrouble.rst:179
+msgid "ジョブが一覧に表示されない・結果が表示されない"
+msgstr "Jobs are not shown in the list or results are not shown"
+
+#: ../../usage/jobtrouble.rst:181
+msgid "ジョブがすぐに一覧から消える"
+msgstr "The job disappears from the list immediately"
+
+#: ../../usage/jobtrouble.rst:182
+msgid ""
+"NanoLaboは、ジョブ管理システムの状態確認コマンド（ ``qstat`` 、 ``squeue`` 、 ``pjstat`` "
+"）の出力にジョブIDが現れなくなると、ジョブが終了したとみなします。ジョブIDが正しく取得できていない場合（\\ "
+":ref:`jobtrouble_post`\\ ）や、状態確認コマンドが実行できない場合に、実行中のジョブが一覧に表示されないことがあります。"
+msgstr "NanoLabo considers a job finished when its job ID no longer appears in the output of the status command of the job management system (``qstat``, ``squeue``, or ``pjstat``). If the job ID has not been obtained correctly (:ref:`jobtrouble_post`) or the status command cannot be executed, running jobs may not be shown in the list."
+
+#: ../../usage/jobtrouble.rst:184
+msgid "同じプロジェクトを重ねて実行した"
+msgstr "The same project was run more than once"
+
+#: ../../usage/jobtrouble.rst:185
+msgid "同じプロジェクトで計算を実行中に再度実行すると、確認のメッセージが表示されます。重ねて実行すると、ログファイルが壊れたり、ジョブの状態が正しく表示されなかったりすることがあります。実行中のジョブの終了を待つか、ジョブを中止してから実行し直してください。"
+msgstr "If you run a project again while a calculation of the same project is running, a confirmation message is shown. Running it again may corrupt log files or prevent the job status from being shown correctly. Wait for the running job to finish, or stop the job before running again."
+
+#: ../../usage/jobtrouble.rst:187
+msgid "一覧に表示されていない場合でも、結果画面の :guilabel:`Reload` で、その時点の結果を表示できます。"
+msgstr "Even if the job is not shown in the list, you can display the results at that point with :guilabel:`Reload` on the result screen."
+
+#: ../../usage/jobtrouble.rst:189
+msgid "計算結果がダウンロードされない"
+msgstr "Calculation results are not downloaded"
+
+#: ../../usage/jobtrouble.rst:190
+#, python-brace-format
+msgid ""
+"ジョブスクリプトの作業フォルダーへの移動（ ``cd ${PBS_O_WORKDIR}`` 、 ``cd "
+"${SLURM_SUBMIT_DIR}`` 、 ``cd ${PJM_O_WORKDIR}`` ）が、 :guilabel:`Job "
+"Manager` と合っているか確認してください。合っていないと、計算結果がサーバー上の別の場所に出力されます。"
+msgstr "Check that the command to move to the working folder in the job script (``cd ${PBS_O_WORKDIR}``, ``cd ${SLURM_SUBMIT_DIR}``, or ``cd ${PJM_O_WORKDIR}``) matches the :guilabel:`Job Manager`. If it does not, the results are output to a different location on the server."
+
+#: ../../usage/jobtrouble.rst:192
+msgid ""
+"また、自動でダウンロードされるのは、結果の表示に必要なファイルのみです。全てのファイルをダウンロードするには、結果画面の "
+":guilabel:`Download All Files from Server` を使ってください（\\ :ref:`result`\\ ）。"
+msgstr "Also, only the files needed to display the results are downloaded automatically. To download all files, use :guilabel:`Download All Files from Server` on the result screen (:ref:`result`)."
+
+#: ../../usage/jobtrouble.rst:197
+msgid "対応していないジョブ管理システムを使いたい"
+msgstr "Using an unsupported job management system"
+
+#: ../../usage/jobtrouble.rst:199
+msgid "NanoLaboが対応しているジョブ管理システムは、PBS、SLURM、PJMです。それ以外の場合は、次の方法があります。"
+msgstr "The job management systems supported by NanoLabo are PBS, SLURM, and PJM. For others, the following methods are available."
+
+#: ../../usage/jobtrouble.rst:201
+msgid "PBS互換のコマンドを用意する"
+msgstr "Prepare PBS-compatible commands"
+
+#: ../../usage/jobtrouble.rst:202
+msgid ""
+"ジョブ投入・状態確認・削除のコマンド（ ``qsub`` 、 ``qstat`` 、 ``qdel`` "
+"）を、お使いのジョブ管理システムのコマンドを呼び出すラッパースクリプトとして用意し、 :guilabel:`Job Manager` "
+"をPBSに設定します。 ``qstat`` の出力は、PBSと同じ形式（Job "
+"ID、User、Name、Queue、S（状態）の列を含む表）にする必要があります。"
+msgstr "Prepare the job submission, status, and deletion commands (``qsub``, ``qstat``, and ``qdel``) as wrapper scripts that call the commands of your job management system, and set :guilabel:`Job Manager` to PBS. The output of ``qstat`` must be in the same format as PBS (a table containing the Job ID, User, Name, Queue, and S (state) columns)."
+
+#: ../../usage/jobtrouble.rst:204
+msgid "LSFの場合"
+msgstr "For LSF"
+
+#: ../../usage/jobtrouble.rst:205
+msgid ""
+"LSF用のラッパースクリプト（ ``qsub`` 、 ``qstat`` 、 ``qdel`` ）が、NanoLaboのインストール先の "
+":file:`lsf2pbs` フォルダーに同梱されています。"
+msgstr "Wrapper scripts for LSF (``qsub``, ``qstat``, and ``qdel``) are bundled in the :file:`lsf2pbs` folder of the NanoLabo installation directory."
+
+#: ../../usage/jobtrouble.rst:207
+msgid "3つのファイルをサーバー上の任意のフォルダーにコピーし、実行権限を付与します（ ``chmod +x qsub qstat qdel`` ）。"
+msgstr "Copy the three files to any folder on the server and give them execute permission (``chmod +x qsub qstat qdel``)."
+
+#: ../../usage/jobtrouble.rst:208
+msgid ""
+"シェルの初期化ファイル（bashの場合は :file:`.bashrc` 、cshの場合は :file:`.cshrc` "
+"）で、そのフォルダーにPATHを通します。サーバーにログインし、 ``which qsub`` "
+"でコピーしたファイルが表示されることを確認してください。"
+msgstr "Add that folder to PATH in the shell initialization file (:file:`.bashrc` for bash, :file:`.cshrc` for csh). Log in to the server and check that ``which qsub`` shows the copied file."
+
+#: ../../usage/jobtrouble.rst:209
+#, python-brace-format
+msgid ""
+"NanoLaboのSSHサーバー設定で、 :guilabel:`Job Manager` をPBSに、 :guilabel:`Job "
+"Posting Command` を ``qsub ${SCRIPT}`` に設定します。"
+msgstr "In the SSH server settings of NanoLabo, set :guilabel:`Job Manager` to PBS and :guilabel:`Job Posting Command` to ``qsub ${SCRIPT}``."
+
+#: ../../usage/jobtrouble.rst:210
+msgid ":guilabel:`Job Script` は、LSFの書き方で記述します。"
+msgstr "Write the :guilabel:`Job Script` in LSF syntax."
+
+#: ../../usage/jobtrouble.rst:212
+msgid "ジョブスクリプトの例（csh）"
+msgstr "Example job script (csh)"
+
+#: ../../usage/jobtrouble.rst:212
+#, python-brace-format
+msgid ""
+"#!/bin/csh\n"
+"#BSUB -J QE\n"
+"#BSUB -q (キュー名)\n"
+"#BSUB -n 32\n"
+"#BSUB -o %J.txt\n"
+"#BSUB -e %J.err\n"
+"cd $LS_SUBCWD\n"
+"set num = `cat $LSB_DJOB_HOSTFILE | wc -l`\n"
+"setenv OMP_NUM_THREADS 1\n"
+"(mpirun -machinefile $LSB_DJOB_HOSTFILE -np $num ${COMMAND} > "
+"${OUT_FILE}) >& ${ERR_FILE}"
+msgstr "#!/bin/csh
+#BSUB -J QE
+#BSUB -q (queue name)
+#BSUB -n 32
+#BSUB -o %J.txt
+#BSUB -e %J.err
+cd $LS_SUBCWD
+set num = `cat $LSB_DJOB_HOSTFILE | wc -l`
+setenv OMP_NUM_THREADS 1
+(mpirun -machinefile $LSB_DJOB_HOSTFILE -np $num ${COMMAND} > ${OUT_FILE}) >& ${ERR_FILE}"
+
+#: ../../usage/jobtrouble.rst:226
+msgid "ジョブ管理システムを使わずに実行する"
+msgstr "Running without a job management system"
+
+#: ../../usage/jobtrouble.rst:227
+msgid ""
+":guilabel:`Job Manager` をRawに設定すると、ジョブ管理システムを使わずに計算を直接実行します（\\ "
+":ref:`ssh_servertab`\\ "
+"）。計算資源の管理は行われないため、複数のジョブを同時に実行すると過負荷になることに注意してください。"
+msgstr "If you set :guilabel:`Job Manager` to Raw, calculations are run directly without a job management system (:ref:`ssh_servertab`). Note that computing resources are not managed, so running multiple jobs at the same time may overload the server."
+
+#: ../../usage/jobtrouble.rst:229
+msgid "外部プログラムを介して実行する"
+msgstr "Running via an external program"
+
+#: ../../usage/jobtrouble.rst:230
+msgid ""
+"SSHで接続できない環境や、独自のジョブ投入方法を使う場合は、Lambdaサーバーの仕組みを使うことができます（\\ "
+":ref:`lambdaserver`\\ ）。"
+msgstr "For environments that cannot be connected to via SSH, or when using your own job submission method, you can use the Lambda server mechanism (:ref:`lambdaserver`)."
 
 #: ../../usage/jupyter.rst:5
 msgid "Jupyter Interface for NanoLabo / Matlantis連携"
@@ -6621,12 +7191,6 @@ msgstr "Quantum ESPRESSO"
 msgid "ボタン"
 msgstr "Button"
 
-#: ../../usage/result.rst:51 ../../usage/result.rst:87
-#: ../../usage/settings.rst:23 ../../usage/settings.rst:62
-#: ../../usage/settings.rst:84
-msgid "内容"
-msgstr "Description"
-
 #: ../../usage/result.rst:52
 msgid ":guilabel:`SCF.ene` / :guilabel:`SCF.accuracy` / :guilabel:`SCF.mag`"
 msgstr ""
@@ -7839,10 +8403,6 @@ msgstr ""
 "field generation) data (the result from calculation engines stored in "
 "slhmc_dat folder), from :menuselection:`main menu --> Properties --> "
 "Advance/NeuralMD` . By default, this data is not downloaded."
-
-#: ../../usage/sshserver.rst:141
-msgid "接続テスト"
-msgstr "Connection test"
 
 #: ../../usage/sshserver.rst:143
 msgid "設定が完了したら、 :guilabel:`Test` タブでサーバーへの接続テストを行い、設定に問題がないか確認することができます。"

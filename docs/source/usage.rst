@@ -21,4 +21,5 @@
    usage/inputeditor
    usage/calculation
    usage/sshserver
+   usage/jobtrouble
    usage/result

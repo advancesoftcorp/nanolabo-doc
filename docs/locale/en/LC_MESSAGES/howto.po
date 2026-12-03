@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 18:14+0900\n"
+"POT-Creation-Date: 2026-12-02 18:45+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -558,7 +558,10 @@ msgid ""
 "LAMMPSを使い、力場（\\ :ref:`forcefield`\\ ）と計算過程（\\ :ref:`scheme`\\ ）を設定します。 "
 ":guilabel:`Scheme` の :guilabel:`Type of Calculation` は "
 ":guilabel:`Molecular Dynamics` にします。"
-msgstr "Use LAMMPS and set the force field (:ref:`forcefield`) and the calculation scheme (:ref:`scheme`). Set :guilabel:`Type of Calculation` in :guilabel:`Scheme` to :guilabel:`Molecular Dynamics`."
+msgstr ""
+"Use LAMMPS and set the force field (:ref:`forcefield`) and the "
+"calculation scheme (:ref:`scheme`). Set :guilabel:`Type of Calculation` "
+"in :guilabel:`Scheme` to :guilabel:`Molecular Dynamics`."
 
 #: ../../howto.rst:190
 msgid "力場を使って構造を最適化する"
@@ -569,7 +572,11 @@ msgid ""
 "LAMMPSの :guilabel:`Scheme` で、 :guilabel:`Type of Calculation` を "
 ":guilabel:`Optimization` （原子座標のみ）または :guilabel:`Optimization with Cell` "
 "（セルと原子座標）に設定します（\\ :ref:`scheme`\\ ）。"
-msgstr "In :guilabel:`Scheme` of LAMMPS, set :guilabel:`Type of Calculation` to :guilabel:`Optimization` (atomic positions only) or :guilabel:`Optimization with Cell` (cell and atomic positions) (:ref:`scheme`)."
+msgstr ""
+"In :guilabel:`Scheme` of LAMMPS, set :guilabel:`Type of Calculation` to "
+":guilabel:`Optimization` (atomic positions only) or "
+":guilabel:`Optimization with Cell` (cell and atomic positions) "
+"(:ref:`scheme`)."
 
 #: ../../howto.rst:192
 msgid "有機分子・高分子の力場を割り当てる"
@@ -594,7 +601,9 @@ msgstr ""
 msgid ""
 "汎用グラフニューラルネットワーク力場（\\ :doc:`usage/gnnp`\\ ）、またはAdvance/NeuralMDの力場（\\ "
 ":ref:`forcefield_neuralmd`\\ ）を使います。"
-msgstr "Use universal graph neural network force fields (:doc:`usage/gnnp`) or Advance/NeuralMD force fields (:ref:`forcefield_neuralmd`)."
+msgstr ""
+"Use universal graph neural network force fields (:doc:`usage/gnnp`) or "
+"Advance/NeuralMD force fields (:ref:`forcefield_neuralmd`)."
 
 #: ../../howto.rst:196
 msgid "温度・圧力を制御する（NVT・NPT等）"
@@ -768,13 +777,17 @@ msgstr ""
 
 #: ../../howto.rst:256
 msgid "Advance/NeuralMDの力場の学習・分子動力学計算でGPUを使う"
-msgstr "Use GPUs for training and molecular dynamics with Advance/NeuralMD force fields"
+msgstr ""
+"Use GPUs for training and molecular dynamics with Advance/NeuralMD force "
+"fields"
 
 #: ../../howto.rst:257
 msgid ""
 "（Linuxのみ） :menuselection:`Properties --> Advance/NeuralMD` "
 "でGPUの数を設定します（\\ :ref:`localgpu`\\ ）。"
-msgstr "(Linux only) Set the number of GPUs in :menuselection:`Properties --> Advance/NeuralMD` (:ref:`localgpu`)."
+msgstr ""
+"(Linux only) Set the number of GPUs in :menuselection:`Properties --> "
+"Advance/NeuralMD` (:ref:`localgpu`)."
 
 #: ../../howto.rst:258
 msgid "汎用グラフニューラルネットワーク力場でGPUを使う"
@@ -805,8 +818,10 @@ msgid "エラーの原因を調べる"
 msgstr "Investigate the cause of errors"
 
 #: ../../howto.rst:265
-msgid "ログファイル・エラー出力を確認します（\\ :ref:`text`\\ 、\\ :ref:`error`\\ ）。"
-msgstr "Check the log files and error output (:ref:`text`, :ref:`error`)."
+msgid ""
+"ログファイル・エラー出力を確認します（\\ :ref:`text`\\ 、\\ :ref:`error`\\ ）。リモート実行の場合は\\ "
+":doc:`usage/jobtrouble`\\ も参照してください。"
+msgstr "Check the log files and error output (:ref:`text`, :ref:`error`). For remote execution, also see :doc:`usage/jobtrouble`."
 
 #: ../../howto.rst:266
 msgid "グラフ・画像を保存する"
@@ -850,13 +865,17 @@ msgstr "Select Advance/PHASE as the calculation engine (:ref:`engine`)."
 
 #: ../../howto.rst:286
 msgid "タイトバインディング法で電子状態を手早く計算する（ThreeBodyTB）"
-msgstr "Quickly calculate electronic structures by the tight-binding method (ThreeBodyTB)"
+msgstr ""
+"Quickly calculate electronic structures by the tight-binding method "
+"(ThreeBodyTB)"
 
 #: ../../howto.rst:287
 msgid ""
 "計算エンジンにThreeBodyTBを選びます。事前にJulia環境の設定が必要です（\\ "
 ":doc:`usage/inputeditortb3`\\ ）。"
-msgstr "Select ThreeBodyTB as the calculation engine. The Julia environment must be set up in advance (:doc:`usage/inputeditortb3`)."
+msgstr ""
+"Select ThreeBodyTB as the calculation engine. The Julia environment must "
+"be set up in advance (:doc:`usage/inputeditortb3`)."
 
 #: ../../howto.rst:288
 msgid "操作方法をチャットで質問する"
