@@ -1194,7 +1194,7 @@ msgstr ""
 
 #: ../../usage/explorer.rst:103
 msgid "`Advance/NeuralMD メトロポリス法設定ファイル <metro_link_>`_"
-msgstr "`Advance/NeuralMD Metropolis method configuration file <metro_link_en_>`_"
+msgstr "`Advance/NeuralMD Metropolis method configuration file <metro_link_en_>`_ #noqa"
 
 #: ../../usage/explorer.rst:117
 msgid "以下の各方法でファイルを開くことができます。"

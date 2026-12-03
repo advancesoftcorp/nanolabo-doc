@@ -56,7 +56,7 @@ msgstr ""
 msgid "本サイトはオンラインマニュアルです。製品ホームページは |nanolabologo|_ へどうぞ。"
 msgstr ""
 "This site serves as the online manual. Please navigate to "
-"|nanolabologoen|_ for the product's homepage."
+"|nanolabologoen|_ for the product's homepage. #noqa"
 
 #: ../../index.rst:14
 msgid "nanolabologo"
@@ -76,7 +76,7 @@ msgstr "To find features based on what you want to do, see the :doc:`task-based 
 
 #: ../../index.rst:26
 msgid "|strong_link|_\\ はこちら。"
-msgstr "Click here for |strong_link_en|_\\ ."
+msgstr "Click here for |strong_link_en|_\\ . #noqa"
 
 #~ msgid "目次:"
 #~ msgstr "Index:"
