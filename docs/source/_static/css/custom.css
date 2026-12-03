@@ -59,3 +59,14 @@ table.align-center div.first {
     font-weight: bold;
     font-size: 1.2em;
 }
+
+/* sphinx_rtd_theme: wrap long text in table cells instead of scrolling */
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+    white-space: normal;
+}
+
+/* sphinx_rtd_theme: show code-block captions at the top left */
+.rst-content .code-block-caption {
+    text-align: left;
+}
