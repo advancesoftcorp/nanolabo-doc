@@ -335,7 +335,7 @@ MPI並列計算には非対応です。力場によっては、ビリアル応�
 
 実行時にPythonの動的ライブラリを使用しますので、Linux・macOSでは環境変数 :envvar:`LD_LIBRARY_PATH` 、Windowsでは環境変数 :envvar:`PATH` を設定してください。
 
-LinuxではOpenMPIの動的ライブラリが必要ですので、こちらも :envvar:`LD_LIBRARY_PATH` に設定してください。
+LinuxではOpen MPIの動的ライブラリが必要ですので、こちらも :envvar:`LD_LIBRARY_PATH` に設定してください。
 
 .. code-block:: console
  :caption: Linuxの例

@@ -1971,9 +1971,9 @@ msgstr ""
 "variable :envvar:`PATH` on Windows."
 
 #: ../../usage/gnnp.rst:338
-msgid "LinuxではOpenMPIの動的ライブラリが必要ですので、こちらも :envvar:`LD_LIBRARY_PATH` に設定してください。"
+msgid "LinuxではOpen MPIの動的ライブラリが必要ですので、こちらも :envvar:`LD_LIBRARY_PATH` に設定してください。"
 msgstr ""
-"On Linux, OpenMPI dynamic libraries are required, so add their path to "
+"On Linux, Open MPI dynamic libraries are required, so add their path to "
 ":envvar:`LD_LIBRARY_PATH` as well."
 
 #: ../../usage/gnnp.rst:340 ../../usage/gnnp.rst:359
@@ -5309,16 +5309,17 @@ msgid ""
 "setenv OMP_NUM_THREADS 1\n"
 "(mpirun -machinefile $LSB_DJOB_HOSTFILE -np $num ${COMMAND} > "
 "${OUT_FILE}) >& ${ERR_FILE}"
-msgstr "#!/bin/csh
-#BSUB -J QE
-#BSUB -q (queue name)
-#BSUB -n 32
-#BSUB -o %J.txt
-#BSUB -e %J.err
-cd $LS_SUBCWD
-set num = `cat $LSB_DJOB_HOSTFILE | wc -l`
-setenv OMP_NUM_THREADS 1
-(mpirun -machinefile $LSB_DJOB_HOSTFILE -np $num ${COMMAND} > ${OUT_FILE}) >& ${ERR_FILE}"
+msgstr ""
+"#!/bin/csh\n"
+"#BSUB -J QE\n"
+"#BSUB -q (queue name)\n"
+"#BSUB -n 32\n"
+"#BSUB -o %J.txt\n"
+"#BSUB -e %J.err\n"
+"cd $LS_SUBCWD\n"
+"set num = `cat $LSB_DJOB_HOSTFILE | wc -l`\n"
+"setenv OMP_NUM_THREADS 1\n"
+"(mpirun -machinefile $LSB_DJOB_HOSTFILE -np $num ${COMMAND} > ${OUT_FILE}) >& ${ERR_FILE}"
 
 #: ../../usage/jobtrouble.rst:226
 msgid "ジョブ管理システムを使わずに実行する"
