@@ -9,14 +9,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-08 11:15+0900\n"
+"POT-Creation-Date: 2026-12-04 16:46+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.8.0\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../../install.rst:5 ../../install/linux.rst:35 ../../install/mac.rst:37
 #: ../../install/windows.rst:35
@@ -306,19 +306,19 @@ msgstr ""
 msgid "lmgrdが30000番、advancedが30001番ポートを使うように設定する例"
 msgstr "Example where lmgrd uses 30000 and advanced uses 30001 port"
 
-#: ../../install/flex.rst
+#: ../../install/flex.rst:128
 msgid "SERVER (ホスト名) COMPOSITE=(ホストID) |portlmgrd|"
 msgstr "SERVER (hostname) COMPOSITE=(HostID) |portlmgrd|"
 
-#: ../../install/flex.rst
+#: ../../install/flex.rst:129
 msgid "VENDOR advanced |portadvanced|"
 msgstr ""
 
-#: ../../install/flex.rst
+#: ../../install/flex.rst:130
 msgid "USE_SERVER"
 msgstr ""
 
-#: ../../install/flex.rst
+#: ../../install/flex.rst:131
 msgid "FEATURE ..."
 msgstr ""
 
@@ -996,6 +996,7 @@ msgstr ""
 "<mailto:support.nano@advancesoft.jp>`_ :sup:`*`\\ ."
 
 #: ../../install/license.rst:339 ../../install/purchase.rst:120
+#: ../../install/requirement.rst:38
 msgid ":smallnote:`* このメールアドレスへの特定電子メール（広告・宣伝メール）の送信を拒否いたします。`"
 msgstr ""
 ":smallnote:`* We do not accept commercial or promotional emails unrelated"
@@ -1204,11 +1205,11 @@ msgstr ""
 msgid "/etc/hasplm/hasplm.iniの設定例"
 msgstr "Configuration example for /etc/hasplm/hasplm.ini"
 
-#: ../../install/license.rst
+#: ../../install/license.rst:438
 msgid "accremote = 1"
 msgstr ""
 
-#: ../../install/license.rst
+#: ../../install/license.rst:439
 msgid "adminremote = 0"
 msgstr ""
 
@@ -1309,7 +1310,7 @@ msgstr "Linux: :file:`$HOME/.hasplm/`"
 msgid "IPアドレスが192.168.00.000の場合"
 msgstr "For IP address 192.168.00.000:"
 
-#: ../../install/license.rst
+#: ../../install/license.rst:483
 msgid "serveraddr = 192.168.00.000"
 msgstr ""
 
@@ -2271,27 +2272,361 @@ msgstr "Windows 10 / Windows 11 (64 bit)"
 msgid "AlmaLinux 8"
 msgstr ""
 
-#: ../../install/requirement.rst:11
-msgid "macOS Ventura(13)以降 (64 bit)（Apple M1対応）"
-msgstr "macOS Ventura(13) or later (64 bit)(Apple M1 supported)"
+#: ../../install/requirement.rst:12
+msgid "その他のLinuxディストリビューション（Ubuntu等）での動作は保証しておりません。トライアル版で事前に動作をご確認ください。"
+msgstr ""
+"Operation on other Linux distributions (such as Ubuntu) is not "
+"guaranteed. Please check that the software works with the trial version "
+"beforehand."
 
-#: ../../install/requirement.rst:13
+#: ../../install/requirement.rst:14
+msgid "macOS（Appleシリコン搭載のMac）"
+msgstr "macOS (Mac with Apple silicon)"
+
+#: ../../install/requirement.rst:16
+msgid "Intel CPUのMacには対応しておりません。"
+msgstr "Macs with Intel CPUs are not supported."
+
+#: ../../install/requirement.rst:17
+msgid "Appleのサポートが終了した古いバージョンのmacOSでの動作は保証しておりません。"
+msgstr ""
+"Operation on older versions of macOS that are no longer supported by "
+"Apple is not guaranteed."
+
+#: ../../install/requirement.rst:18
 msgid "同梱している各計算エンジンの実行ファイルはmacOS上でのMPI並列実行に対応しておりません。"
 msgstr ""
 "The bundled executable files for each calculation engine do not support "
 "MPI parallel execution on macOS."
 
-#: ../../install/requirement.rst:15
+#: ../../install/requirement.rst:20
+msgid "仮想環境（WSL2等）上での動作はサポート対象外です。"
+msgstr "Running on a virtual environment (such as WSL2) is not supported."
+
+#: ../../install/requirement.rst:22
 msgid "Java"
 msgstr ""
 
-#: ../../install/requirement.rst:17
+#: ../../install/requirement.rst:24
 msgid "Java Runtime Environment 17"
 msgstr ""
 
-#: ../../install/requirement.rst:19
+#: ../../install/requirement.rst:26
 msgid "インストーラーに同梱されており、同時にインストールされます。"
 msgstr "It is bundled with the installer and is installed simultaneously."
+
+#: ../../install/requirement.rst:31
+msgid "ハードウェアの選び方"
+msgstr "Choosing Hardware"
+
+#: ../../install/requirement.rst:33
+msgid ""
+"計算に必要なCPUコア数・メモリ・GPUは、計算エンジンや計算の種類、原子数、計算条件によって大きく変わるため、一概に示すことはできません。ここでは、計算機を選ぶ際の考え方を説明します。具体的な計算内容をお知らせいただければ、個別にご相談に応じます（\\"
+" `support.nano@advancesoft.jp <mailto:support.nano@advancesoft.jp>`_ "
+":sup:`*`\\ ）。"
+msgstr ""
+"The number of CPU cores, the memory, and the GPU required for a "
+"calculation vary greatly with the calculation engine, the type of "
+"calculation, the number of atoms, and the calculation conditions, so they"
+" cannot be stated in general terms. This section explains what to "
+"consider when choosing a computer. If you tell us the details of your "
+"calculation, we can advise you individually (`support.nano@advancesoft.jp"
+" <mailto:support.nano@advancesoft.jp>`_ :sup:`*`)."
+
+#: ../../install/requirement.rst:43
+msgid "CPU・メモリ"
+msgstr "CPU and memory"
+
+#: ../../install/requirement.rst:46
+msgid "第一原理計算（Quantum ESPRESSO）"
+msgstr "First-principles calculations (Quantum ESPRESSO)"
+
+#: ../../install/requirement.rst:48
+msgid "計算量は、原子数のおよそ3乗に比例して増えます。原子数の多い系を扱う場合は、多くのCPUコアを持つ計算機や、ワークステーション・クラスター・スパコンが必要になります。"
+msgstr ""
+"The computational cost increases roughly in proportion to the cube of the"
+" number of atoms. For systems with many atoms, you need a computer with "
+"many CPU cores, such as a workstation, cluster, or supercomputer."
+
+#: ../../install/requirement.rst:49
+msgid "必要なメモリ量は、原子数のほか、カットオフエネルギーやk点数などの計算条件によっても変わります。"
+msgstr ""
+"The amount of memory required depends not only on the number of atoms but"
+" also on calculation conditions such as the cutoff energy and the number "
+"of k-points."
+
+#: ../../install/requirement.rst:50
+msgid "同じ原子数でも、次のような計算では計算時間・メモリ量が大幅に増えます。"
+msgstr ""
+"Even for the same number of atoms, the calculation time and memory usage "
+"increase significantly in calculations such as the following."
+
+#: ../../install/requirement.rst:52
+msgid "ハイブリッド汎関数を使う計算"
+msgstr "Calculations using hybrid functionals"
+
+#: ../../install/requirement.rst:53
+msgid "スピン分極・スピン軌道相互作用を考慮する計算"
+msgstr ""
+"Calculations that take spin polarization or spin-orbit coupling into "
+"account"
+
+#: ../../install/requirement.rst:54
+msgid "フォノン計算やNEB計算など、多数の構造・摂動について計算を繰り返すもの"
+msgstr ""
+"Calculations that are repeated for many structures or perturbations, such"
+" as phonon calculations and NEB calculations"
+
+#: ../../install/requirement.rst:56
+msgid ""
+"計算量・メモリ量の詳しい見積もり方や並列計算の効率は、Quantum ESPRESSOの公式ドキュメント（`Performances "
+"<https://www.quantum-"
+"espresso.org/Doc/pw_user_guide/node14.html>`__）を参照してください。"
+msgstr "For details on how to estimate the computational cost and memory usage, and on the efficiency of parallel calculations, refer to the official Quantum ESPRESSO documentation (`Performances <https://www.quantum-espresso.org/Doc/pw_user_guide/node14.html>`__)."
+
+#: ../../install/requirement.rst:59
+msgid "古典分子動力学計算（LAMMPS・古典力場）"
+msgstr "Classical molecular dynamics calculations (LAMMPS, classical force fields)"
+
+#: ../../install/requirement.rst:61
+msgid "計算量は原子数にほぼ比例し、第一原理計算に比べて非常に小さいため、第一原理計算では扱えない大きな系や長時間のシミュレーションも、一般的なパソコンで実行できる場合が多くあります。"
+msgstr ""
+"The computational cost is roughly proportional to the number of atoms and"
+" is much smaller than that of first-principles calculations, so large "
+"systems and long simulations that cannot be handled by first-principles "
+"calculations can often be run on an ordinary PC."
+
+#: ../../install/requirement.rst:62
+msgid "MPI並列に対応しており、CPUのコア数を増やすことで高速化できます。"
+msgstr ""
+"MPI parallelization is supported, so calculations can be accelerated by "
+"increasing the number of CPU cores."
+
+#: ../../install/requirement.rst:63
+msgid ""
+"力場の種類による計算量の違いや並列計算の効率は、LAMMPSの公式ドキュメント（`Benchmarks "
+"<https://docs.lammps.org/Speed_bench.html>`__）を参照してください。"
+msgstr "For differences in computational cost between force field types and the efficiency of parallel calculations, refer to the official LAMMPS documentation (`Benchmarks <https://docs.lammps.org/Speed_bench.html>`__)."
+
+#: ../../install/requirement.rst:66
+msgid "汎用GNN力場"
+msgstr "General-purpose GNN force fields"
+
+#: ../../install/requirement.rst:68
+msgid "計算量は原子数にほぼ比例しますが、古典力場に比べると大幅に多くなります。また、同じ原子数でも、使用するモデルによって計算時間・メモリ量が大きく異なります。"
+msgstr ""
+"The computational cost is roughly proportional to the number of atoms, "
+"but is much larger than that of classical force fields. Even for the same"
+" number of atoms, the calculation time and memory usage vary greatly "
+"depending on the model used."
+
+#: ../../install/requirement.rst:69
+msgid ""
+"MPI並列には対応しておらず、CPUではOpenMP並列のみで計算します。大きな系や長時間のシミュレーションでは、GPUを使うと効果的です（\\ "
+":ref:`hardware_gpu`\\ ）。"
+msgstr ""
+"MPI parallelization is not supported; on CPUs, calculations use OpenMP "
+"parallelization only. For large systems or long simulations, using a GPU "
+"is effective (:ref:`hardware_gpu`)."
+
+#: ../../install/requirement.rst:72
+msgid "Advance/NeuralMD力場"
+msgstr "Advance/NeuralMD force fields"
+
+#: ../../install/requirement.rst:74
+msgid ""
+"分子動力学計算の計算量は原子数にほぼ比例します。MPI並列に対応しており、CPUのコア数を増やすことで高速化できます。LinuxではGPUも使えます（\\"
+" :ref:`hardware_gpu`\\ ）。"
+msgstr ""
+"The computational cost of molecular dynamics calculations is roughly "
+"proportional to the number of atoms. MPI parallelization is supported, so"
+" calculations can be accelerated by increasing the number of CPU cores. "
+"On Linux, a GPU can also be used (:ref:`hardware_gpu`)."
+
+#: ../../install/requirement.rst:75
+msgid "力場を作成する場合は、学習データとして多数の構造の第一原理計算が必要です。必要な計算機の性能は、第一原理計算の目安を参考にしてください。"
+msgstr ""
+"Creating a force field requires first-principles calculations for many "
+"structures as training data. For the required computer performance, refer"
+" to the guidelines for first-principles calculations."
+
+#: ../../install/requirement.rst:78
+msgid "共通"
+msgstr "Common"
+
+#: ../../install/requirement.rst:80
+msgid ""
+"MPI並列のプロセス数とOpenMP並列のスレッド数の積は、物理コア数を超えないように設定してください（\\ "
+":ref:`frequent_mistake`\\ ）。"
+msgstr ""
+"Set the number of MPI processes multiplied by the number of OpenMP "
+"threads so that it does not exceed the number of physical cores "
+"(:ref:`frequent_mistake`)."
+
+#: ../../install/requirement.rst:81
+msgid ""
+"大きな原子構造を表示・編集する場合は、NanoLabo本体が使用するメモリの上限を増やしてください（\\ "
+":ref:`settings_properties`\\ ）。"
+msgstr ""
+"To display and edit large atomic structures, increase the maximum memory "
+"used by NanoLabo itself (:ref:`settings_properties`)."
+
+#: ../../install/requirement.rst:86 ../../install/requirement.rst:95
+msgid "GPU"
+msgstr ""
+
+#: ../../install/requirement.rst:88
+msgid "GPUを使って計算できるのは、次の機能です。それ以外の計算では、GPUを搭載していても計算は速くなりません。"
+msgstr ""
+"The following calculations can use a GPU. Other calculations do not "
+"become faster even if a GPU is installed."
+
+#: ../../install/requirement.rst:94
+msgid "計算"
+msgstr "Calculation"
+
+#: ../../install/requirement.rst:96
+msgid "条件"
+msgstr "Conditions"
+
+#: ../../install/requirement.rst:97
+msgid "Quantum ESPRESSO"
+msgstr ""
+
+#: ../../install/requirement.rst:98 ../../install/requirement.rst:101
+msgid "非対応"
+msgstr "Not supported"
+
+#: ../../install/requirement.rst:99
+msgid "同梱の実行ファイルはGPUに対応していません。"
+msgstr "The bundled executable does not support GPUs."
+
+#: ../../install/requirement.rst:100
+msgid "LAMMPS（古典力場）"
+msgstr "LAMMPS (classical force fields)"
+
+#: ../../install/requirement.rst:102
+msgid "同梱の実行ファイルは、GPUパッケージを有効にせずにビルドしています。"
+msgstr "The bundled executable is built without the GPU package enabled."
+
+#: ../../install/requirement.rst:103
+msgid "LAMMPS（汎用GNN力場）"
+msgstr "LAMMPS (general-purpose GNN force fields)"
+
+#: ../../install/requirement.rst:104 ../../install/requirement.rst:107
+#: ../../install/requirement.rst:110 ../../install/requirement.rst:113
+msgid "対応"
+msgstr "Supported"
+
+#: ../../install/requirement.rst:105
+msgid ""
+"GNN力場はPythonを呼び出して計算するため、呼び出し先のPyTorchでGPUが使える場合にGPUで計算できます（\\ "
+":doc:`../usage/gnnp`\\ ）。"
+msgstr ""
+"GNN force fields are calculated by calling Python, so a GPU can be used "
+"if it is available in the PyTorch that is called (:doc:`../usage/gnnp`)."
+
+#: ../../install/requirement.rst:106
+msgid "LAMMPS（SevenNet）"
+msgstr "LAMMPS (SevenNet)"
+
+#: ../../install/requirement.rst:108
+msgid ""
+"実行ファイルは同梱していないため、計算サーバー上に用意する必要があります（\\ "
+":doc:`../usage/inputeditorlammps`\\ ）。マルチGPUに対応しています。"
+msgstr ""
+"The executable is not bundled, so you need to prepare it on the "
+"calculation server (:doc:`../usage/inputeditorlammps`). Multiple GPUs are"
+" supported."
+
+#: ../../install/requirement.rst:109
+msgid "LAMMPS（Advance/NeuralMD力場）"
+msgstr "LAMMPS (Advance/NeuralMD force fields)"
+
+#: ../../install/requirement.rst:111
+msgid ""
+"Linuxのみ。Linux版のNanoLabo Toolに同梱しているGPU用の実行ファイルを使います（\\ :ref:`localgpu`\\ "
+"）。"
+msgstr ""
+"Linux only. The GPU executable bundled with the Linux version of NanoLabo"
+" Tool is used (:ref:`localgpu`)."
+
+#: ../../install/requirement.rst:112
+msgid "Advance/NeuralMDの力場の学習"
+msgstr "Training force fields with Advance/NeuralMD"
+
+#: ../../install/requirement.rst:114
+msgid "Linuxのみ、Advance/NeuralMD Pro版のみ（\\ :ref:`localgpu`\\ ）。"
+msgstr "Linux only, and Advance/NeuralMD Pro only (:ref:`localgpu`)."
+
+#: ../../install/requirement.rst:116
+msgid ""
+"汎用GNN力場で特定のGPUが使えるかどうかは、そのGPUにPyTorchが対応しているかで判断できます。PyTorchが対応するCUDAのバージョンや、各GNN力場の開発元のドキュメント・実行例を確認してください。インストール後にGPUが使えるかどうかは、\\"
+" :doc:`../usage/gnnp`\\ の手順で確認できます。"
+msgstr ""
+"Whether a particular GPU can be used with general-purpose GNN force "
+"fields can be judged by whether PyTorch supports that GPU. Check the CUDA"
+" versions supported by PyTorch, and the documentation and examples from "
+"the developer of each GNN force field. After installation, you can check "
+"whether the GPU is available by following the steps in "
+":doc:`../usage/gnnp`."
+
+#: ../../install/requirement.rst:117
+msgid "GPUで扱える原子数は、GPUのメモリ量で制限されます。また、原子数の少ない系では、GPUを使っても速くならない（CPUで計算した方が速い）場合があります。"
+msgstr ""
+"The number of atoms that can be handled on a GPU is limited by the GPU "
+"memory. In addition, for systems with few atoms, using a GPU may not make"
+" the calculation faster (calculating on the CPU may be faster)."
+
+#: ../../install/requirement.rst:118
+msgid "GPUの性能を比較した例として、次のベンチマークを参考にしてください。"
+msgstr "For examples comparing GPU performance, refer to the following benchmarks."
+
+#: ../../install/requirement.rst:120
+msgid ""
+"`CHGNetのGPUによる高速化のベンチマーク "
+"<https://case.advancesoft.jp/NanoLabo/H100-CHGNet/index.html>`__"
+msgstr ""
+"`Benchmarks of CHGNet with GPU <https://case.advancesoft.jp/NanoLabo/H100"
+"-CHGNet-English/index.html>`__"
+
+#: ../../install/requirement.rst:121
+msgid ""
+"`マルチGPU対応の汎用GNN力場SevenNetによる分子動力学計算ベンチマーク "
+"<https://case.advancesoft.jp/NanoLabo/SevenNet-multi-GPU/index.html>`__"
+msgstr ""
+"`Benchmark of Molecular Dynamics Simulations with the Multi-GPU Enabled "
+"General-purpose GNN Force Field SevenNet "
+"<https://case.advancesoft.jp/NanoLabo/SevenNet-multi-GPU-"
+"English/index.html>`__"
+
+#: ../../install/requirement.rst:122
+msgid ""
+"`汎用GNN力場のH200・A100によるGPUベンチマーク "
+"<https://case.advancesoft.jp/NanoLabo/H200-GNN/index.html>`__"
+msgstr ""
+"`GPU Benchmark of General-purpose GNN Force Fields with H200 and A100 "
+"<https://case.advancesoft.jp/NanoLabo/H200-GNN-English/index.html>`__"
+
+#: ../../install/requirement.rst:127
+msgid "計算サーバーの利用"
+msgstr "Using a calculation server"
+
+#: ../../install/requirement.rst:129
+msgid ""
+"手元のパソコンの性能が足りない場合は、Linuxの計算サーバーやスパコンで計算を実行できます。お使いのパソコンのOSを問わず、NanoLaboからSSHで接続してジョブを投入し、結果を確認するまでの操作をNanoLabo上で行えます（\\"
+" :doc:`../usage/sshserver`\\ "
+"）。計算エンジンの実行ファイルは自動的に転送されるため、計算サーバーにNanoLaboをインストールする必要はありません。ただし、汎用GNN力場を使う場合は、計算サーバーにもPython環境の用意が必要です（\\"
+" :doc:`../usage/gnnp`\\ ）。"
+msgstr ""
+"If your own computer is not powerful enough, you can run calculations on "
+"a Linux calculation server or a supercomputer. Regardless of the OS of "
+"your computer, you can connect from NanoLabo via SSH, submit jobs, and "
+"check the results, all within NanoLabo (:doc:`../usage/sshserver`). The "
+"executables of the calculation engines are transferred automatically, so "
+"you do not need to install NanoLabo on the calculation server. However, "
+"to use general-purpose GNN force fields, you also need to prepare a "
+"Python environment on the calculation server (:doc:`../usage/gnnp`)."
 
 #: ../../install/windows.rst:5
 msgid "インストール手順 (Windows)"
@@ -2498,4 +2833,7 @@ msgstr ""
 "-windows-amd64-full.zip>`_\\ , extract it, rename the resulting folder to"
 " :file:`jre` , and place it in the installation folder. This will allow "
 "other uninstallers to launch."
+
+#~ msgid "macOS Ventura(13)以降 (64 bit)（Apple M1対応）"
+#~ msgstr "macOS Ventura(13) or later (64 bit)(Apple M1 supported)"
 

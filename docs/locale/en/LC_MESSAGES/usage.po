@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Advance/NanoLabo \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 16:16+0900\n"
+"POT-Creation-Date: 2026-12-03 17:30+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -842,13 +842,11 @@ msgstr ""
 "11.4.4 is being　utilized, a driver version of 470.82.01 or later is "
 "necessary."
 
-#: ../../usage/calculation.rst:94 ../../usage/sshserver.rst:112
-msgid "ここでの設定はAdvance/NeuralMD関連の計算にのみ適用されます。それ以外のグラフニューラルネットワーク力場のGPU使用の設定とは独立しています。これらのGPU使用についてはそれぞれの環境設定方法を参照してください。"
-msgstr ""
-"These settings apply only to Advance/NeuralMD related calculations. They "
-"are independent of the GPU usage settings for other graph neural network "
-"force fields. Please refer to their respective environment configuration "
-"methods for information on their GPU usage."
+#: ../../usage/calculation.rst:94
+msgid ""
+"ここでの設定はAdvance/NeuralMD関連の計算にのみ適用されます。それ以外のグラフニューラルネットワーク力場のGPU使用の設定とは独立しています。これらのGPU使用についてはそれぞれの環境設定方法を参照してください。GPUを使える計算の一覧は\\"
+" :ref:`hardware_gpu`\\ を参照してください。"
+msgstr "These settings apply only to Advance/NeuralMD related calculations. They are independent of the GPU usage settings for other graph neural network force fields. Please refer to their respective environment configuration methods for information on their GPU usage. For a list of calculations that can use a GPU, see :ref:`hardware_gpu`."
 
 #: ../../usage/calculation.rst:99
 msgid "計算がうまくいかない場合"
@@ -3844,7 +3842,9 @@ msgstr "Scheme"
 
 #: ../../usage/inputeditorlammps.rst:114
 msgid "動画：:ref:`LAMMPSで分子動力学計算 <demo_lammpsmd>`、:ref:`demo_dftmd`"
-msgstr "Videos: :ref:`Molecular dynamics calculation with LAMMPS <demo_lammpsmd>`, :ref:`demo_dftmd`"
+msgstr ""
+"Videos: :ref:`Molecular dynamics calculation with LAMMPS "
+"<demo_lammpsmd>`, :ref:`demo_dftmd`"
 
 #: ../../usage/inputeditorlammps.rst:116
 msgid ""
@@ -6175,8 +6175,8 @@ msgid ""
 "層状LiCoO\\ `2`:sub:\\ のスーパーセルを作り、CoをMnとNiに置換して(110)スラブを作った後、EC、DMC、Li\\ "
 "`+`:sup:\\ 、BF\\ `4`:sub:\\ `-`:sup:\\ を指定された割合でパッキングします。"
 msgstr ""
-"Create a supercell of layered LiCoO\\ `2`:sub:\\ , substitute Co with Mn and"
-" Ni and create a (110) slab, then pack EC, DMC, Li\\ `+`:sup:\\ , and "
+"Create a supercell of layered LiCoO\\ `2`:sub:\\ , substitute Co with Mn "
+"and Ni and create a (110) slab, then pack EC, DMC, Li\\ `+`:sup:\\ , and "
 "BF\\ `4`:sub:\\ `-`:sup:\\ in the specified ratio."
 
 #: ../../usage/modeler.rst:51
@@ -8639,6 +8639,14 @@ msgid "なお、各GPUに割り当てられたデバイスIDは、サーバー�
 msgstr ""
 "You can check the device ID assigned to each GPU by executing ``nvidia-"
 "smi -L`` on the server."
+
+#: ../../usage/sshserver.rst:112
+msgid "ここでの設定はAdvance/NeuralMD関連の計算にのみ適用されます。それ以外のグラフニューラルネットワーク力場のGPU使用の設定とは独立しています。これらのGPU使用についてはそれぞれの環境設定方法を参照してください。"
+msgstr ""
+"These settings apply only to Advance/NeuralMD related calculations. They "
+"are independent of the GPU usage settings for other graph neural network "
+"force fields. Please refer to their respective environment configuration "
+"methods for information on their GPU usage."
 
 #: ../../usage/sshserver.rst:114
 msgid "例えば、グラフィックカードが2つ搭載されているマシンで、MPI4並列で実行し、2プロセスをデバイスID0のGPU、2プロセスをデバイスID1のGPUに割り当てる場合は次のように設定します。"
