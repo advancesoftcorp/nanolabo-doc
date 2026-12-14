@@ -6739,10 +6739,11 @@ msgstr ""
 #: ../../usage/sshserver.rst:64
 msgid ""
 "PuTTY形式の秘密鍵ファイル（拡張子 :file:`.ppk` "
-"）はそのままではお使いいただけません。PEM形式またはOpenSSH形式に変換してお使いください。"
+"）はファイルのバージョンにより使えない場合があります。PEM形式またはOpenSSH形式に変換してお使いください。"
 msgstr ""
-"You cannot use PuTTY format private key files (extension :file:`.ppk` ) "
-"directly. Please convert them to PEM or OpenSSH format before use."
+"PuTTY format private key files (extension :file:`.ppk` ) may not be "
+"usable depending on the file version. Please convert them to PEM or "
+"OpenSSH format before use."
 
 #: ../../usage/sshserver.rst:66
 msgid "設定内容に問題がなければ、タブが白色になります。問題がある場合はその項目が赤色で表示されますので、確認してください。"
